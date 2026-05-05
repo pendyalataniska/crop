@@ -1,0 +1,1501 @@
+record_id,year,state,region,season,crop_type,soil_type,irrigation_method,area_hectares,rainfall_mm,avg_temperature_c,humidity_percent,soil_ph,fertilizer_kg_per_ha,pesticide_l_per_ha,historical_yield_tonnes_per_ha,crop_yield_tonnes_per_ha,production_tonnes,climate_resilience_score,climate_resilience_class
+CY202100001,2021,Madhya Pradesh,Central,Rabi,Millets,Sandy,Tube well,6.07,498.2,25.2,55.9,6.29,137.4,3.06,1.01,1.31,7.95,82.1,High
+CY201900002,2019,Punjab,North,Rabi,Wheat,Laterite,Rainfed,2.26,268.0,24.4,46.5,6.69,128.4,4.05,3.54,2.12,4.79,64.7,Medium
+CY202300003,2023,Karnataka,South,Zaid,Rice,Loamy,Drip,7.46,295.2,24.0,52.1,6.5,129.8,2.55,4.05,4.73,35.3,83.7,High
+CY201600004,2016,Kerala,South,Rabi,Maize,Loamy,Rainfed,9.83,1658.5,28.3,92.0,7.33,47.4,3.42,3.59,1.33,13.03,19.5,Low
+CY201600005,2016,Assam,North-East,Kharif,Pulses,Laterite,Tube well,5.93,1846.7,21.2,86.8,7.01,89.2,3.32,1.44,0.45,2.67,15.0,Low
+CY202400006,2024,Andhra Pradesh,South,Rabi,Groundnut,Laterite,Canal,9.82,386.8,30.6,66.9,6.55,175.2,3.2,1.9,1.56,15.33,77.8,High
+CY202400007,2024,Karnataka,South,Rabi,Pulses,Alluvial,Tube well,10.0,274.8,25.9,60.5,8.02,156.1,3.13,1.2,1.31,13.06,86.8,High
+CY201800008,2018,Odisha,East,Kharif,Rice,Loamy,Sprinkler,4.25,1674.9,27.8,85.2,6.58,67.1,2.42,2.98,4.7,19.98,90.4,High
+CY202300009,2023,Karnataka,South,Kharif,Groundnut,Red,Canal,13.36,898.8,26.0,68.8,5.78,111.1,2.42,2.06,1.7,22.73,83.5,High
+CY202000010,2020,West Bengal,East,Kharif,Cotton,Alluvial,Rainfed,18.76,1113.6,25.5,80.5,6.81,145.5,2.71,1.89,1.66,31.2,78.5,High
+CY201600011,2016,Maharashtra,West,Zaid,Maize,Clayey,Tube well,6.66,402.3,30.8,45.3,7.08,228.6,1.71,2.3,2.98,19.85,78.1,High
+CY201800012,2018,Gujarat,West,Kharif,Cotton,Red,Drip,6.9,658.4,28.7,68.7,7.51,133.0,4.09,1.49,2.22,15.3,98.0,High
+CY202400013,2024,Uttar Pradesh,North,Kharif,Wheat,Alluvial,Canal,11.48,943.8,25.7,73.4,7.48,82.1,2.92,3.07,3.01,34.51,53.5,Medium
+CY201500014,2015,West Bengal,East,Zaid,Groundnut,Laterite,Sprinkler,13.34,246.0,27.3,42.3,7.28,189.6,3.61,1.43,1.26,16.81,68.9,Medium
+CY201900015,2019,Madhya Pradesh,Central,Rabi,Wheat,Red,Tube well,6.27,498.8,25.2,52.7,6.65,145.4,3.1,3.74,3.84,24.1,95.8,High
+CY201500016,2015,Gujarat,West,Rabi,Cotton,Laterite,Tube well,5.5,489.5,28.8,64.9,6.31,165.0,3.95,1.59,1.62,8.89,82.9,High
+CY201600017,2016,Andhra Pradesh,South,Rabi,Wheat,Red,Tube well,12.81,505.3,29.1,50.3,6.93,155.2,3.99,2.99,3.46,44.27,85.2,High
+CY202400018,2024,Karnataka,South,Kharif,Maize,Sandy,Rainfed,7.68,826.1,22.9,84.6,5.82,184.1,2.96,2.64,2.23,17.16,77.3,High
+CY202400019,2024,Tamil Nadu,South,Rabi,Wheat,Sandy,Canal,6.92,586.3,33.8,76.5,7.49,167.3,2.82,2.93,2.61,18.1,63.3,Medium
+CY201500020,2015,West Bengal,East,Kharif,Wheat,Clayey,Rainfed,35.09,1233.9,23.9,77.5,6.82,156.0,5.15,3.12,1.16,40.65,21.3,Low
+CY202100021,2021,Uttar Pradesh,North,Kharif,Wheat,Sandy,Rainfed,7.09,800.7,25.4,63.0,6.24,179.4,5.12,2.46,1.34,9.49,47.1,Low
+CY202000022,2020,Maharashtra,West,Kharif,Groundnut,Black,Tube well,23.48,902.0,26.0,74.5,6.83,103.0,2.88,2.06,1.97,46.19,89.7,High
+CY202200023,2022,Gujarat,West,Rabi,Wheat,Alluvial,Drip,14.73,521.6,26.7,64.6,6.28,98.5,2.34,3.44,4.22,62.23,93.5,High
+CY202100024,2021,Punjab,North,Kharif,Cotton,Black,Rainfed,7.52,771.5,24.7,61.5,7.28,143.8,3.69,1.56,1.93,14.54,96.2,High
+CY202400025,2024,Maharashtra,West,Rabi,Pulses,Alluvial,Tube well,8.68,414.9,28.4,65.4,7.35,80.0,1.85,1.1,1.55,13.49,92.8,High
+CY201500026,2015,Kerala,South,Kharif,Maize,Sandy,Sprinkler,13.61,2719.8,28.2,92.0,6.07,224.2,1.69,3.32,0.45,6.12,15.0,Low
+CY201800027,2018,Maharashtra,West,Rabi,Pulses,Sandy,Sprinkler,35.83,627.9,29.8,66.9,6.64,132.7,1.22,1.11,0.98,34.95,71.4,High
+CY202400028,2024,Haryana,North,Kharif,Rice,Red,Tube well,13.31,527.3,21.5,68.6,6.59,213.7,4.43,3.23,3.31,44.06,70.6,High
+CY201700029,2017,Karnataka,South,Kharif,Maize,Black,Canal,13.6,695.3,27.0,77.1,6.63,148.1,3.56,2.59,3.84,52.14,98.0,High
+CY202000030,2020,Bihar,East,Zaid,Rice,Sandy,Canal,9.88,437.0,24.6,49.7,7.53,98.4,2.64,2.95,2.82,27.88,62.3,Medium
+CY201900031,2019,West Bengal,East,Rabi,Rice,Black,Rainfed,6.56,437.9,26.0,57.1,6.28,58.0,1.13,3.0,3.22,21.12,65.7,Medium
+CY201700032,2017,Odisha,East,Kharif,Millets,Sandy,Tube well,17.38,1359.3,27.9,81.6,6.79,80.6,3.18,1.62,0.45,7.82,15.0,Low
+CY201500033,2015,Haryana,North,Kharif,Rice,Sandy,Rainfed,13.05,586.6,28.0,64.3,6.4,58.0,1.29,4.06,2.29,29.82,57.7,Medium
+CY201600034,2016,Gujarat,West,Kharif,Wheat,Black,Canal,11.88,938.9,29.3,81.1,7.37,137.5,1.68,2.43,2.47,29.28,45.7,Low
+CY201900035,2019,Maharashtra,West,Rabi,Cotton,Clayey,Rainfed,3.58,570.7,27.5,67.0,7.68,133.3,4.59,2.1,1.34,4.78,78.0,High
+CY201900036,2019,Odisha,East,Zaid,Rice,Black,Drip,4.1,446.9,24.4,65.1,5.29,221.4,0.86,4.11,4.71,19.31,89.5,High
+CY201800037,2018,West Bengal,East,Kharif,Cotton,Red,Canal,11.58,1562.6,28.2,85.4,5.87,71.4,2.86,1.8,1.12,13.01,40.0,Low
+CY202400038,2024,Kerala,South,Rabi,Wheat,Sandy,Canal,10.73,1249.3,25.5,81.0,6.72,131.6,3.68,2.78,1.39,14.88,19.0,Low
+CY202100039,2021,Kerala,South,Rabi,Maize,Loamy,Rainfed,14.3,1397.8,27.3,92.0,6.28,119.8,1.95,3.14,2.31,33.01,51.6,Medium
+CY201500040,2015,Karnataka,South,Rabi,Rice,Alluvial,Sprinkler,33.0,595.5,24.3,62.0,8.39,175.7,2.32,2.99,4.4,145.28,90.4,High
+CY202300041,2023,Maharashtra,West,Rabi,Wheat,Black,Rainfed,2.85,564.4,27.6,42.9,7.22,136.5,4.77,3.78,2.76,7.88,73.1,High
+CY201600042,2016,Assam,North-East,Kharif,Maize,Sandy,Drip,7.64,1870.9,25.6,76.5,6.3,116.2,1.12,3.17,1.72,13.17,27.2,Low
+CY201800043,2018,Odisha,East,Kharif,Maize,Black,Canal,40.37,2011.1,29.3,92.0,8.25,102.8,2.57,3.6,1.41,57.07,15.0,Low
+CY201600044,2016,Kerala,South,Zaid,Millets,Black,Rainfed,11.66,929.2,27.8,72.5,6.31,156.5,2.45,1.6,0.78,9.1,43.6,Low
+CY202400045,2024,Kerala,South,Rabi,Wheat,Alluvial,Tube well,34.88,1583.6,29.4,92.0,8.15,58.9,1.47,3.29,0.45,15.7,15.0,Low
+CY201900046,2019,West Bengal,East,Rabi,Wheat,Loamy,Sprinkler,4.22,711.0,28.0,75.3,7.48,133.7,2.26,2.91,3.43,14.45,73.2,High
+CY201900047,2019,Rajasthan,West,Kharif,Pulses,Loamy,Tube well,32.05,416.4,30.2,49.3,6.34,31.2,2.86,1.2,1.56,50.15,86.4,High
+CY201800048,2018,Gujarat,West,Kharif,Pulses,Red,Tube well,3.82,743.3,26.9,62.1,6.81,167.6,1.82,1.46,0.97,3.71,72.9,High
+CY202400049,2024,Odisha,East,Kharif,Rice,Alluvial,Rainfed,35.11,1581.8,28.4,92.0,7.01,78.7,1.32,4.19,4.51,158.19,90.0,High
+CY202200050,2022,Andhra Pradesh,South,Kharif,Groundnut,Loamy,Rainfed,8.49,860.3,28.1,77.2,6.16,97.2,1.06,1.88,1.85,15.74,84.8,High
+CY202400051,2024,Madhya Pradesh,Central,Rabi,Pulses,Red,Canal,18.82,484.3,29.5,52.3,5.72,118.3,1.56,0.97,1.29,24.35,88.0,High
+CY202100052,2021,Madhya Pradesh,Central,Zaid,Maize,Alluvial,Drip,6.11,223.7,27.9,51.5,8.33,56.7,2.92,2.53,3.59,21.94,76.2,High
+CY202100053,2021,Punjab,North,Kharif,Wheat,Red,Rainfed,10.23,672.2,29.1,55.3,7.6,20.0,0.51,3.34,1.37,14.04,35.9,Low
+CY201800054,2018,Punjab,North,Kharif,Wheat,Red,Canal,18.95,460.3,23.3,57.6,7.02,95.2,2.7,2.76,3.77,71.5,95.6,High
+CY202200055,2022,Karnataka,South,Kharif,Cotton,Loamy,Canal,20.61,882.3,29.4,73.7,7.66,148.9,2.5,1.6,2.14,44.05,94.5,High
+CY201600056,2016,Karnataka,South,Rabi,Cotton,Sandy,Rainfed,13.63,293.5,23.5,46.9,7.46,51.1,3.63,1.68,0.62,8.43,41.6,Low
+CY202300057,2023,Haryana,North,Kharif,Groundnut,Black,Drip,20.73,546.3,24.3,71.4,8.1,160.3,2.11,1.96,2.29,47.41,98.0,High
+CY201800058,2018,Bihar,East,Kharif,Maize,Clayey,Tube well,11.92,1417.5,26.0,92.0,6.6,99.4,4.79,2.4,2.45,29.19,53.1,Medium
+CY202000059,2020,Maharashtra,West,Kharif,Wheat,Red,Tube well,32.54,1100.8,24.3,66.2,6.29,131.2,3.37,2.52,1.85,60.34,35.4,Low
+CY201800060,2018,Uttar Pradesh,North,Kharif,Wheat,Red,Canal,5.85,1047.0,24.1,92.0,7.02,138.3,1.86,2.43,2.57,15.0,49.0,Low
+CY201800061,2018,Uttar Pradesh,North,Kharif,Sugarcane,Loamy,Sprinkler,14.06,653.9,21.8,60.9,6.17,49.9,3.64,69.05,77.12,1084.51,69.0,Medium
+CY201700062,2017,Uttar Pradesh,North,Kharif,Rice,Red,Rainfed,3.5,1064.0,23.4,73.6,7.39,135.4,3.7,4.04,3.17,11.1,80.8,High
+CY202000063,2020,Tamil Nadu,South,Zaid,Millets,Laterite,Rainfed,18.77,203.9,26.8,59.3,6.57,160.7,2.83,1.24,0.97,18.28,69.6,Medium
+CY202400064,2024,Karnataka,South,Rabi,Rice,Red,Tube well,21.38,427.9,21.8,47.0,7.57,144.3,5.05,4.19,3.46,74.05,69.6,Medium
+CY201500065,2015,Odisha,East,Kharif,Sugarcane,Clayey,Canal,8.29,1034.6,33.2,69.4,6.26,61.5,2.51,71.4,65.39,542.37,70.6,High
+CY201500066,2015,Kerala,South,Kharif,Rice,Loamy,Drip,17.01,3794.2,28.9,92.0,6.23,117.6,3.42,4.68,1.92,32.7,15.9,Low
+CY202200067,2022,Rajasthan,West,Zaid,Groundnut,Clayey,Sprinkler,23.54,187.0,28.7,46.1,6.29,105.0,2.1,1.28,1.76,41.42,72.2,High
+CY202100068,2021,Punjab,North,Rabi,Maize,Alluvial,Rainfed,27.75,317.6,24.7,51.1,6.39,98.3,5.39,3.17,3.0,83.3,78.7,High
+CY201600069,2016,Rajasthan,West,Kharif,Groundnut,Laterite,Canal,10.54,402.7,30.3,58.3,5.97,91.6,2.85,2.07,1.3,13.71,64.9,Medium
+CY201900070,2019,Odisha,East,Rabi,Groundnut,Loamy,Tube well,8.02,952.7,24.7,75.9,7.01,143.7,3.83,1.99,2.16,17.33,97.5,High
+CY202300071,2023,Odisha,East,Rabi,Pulses,Black,Rainfed,6.03,972.8,27.9,77.2,6.35,158.8,4.52,1.03,0.82,4.94,53.3,Medium
+CY201600072,2016,Odisha,East,Zaid,Sugarcane,Alluvial,Rainfed,9.55,395.0,27.9,53.6,6.62,179.8,3.41,81.37,58.1,554.66,72.8,High
+CY201800073,2018,Madhya Pradesh,Central,Kharif,Rice,Alluvial,Drip,9.47,1476.6,25.8,92.0,7.57,207.6,2.11,4.36,5.06,47.94,98.0,High
+CY201700074,2017,Rajasthan,West,Kharif,Cotton,Loamy,Canal,11.68,527.7,28.9,67.1,7.15,156.0,2.27,2.11,2.22,25.97,98.0,High
+CY202200075,2022,Gujarat,West,Zaid,Pulses,Sandy,Tube well,4.09,264.7,30.8,50.9,6.14,99.9,2.88,1.09,0.84,3.45,56.7,Medium
+CY202200076,2022,Gujarat,West,Rabi,Rice,Sandy,Rainfed,31.73,113.0,27.7,55.7,6.49,69.6,1.23,3.84,2.06,65.24,46.6,Low
+CY202300077,2023,Gujarat,West,Rabi,Rice,Sandy,Tube well,13.37,273.9,32.9,49.7,6.81,126.7,3.79,4.23,3.15,42.09,60.0,Medium
+CY202000078,2020,Andhra Pradesh,South,Rabi,Rice,Alluvial,Rainfed,52.53,530.1,28.6,60.4,6.99,38.1,2.53,2.8,2.98,156.42,62.2,Medium
+CY201800079,2018,Bihar,East,Kharif,Wheat,Clayey,Rainfed,20.04,1233.7,26.2,78.1,6.84,169.6,4.42,2.89,1.44,28.95,22.9,Low
+CY202200080,2022,West Bengal,East,Rabi,Cotton,Loamy,Tube well,43.61,714.3,29.7,69.1,6.47,128.9,2.56,1.97,2.25,98.11,98.0,High
+CY202100081,2021,Gujarat,West,Rabi,Rice,Black,Canal,32.67,408.9,27.9,56.0,5.85,183.9,2.26,2.9,5.32,173.96,98.0,High
+CY201700082,2017,Uttar Pradesh,North,Kharif,Wheat,Clayey,Rainfed,22.4,829.3,27.9,75.7,5.49,89.4,1.08,3.62,2.13,47.82,45.4,Low
+CY201800083,2018,Haryana,North,Rabi,Sugarcane,Clayey,Rainfed,18.55,236.2,28.0,62.8,6.29,147.8,3.34,58.57,52.39,971.75,64.3,Medium
+CY201600084,2016,Karnataka,South,Kharif,Maize,Alluvial,Rainfed,9.96,1048.7,21.5,76.8,6.1,144.4,3.21,2.65,2.39,23.82,66.6,Medium
+CY201900085,2019,Maharashtra,West,Rabi,Wheat,Laterite,Sprinkler,4.01,314.8,28.2,43.7,7.25,107.8,1.09,3.44,2.68,10.74,67.5,Medium
+CY201500086,2015,Andhra Pradesh,South,Kharif,Rice,Alluvial,Tube well,15.29,499.8,30.4,67.0,7.56,122.7,4.54,2.8,4.48,68.49,83.8,High
+CY201600087,2016,Andhra Pradesh,South,Zaid,Maize,Sandy,Tube well,7.35,186.1,29.4,43.2,6.03,202.7,4.97,2.26,2.06,15.12,59.5,Medium
+CY202300088,2023,Haryana,North,Rabi,Millets,Clayey,Canal,14.56,115.3,25.1,49.3,6.44,110.8,2.01,1.18,1.46,21.21,72.7,High
+CY202000089,2020,Assam,North-East,Rabi,Cotton,Black,Canal,12.42,1444.5,25.4,84.2,6.82,163.8,3.72,1.62,2.11,26.24,79.4,High
+CY201600090,2016,Haryana,North,Kharif,Sugarcane,Alluvial,Canal,13.58,601.1,28.2,65.8,6.69,173.4,4.11,82.09,77.35,1050.71,87.9,High
+CY201600091,2016,Odisha,East,Kharif,Pulses,Red,Canal,20.84,988.9,30.2,61.6,7.46,221.3,3.76,1.24,0.62,12.84,41.2,Low
+CY201500092,2015,Uttar Pradesh,North,Kharif,Wheat,Red,Rainfed,25.15,980.5,32.3,73.3,5.64,137.7,0.2,3.32,0.71,17.94,15.1,Low
+CY201600093,2016,Gujarat,West,Kharif,Millets,Clayey,Canal,11.99,758.5,26.6,62.8,5.79,125.7,3.23,1.39,1.06,12.71,58.8,Medium
+CY201700094,2017,West Bengal,East,Rabi,Wheat,Black,Canal,5.54,893.6,25.9,74.6,7.32,100.2,1.9,3.78,2.8,15.53,54.8,Medium
+CY202200095,2022,Odisha,East,Zaid,Cotton,Clayey,Tube well,57.68,608.5,25.9,66.2,7.18,118.6,3.15,1.54,2.49,143.49,98.0,High
+CY201800096,2018,Haryana,North,Rabi,Pulses,Clayey,Tube well,12.88,221.1,22.6,53.8,7.11,148.6,2.6,0.88,1.28,16.49,86.3,High
+CY201700097,2017,Gujarat,West,Rabi,Rice,Alluvial,Canal,10.41,709.2,29.8,59.1,5.92,43.9,3.87,4.69,4.35,45.27,80.8,High
+CY201700098,2017,Madhya Pradesh,Central,Rabi,Cotton,Clayey,Drip,18.66,395.2,23.6,46.3,7.46,60.2,4.16,1.92,1.83,34.22,76.6,High
+CY201900099,2019,West Bengal,East,Rabi,Groundnut,Loamy,Rainfed,4.56,508.2,24.0,48.9,6.84,135.1,3.76,1.3,1.53,6.96,85.0,High
+CY201900100,2019,Odisha,East,Rabi,Cotton,Clayey,Canal,10.25,647.0,30.6,53.8,6.35,66.7,2.88,2.08,2.11,21.63,89.6,High
+CY201900101,2019,Madhya Pradesh,Central,Kharif,Sugarcane,Clayey,Drip,12.2,1619.6,26.4,88.0,5.95,60.8,1.46,70.92,84.08,1025.35,93.4,High
+CY201700102,2017,Madhya Pradesh,Central,Zaid,Wheat,Black,Canal,10.98,557.2,26.2,64.6,6.41,182.5,3.43,2.9,3.95,43.4,95.0,High
+CY202300103,2023,Assam,North-East,Kharif,Maize,Black,Rainfed,11.67,2688.7,25.2,92.0,5.42,120.2,1.67,3.68,0.45,5.25,15.0,Low
+CY201800104,2018,Uttar Pradesh,North,Rabi,Millets,Sandy,Canal,15.33,412.6,26.1,41.0,5.99,123.5,1.47,1.46,1.47,22.56,92.8,High
+CY202100105,2021,Uttar Pradesh,North,Rabi,Wheat,Black,Canal,12.14,507.7,24.9,56.2,6.46,98.2,3.13,2.48,3.86,46.83,92.0,High
+CY201800106,2018,Madhya Pradesh,Central,Rabi,Millets,Clayey,Rainfed,15.16,491.1,28.8,64.4,7.81,82.3,3.22,1.36,0.91,13.87,70.4,High
+CY202100107,2021,Maharashtra,West,Zaid,Wheat,Clayey,Canal,8.55,237.7,26.9,54.9,5.74,138.3,2.78,2.56,3.39,28.98,77.4,High
+CY201900108,2019,Madhya Pradesh,Central,Kharif,Wheat,Loamy,Rainfed,23.56,850.7,22.4,65.7,6.28,27.6,3.11,4.02,2.38,56.14,50.5,Medium
+CY201500109,2015,West Bengal,East,Rabi,Wheat,Laterite,Rainfed,13.62,594.9,28.2,66.1,5.02,125.6,1.14,3.9,1.59,21.64,53.6,Medium
+CY202100110,2021,West Bengal,East,Kharif,Groundnut,Laterite,Canal,9.5,1478.7,27.5,83.6,6.08,188.4,1.72,1.91,0.99,9.43,45.3,Low
+CY202100111,2021,Uttar Pradesh,North,Kharif,Rice,Sandy,Tube well,6.56,822.9,27.9,68.8,6.16,161.9,2.57,4.63,3.71,24.32,88.6,High
+CY202100112,2021,Kerala,South,Kharif,Groundnut,Laterite,Rainfed,11.44,2965.5,31.1,92.0,6.95,178.3,2.4,2.04,0.45,5.15,15.0,Low
+CY202100113,2021,Andhra Pradesh,South,Kharif,Wheat,Laterite,Canal,7.91,791.1,29.4,71.7,6.39,129.9,3.62,2.82,2.21,17.5,49.7,Low
+CY201600114,2016,Maharashtra,West,Kharif,Pulses,Loamy,Tube well,16.96,1132.3,28.4,67.0,7.11,100.7,2.22,1.18,1.01,17.21,47.0,Low
+CY202200115,2022,Gujarat,West,Rabi,Pulses,Sandy,Tube well,6.31,291.7,29.3,46.5,6.48,175.8,3.03,1.37,0.9,5.68,68.9,Medium
+CY201900116,2019,Uttar Pradesh,North,Kharif,Millets,Black,Tube well,22.53,689.5,26.9,74.2,6.06,196.9,4.6,1.63,1.73,38.93,88.6,High
+CY202400117,2024,Tamil Nadu,South,Kharif,Pulses,Alluvial,Sprinkler,4.3,718.8,28.1,59.0,6.32,35.8,3.45,1.23,1.3,5.61,73.4,High
+CY201900118,2019,Tamil Nadu,South,Rabi,Maize,Sandy,Rainfed,8.53,402.9,31.0,54.5,7.76,133.6,2.56,3.37,1.53,13.07,55.2,Medium
+CY202200119,2022,Kerala,South,Rabi,Maize,Red,Rainfed,10.97,1346.4,27.7,79.8,7.15,173.0,2.9,2.94,2.15,23.6,55.3,Medium
+CY201800120,2018,Kerala,South,Kharif,Wheat,Black,Canal,18.22,3343.4,26.2,92.0,6.66,232.2,3.4,4.08,0.45,8.2,15.0,Low
+CY202100121,2021,Andhra Pradesh,South,Kharif,Millets,Laterite,Canal,12.08,580.4,29.6,60.4,6.3,58.2,3.36,1.34,1.25,15.06,72.8,High
+CY201900122,2019,Madhya Pradesh,Central,Kharif,Rice,Clayey,Sprinkler,11.76,1083.7,26.1,73.2,7.17,122.2,2.45,3.29,4.53,53.32,98.0,High
+CY202400123,2024,Kerala,South,Kharif,Rice,Clayey,Sprinkler,6.38,2231.5,27.4,92.0,6.36,129.4,2.91,3.55,3.39,21.62,69.1,Medium
+CY202100124,2021,Tamil Nadu,South,Kharif,Groundnut,Red,Sprinkler,17.4,970.2,28.8,67.9,7.27,88.6,1.58,1.72,1.66,28.97,73.7,High
+CY201700125,2017,Uttar Pradesh,North,Rabi,Millets,Alluvial,Rainfed,6.46,454.8,26.7,58.3,6.53,67.2,4.38,1.41,1.33,8.56,81.6,High
+CY201600126,2016,Tamil Nadu,South,Rabi,Wheat,Black,Rainfed,8.24,648.8,30.2,80.0,6.71,97.2,2.6,2.47,2.61,21.47,59.0,Medium
+CY201500127,2015,Karnataka,South,Rabi,Groundnut,Laterite,Tube well,4.31,532.2,25.4,47.7,7.17,126.5,2.6,1.32,2.16,9.29,98.0,High
+CY201800128,2018,Karnataka,South,Kharif,Pulses,Red,Canal,7.82,754.2,25.5,60.7,6.17,172.0,3.95,0.99,1.04,8.17,77.5,High
+CY202200129,2022,Haryana,North,Rabi,Rice,Laterite,Rainfed,3.98,437.8,25.1,47.2,6.32,134.0,4.29,4.36,2.03,8.11,56.8,Medium
+CY201900130,2019,Madhya Pradesh,Central,Zaid,Pulses,Red,Sprinkler,11.2,608.0,27.5,62.0,7.45,194.5,1.49,0.87,1.22,13.66,88.0,High
+CY202300131,2023,Uttar Pradesh,North,Rabi,Maize,Black,Rainfed,13.34,377.1,27.0,53.9,6.89,110.7,1.34,2.64,3.23,43.09,82.9,High
+CY202000132,2020,Uttar Pradesh,North,Rabi,Groundnut,Sandy,Rainfed,12.91,363.8,26.5,58.8,6.89,75.4,4.94,1.88,0.76,9.88,53.4,Medium
+CY201700133,2017,Punjab,North,Rabi,Rice,Black,Rainfed,14.96,327.7,25.7,51.3,6.31,75.4,4.4,4.52,2.52,37.66,56.2,Medium
+CY201500134,2015,Karnataka,South,Kharif,Pulses,Clayey,Rainfed,13.16,971.6,24.1,74.0,5.59,27.5,2.95,1.1,0.71,9.33,43.8,Low
+CY201800135,2018,Punjab,North,Rabi,Rice,Black,Sprinkler,14.19,353.3,25.1,62.2,7.35,222.6,3.43,3.99,4.55,64.55,86.7,High
+CY201800136,2018,Kerala,South,Kharif,Rice,Laterite,Rainfed,3.24,2617.5,24.8,92.0,7.28,91.1,3.27,3.91,1.68,5.43,34.8,Low
+CY202300137,2023,West Bengal,East,Kharif,Rice,Sandy,Drip,7.67,910.2,28.7,65.5,7.81,168.7,1.91,3.7,3.91,30.02,92.2,High
+CY201900138,2019,Odisha,East,Kharif,Maize,Red,Drip,12.47,1708.3,22.6,92.0,6.27,47.6,3.36,3.67,2.2,27.44,31.7,Low
+CY202000139,2020,West Bengal,East,Kharif,Millets,Alluvial,Tube well,11.58,939.0,26.5,65.1,8.26,122.1,2.94,1.55,1.16,13.49,50.5,Medium
+CY201500140,2015,West Bengal,East,Kharif,Cotton,Alluvial,Rainfed,11.81,1300.2,26.6,84.6,5.22,61.0,5.33,1.74,1.03,12.14,48.6,Low
+CY201800141,2018,West Bengal,East,Rabi,Sugarcane,Alluvial,Rainfed,9.02,714.9,28.0,87.3,7.1,121.9,1.94,74.94,65.96,594.71,78.5,High
+CY202200142,2022,Maharashtra,West,Rabi,Wheat,Alluvial,Rainfed,9.11,447.5,31.0,52.1,7.07,164.6,3.73,2.89,2.74,25.0,76.5,High
+CY202400143,2024,Karnataka,South,Rabi,Millets,Alluvial,Tube well,12.11,408.7,25.5,49.5,5.45,97.6,2.57,1.55,1.66,20.11,95.9,High
+CY201500144,2015,Gujarat,West,Kharif,Rice,Clayey,Canal,26.17,904.4,29.5,78.1,5.96,130.3,3.3,4.2,3.71,97.17,85.3,High
+CY202000145,2020,Uttar Pradesh,North,Kharif,Maize,Alluvial,Tube well,2.24,1141.3,25.6,71.5,6.74,63.2,3.95,2.88,3.22,7.2,72.3,High
+CY202100146,2021,Andhra Pradesh,South,Rabi,Wheat,Laterite,Rainfed,6.03,261.6,28.3,54.3,6.42,126.6,3.43,3.25,1.18,7.08,45.5,Low
+CY201900147,2019,Karnataka,South,Zaid,Rice,Alluvial,Sprinkler,12.78,133.9,26.9,59.4,7.64,135.0,4.47,2.94,4.43,56.66,81.7,High
+CY201500148,2015,Odisha,East,Kharif,Millets,Red,Canal,3.49,953.1,26.3,68.7,5.99,128.4,2.34,1.28,1.01,3.53,44.9,Low
+CY201700149,2017,Karnataka,South,Zaid,Maize,Alluvial,Sprinkler,4.05,163.1,23.6,50.8,7.98,230.4,3.5,2.94,3.22,13.03,78.9,High
+CY202400150,2024,Haryana,North,Kharif,Wheat,Alluvial,Canal,5.34,640.3,25.3,73.4,7.04,76.8,2.23,3.72,4.1,21.89,85.4,High
+CY201700151,2017,Gujarat,West,Kharif,Wheat,Black,Canal,7.02,770.1,29.9,73.1,7.78,200.3,2.15,2.44,2.34,16.42,54.9,Medium
+CY202000152,2020,Rajasthan,West,Kharif,Maize,Laterite,Canal,11.16,480.4,30.4,56.0,5.35,126.5,6.38,3.14,2.24,25.04,68.7,Medium
+CY202100153,2021,Assam,North-East,Zaid,Sugarcane,Red,Tube well,23.95,869.1,26.1,70.5,6.57,123.2,2.59,83.55,82.6,1978.5,88.8,High
+CY202200154,2022,Uttar Pradesh,North,Kharif,Wheat,Sandy,Canal,16.88,886.4,26.0,67.2,7.33,172.6,1.95,2.89,2.46,41.6,56.7,Medium
+CY201600155,2016,Andhra Pradesh,South,Kharif,Wheat,Alluvial,Drip,24.19,649.1,29.4,64.7,6.45,144.1,4.49,2.86,3.33,80.48,74.1,High
+CY201800156,2018,Kerala,South,Kharif,Rice,Red,Tube well,33.83,3214.0,28.8,92.0,6.61,57.2,3.29,4.05,1.78,60.22,21.4,Low
+CY201600157,2016,Karnataka,South,Kharif,Maize,Loamy,Rainfed,11.46,786.1,26.3,77.1,6.59,67.8,2.03,3.39,3.16,36.18,84.4,High
+CY202400158,2024,Bihar,East,Rabi,Pulses,Laterite,Tube well,18.63,515.8,26.5,70.7,5.85,132.9,1.99,1.17,1.39,25.9,97.5,High
+CY201600159,2016,Haryana,North,Rabi,Pulses,Alluvial,Tube well,7.34,238.9,24.3,53.1,7.39,91.0,2.08,1.09,1.28,9.41,80.8,High
+CY201700160,2017,Andhra Pradesh,South,Kharif,Pulses,Laterite,Sprinkler,10.25,1084.0,30.2,74.6,6.11,145.4,2.89,1.44,0.57,5.86,33.9,Low
+CY202300161,2023,West Bengal,East,Kharif,Cotton,Sandy,Tube well,12.48,1471.8,24.9,92.0,6.73,117.2,2.32,1.63,1.32,16.54,53.9,Medium
+CY202100162,2021,Gujarat,West,Kharif,Groundnut,Black,Tube well,9.15,750.4,24.7,77.1,6.16,193.8,3.23,1.8,2.32,21.2,98.0,High
+CY201800163,2018,Odisha,East,Kharif,Pulses,Alluvial,Rainfed,25.24,1649.5,30.2,81.2,7.86,95.7,3.01,1.04,0.45,11.36,15.0,Low
+CY201700164,2017,Odisha,East,Kharif,Rice,Black,Tube well,13.38,1204.4,28.6,77.9,7.03,166.6,1.86,4.53,5.37,71.87,98.0,High
+CY201800165,2018,West Bengal,East,Rabi,Cotton,Black,Canal,5.12,1051.1,27.2,87.4,6.55,138.7,3.88,1.78,1.94,9.92,86.0,High
+CY201800166,2018,Andhra Pradesh,South,Kharif,Wheat,Red,Tube well,21.5,977.4,30.0,88.5,6.94,181.9,1.77,2.64,1.96,42.14,38.8,Low
+CY202200167,2022,Uttar Pradesh,North,Zaid,Cotton,Black,Canal,9.83,248.9,27.1,52.5,6.57,100.7,2.07,1.43,1.96,19.3,80.0,High
+CY202400168,2024,Andhra Pradesh,South,Rabi,Pulses,Red,Sprinkler,19.83,384.3,31.2,60.1,6.6,148.7,3.13,0.9,1.38,27.27,86.2,High
+CY201600169,2016,Bihar,East,Kharif,Rice,Laterite,Rainfed,10.32,968.4,28.1,66.4,6.9,123.3,2.92,4.57,3.03,31.33,80.1,High
+CY201600170,2016,Kerala,South,Kharif,Maize,Loamy,Tube well,10.62,3491.9,28.6,92.0,5.31,156.9,1.96,3.26,0.45,4.78,15.0,Low
+CY202200171,2022,Rajasthan,West,Rabi,Millets,Red,Canal,6.46,303.1,31.1,52.7,6.64,148.1,3.25,1.23,1.68,10.88,97.7,High
+CY201500172,2015,Rajasthan,West,Kharif,Cotton,Black,Drip,8.99,419.9,27.5,61.8,7.27,109.7,2.28,1.7,2.15,19.36,91.0,High
+CY202300173,2023,Odisha,East,Rabi,Maize,Black,Sprinkler,10.97,800.8,32.5,65.4,6.65,99.7,3.66,3.83,2.98,32.66,74.7,High
+CY201800174,2018,Maharashtra,West,Rabi,Wheat,Black,Sprinkler,6.54,667.3,28.9,57.1,6.46,64.2,3.34,3.11,3.43,22.45,68.4,Medium
+CY202400175,2024,Uttar Pradesh,North,Kharif,Wheat,Clayey,Sprinkler,8.98,1056.3,27.3,79.5,6.77,174.2,2.08,2.88,2.22,19.96,42.1,Low
+CY202100176,2021,Kerala,South,Kharif,Rice,Laterite,Rainfed,10.27,3436.9,26.7,92.0,6.64,189.0,2.14,3.31,1.05,10.8,20.0,Low
+CY201900177,2019,Assam,North-East,Rabi,Rice,Alluvial,Tube well,9.85,1195.3,23.8,74.4,6.83,120.1,2.15,4.18,4.73,46.55,98.0,High
+CY201800178,2018,Assam,North-East,Rabi,Maize,Black,Rainfed,23.95,1119.8,24.1,67.9,7.65,52.6,2.14,3.11,2.27,54.44,58.0,Medium
+CY202400179,2024,Rajasthan,West,Rabi,Wheat,Alluvial,Sprinkler,3.93,278.4,29.2,55.0,8.15,269.9,3.47,3.8,3.31,13.01,74.7,High
+CY202200180,2022,Assam,North-East,Kharif,Cotton,Alluvial,Rainfed,9.65,2364.2,26.3,92.0,7.33,181.4,4.6,1.59,0.45,4.34,15.0,Low
+CY202400181,2024,Assam,North-East,Kharif,Maize,Laterite,Canal,10.6,2640.1,26.5,92.0,6.73,189.4,4.8,3.62,0.45,4.77,15.0,Low
+CY201700182,2017,Uttar Pradesh,North,Kharif,Wheat,Black,Drip,21.87,1129.3,27.9,72.8,6.19,130.1,3.27,3.84,2.26,49.33,33.8,Low
+CY202100183,2021,Uttar Pradesh,North,Kharif,Sugarcane,Laterite,Rainfed,10.64,805.1,25.3,57.8,6.53,161.6,3.09,61.09,55.63,591.81,72.9,High
+CY201500184,2015,Kerala,South,Kharif,Rice,Loamy,Canal,9.96,2462.3,28.3,92.0,7.58,195.2,2.4,4.22,3.34,33.27,65.7,Medium
+CY202200185,2022,Madhya Pradesh,Central,Kharif,Wheat,Black,Sprinkler,10.83,988.3,27.8,73.5,5.83,140.8,1.32,3.27,2.61,28.32,47.7,Low
+CY202100186,2021,Rajasthan,West,Rabi,Sugarcane,Red,Rainfed,20.42,192.9,28.6,51.9,6.34,117.8,4.64,76.12,51.9,1059.68,59.9,Medium
+CY201900187,2019,Haryana,North,Kharif,Cotton,Red,Tube well,18.77,736.1,22.8,58.7,7.36,142.2,3.41,1.49,2.04,38.28,97.0,High
+CY202000188,2020,Madhya Pradesh,Central,Rabi,Cotton,Laterite,Tube well,16.51,518.9,28.5,71.5,6.06,161.4,2.77,1.99,2.12,35.01,96.6,High
+CY201600189,2016,Uttar Pradesh,North,Kharif,Groundnut,Alluvial,Canal,8.3,549.6,29.5,71.8,6.01,161.0,2.25,1.4,2.08,17.26,98.0,High
+CY202100190,2021,Assam,North-East,Kharif,Pulses,Clayey,Canal,9.39,2768.4,22.2,92.0,7.74,203.5,1.17,1.42,0.45,4.23,15.0,Low
+CY201700191,2017,Madhya Pradesh,Central,Rabi,Millets,Loamy,Canal,3.71,692.4,29.0,58.8,5.96,114.7,2.14,1.64,1.67,6.2,85.2,High
+CY201500192,2015,Tamil Nadu,South,Kharif,Groundnut,Red,Canal,4.62,1094.8,27.8,90.0,8.0,95.5,2.2,1.62,1.51,6.98,66.9,Medium
+CY202300193,2023,Odisha,East,Rabi,Wheat,Sandy,Canal,20.83,385.3,29.5,54.7,6.63,84.8,3.74,3.79,3.12,65.02,73.5,High
+CY201700194,2017,Uttar Pradesh,North,Kharif,Pulses,Laterite,Rainfed,74.96,1082.8,23.3,65.4,6.91,154.6,3.4,1.46,0.55,41.14,44.3,Low
+CY201800195,2018,Kerala,South,Rabi,Wheat,Clayey,Rainfed,16.69,979.3,27.1,81.2,7.64,134.8,2.44,3.17,1.66,27.74,35.7,Low
+CY202300196,2023,Assam,North-East,Kharif,Sugarcane,Sandy,Canal,6.7,3180.2,19.5,92.0,7.0,148.5,4.41,62.95,40.31,269.92,37.1,Low
+CY202000197,2020,Punjab,North,Kharif,Wheat,Black,Sprinkler,13.51,524.0,22.1,61.6,6.26,84.1,2.24,2.84,3.81,51.43,93.4,High
+CY202000198,2020,Assam,North-East,Rabi,Pulses,Red,Tube well,3.93,721.0,27.2,74.0,6.7,71.6,3.92,1.26,1.09,4.28,69.7,Medium
+CY201500199,2015,Maharashtra,West,Kharif,Rice,Black,Canal,13.33,815.9,30.2,74.0,7.37,144.4,1.8,4.49,4.81,64.11,96.6,High
+CY202400200,2024,Gujarat,West,Rabi,Groundnut,Alluvial,Canal,14.04,458.2,24.8,56.6,6.69,194.4,3.17,2.0,2.35,32.97,98.0,High
+CY201700201,2017,Rajasthan,West,Kharif,Rice,Black,Sprinkler,9.21,506.9,31.0,59.8,6.82,104.8,2.59,4.32,3.61,33.25,71.3,High
+CY201800202,2018,Odisha,East,Kharif,Sugarcane,Red,Rainfed,17.43,1858.8,26.2,92.0,6.41,124.2,3.44,66.04,56.32,981.39,77.2,High
+CY201600203,2016,Kerala,South,Kharif,Pulses,Clayey,Drip,13.13,3732.0,30.8,92.0,7.19,158.1,1.54,1.28,0.45,5.91,15.0,Low
+CY202100204,2021,Gujarat,West,Zaid,Rice,Sandy,Rainfed,16.7,146.2,30.1,52.5,7.63,141.5,1.98,4.14,1.15,19.16,39.2,Low
+CY202200205,2022,West Bengal,East,Kharif,Wheat,Red,Drip,14.29,1659.1,27.8,92.0,6.02,140.8,0.8,4.02,0.45,6.43,15.0,Low
+CY201500206,2015,Kerala,South,Kharif,Cotton,Loamy,Tube well,12.23,1856.8,27.7,92.0,7.43,72.1,3.48,1.73,1.31,15.99,35.0,Low
+CY202100207,2021,Tamil Nadu,South,Rabi,Pulses,Laterite,Canal,8.17,400.5,29.7,43.9,6.66,118.1,3.55,1.42,1.11,9.06,76.7,High
+CY202200208,2022,Assam,North-East,Zaid,Groundnut,Loamy,Rainfed,17.88,1021.4,26.2,82.5,6.84,121.4,0.87,1.51,1.77,31.58,81.1,High
+CY201700209,2017,Madhya Pradesh,Central,Rabi,Groundnut,Loamy,Tube well,22.27,313.4,29.7,59.0,7.55,220.9,3.86,1.74,1.86,41.4,82.6,High
+CY202300210,2023,Madhya Pradesh,Central,Rabi,Millets,Red,Tube well,12.83,417.9,26.4,64.6,7.6,62.2,2.24,1.33,1.83,23.46,98.0,High
+CY201600211,2016,Madhya Pradesh,Central,Kharif,Groundnut,Loamy,Tube well,10.56,899.1,29.4,80.1,7.21,122.8,2.8,1.83,1.72,18.18,79.9,High
+CY202300212,2023,Andhra Pradesh,South,Rabi,Rice,Alluvial,Tube well,5.03,577.3,33.0,57.2,6.63,145.4,4.51,4.39,4.5,22.63,83.8,High
+CY202000213,2020,Madhya Pradesh,Central,Rabi,Millets,Black,Canal,12.9,339.6,27.3,60.8,5.57,180.1,1.91,1.45,1.76,22.71,98.0,High
+CY201800214,2018,Karnataka,South,Rabi,Groundnut,Clayey,Canal,24.25,465.1,25.5,55.7,7.15,84.0,4.59,2.06,2.09,50.65,94.6,High
+CY201900215,2019,Kerala,South,Kharif,Rice,Sandy,Sprinkler,13.78,2990.0,26.7,92.0,6.17,98.3,0.9,2.94,1.92,26.47,33.4,Low
+CY201800216,2018,Assam,North-East,Zaid,Rice,Loamy,Rainfed,8.44,766.9,24.1,75.6,5.97,84.9,3.02,2.89,3.39,28.59,74.0,High
+CY202200217,2022,Assam,North-East,Kharif,Wheat,Clayey,Rainfed,26.54,2549.0,25.5,92.0,5.94,130.8,1.23,3.21,0.45,11.94,15.0,Low
+CY201500218,2015,Punjab,North,Kharif,Maize,Alluvial,Tube well,6.29,452.2,22.9,49.2,6.99,130.9,1.61,2.3,3.85,24.19,96.4,High
+CY202100219,2021,Karnataka,South,Rabi,Sugarcane,Laterite,Rainfed,2.11,668.0,29.7,68.8,6.08,144.9,2.47,77.99,48.36,102.05,66.3,Medium
+CY202300220,2023,Kerala,South,Zaid,Groundnut,Alluvial,Rainfed,38.0,1225.7,25.5,85.3,5.49,168.9,1.82,1.73,1.45,54.93,69.8,Medium
+CY201900221,2019,Kerala,South,Rabi,Groundnut,Loamy,Drip,14.12,1719.4,25.8,92.0,7.64,106.9,2.01,1.72,1.43,20.13,44.6,Low
+CY201900222,2019,Kerala,South,Kharif,Millets,Clayey,Rainfed,8.72,3132.0,28.6,92.0,7.58,161.0,2.64,1.26,0.45,3.92,15.0,Low
+CY201500223,2015,West Bengal,East,Zaid,Maize,Sandy,Sprinkler,17.39,597.8,28.5,70.1,7.49,157.3,4.88,3.74,2.77,48.1,86.4,High
+CY201600224,2016,Odisha,East,Kharif,Cotton,Red,Rainfed,7.47,1058.1,32.8,77.0,6.71,169.9,2.08,1.33,1.17,8.7,60.7,Medium
+CY201500225,2015,Andhra Pradesh,South,Rabi,Maize,Alluvial,Drip,6.65,493.6,32.1,57.6,7.0,151.8,1.42,2.32,3.84,25.56,92.2,High
+CY202100226,2021,Rajasthan,West,Kharif,Cotton,Black,Tube well,17.87,430.5,28.7,56.0,7.7,136.2,2.03,1.32,1.88,33.55,84.9,High
+CY201700227,2017,Haryana,North,Zaid,Cotton,Laterite,Tube well,5.41,168.8,27.8,63.1,5.17,134.2,2.52,1.72,1.43,7.75,65.7,Medium
+CY202400228,2024,Punjab,North,Rabi,Cotton,Loamy,Drip,6.97,260.8,24.0,54.3,5.95,120.2,2.25,1.96,2.16,15.06,85.7,High
+CY202200229,2022,Karnataka,South,Kharif,Millets,Black,Rainfed,13.09,985.6,24.4,68.7,6.28,114.4,4.02,1.19,0.6,7.82,25.5,Low
+CY201600230,2016,Karnataka,South,Zaid,Groundnut,Clayey,Rainfed,7.33,244.9,26.3,52.6,7.36,143.1,2.34,1.65,1.32,9.65,69.6,Medium
+CY201800231,2018,Tamil Nadu,South,Zaid,Cotton,Loamy,Tube well,5.02,206.3,30.8,51.7,7.67,91.9,3.4,2.06,1.76,8.85,67.1,Medium
+CY202000232,2020,West Bengal,East,Zaid,Cotton,Black,Tube well,18.71,274.5,26.6,47.7,6.81,92.4,3.15,2.03,1.97,36.84,81.1,High
+CY202200233,2022,Gujarat,West,Rabi,Sugarcane,Laterite,Rainfed,13.03,223.3,28.9,55.0,6.32,123.4,2.94,68.98,38.71,504.59,52.2,Medium
+CY202200234,2022,Maharashtra,West,Kharif,Sugarcane,Clayey,Tube well,13.17,987.8,27.0,76.6,6.75,101.6,3.11,65.26,82.01,1079.71,90.0,High
+CY202000235,2020,Uttar Pradesh,North,Kharif,Wheat,Sandy,Tube well,17.95,980.6,24.3,67.7,6.51,95.9,3.5,2.91,1.94,34.88,40.3,Low
+CY202000236,2020,Tamil Nadu,South,Rabi,Cotton,Laterite,Tube well,8.82,468.5,29.5,51.1,6.72,151.9,2.56,1.81,1.68,14.85,81.5,High
+CY202400237,2024,Gujarat,West,Rabi,Pulses,Alluvial,Sprinkler,10.57,449.4,33.7,73.5,6.26,98.1,3.31,0.88,1.12,11.88,72.0,High
+CY201800238,2018,Odisha,East,Rabi,Wheat,Black,Tube well,11.13,520.7,28.5,65.4,5.87,206.6,3.02,3.54,4.02,44.7,93.6,High
+CY202100239,2021,Gujarat,West,Zaid,Maize,Clayey,Drip,24.06,222.1,30.5,49.6,7.13,108.7,5.39,2.73,2.31,55.62,58.2,Medium
+CY201800240,2018,Tamil Nadu,South,Kharif,Wheat,Red,Drip,21.15,1176.7,26.8,72.7,6.99,113.6,2.54,2.6,2.32,49.09,32.4,Low
+CY202000241,2020,Karnataka,South,Zaid,Wheat,Red,Sprinkler,9.82,183.1,24.1,45.2,6.63,20.0,3.01,3.13,2.51,24.6,56.4,Medium
+CY202400242,2024,Kerala,South,Rabi,Cotton,Loamy,Rainfed,5.28,1265.5,29.0,78.3,6.76,163.3,0.7,1.32,1.85,9.77,75.6,High
+CY202400243,2024,Tamil Nadu,South,Kharif,Pulses,Clayey,Rainfed,3.58,1262.4,29.1,84.6,7.32,84.0,3.32,1.1,0.45,1.61,16.8,Low
+CY202200244,2022,Gujarat,West,Rabi,Maize,Alluvial,Rainfed,5.28,213.7,29.3,47.1,6.2,86.2,4.13,3.64,1.96,10.37,52.7,Medium
+CY201900245,2019,Odisha,East,Kharif,Wheat,Loamy,Tube well,7.22,1204.7,29.1,77.3,7.95,145.4,1.65,2.59,1.53,11.07,19.4,Low
+CY201600246,2016,Maharashtra,West,Rabi,Pulses,Red,Tube well,15.51,288.7,26.0,47.2,5.75,107.4,3.87,1.28,1.11,17.29,76.0,High
+CY201800247,2018,Haryana,North,Kharif,Wheat,Loamy,Canal,12.93,192.7,27.5,44.9,8.32,135.2,0.95,3.44,2.79,36.09,65.6,Medium
+CY202200248,2022,Punjab,North,Rabi,Maize,Clayey,Sprinkler,20.15,376.1,22.1,50.3,6.2,167.4,3.79,2.75,3.45,69.47,89.5,High
+CY202400249,2024,Rajasthan,West,Rabi,Sugarcane,Black,Tube well,3.76,215.7,31.5,42.9,7.1,70.8,1.91,54.08,75.4,283.15,66.6,Medium
+CY202000250,2020,Andhra Pradesh,South,Kharif,Pulses,Alluvial,Sprinkler,13.99,692.0,27.0,62.9,6.9,116.3,3.28,1.17,1.41,19.75,87.3,High
+CY201600251,2016,Punjab,North,Rabi,Cotton,Loamy,Rainfed,12.71,241.4,24.4,59.4,6.86,259.1,0.96,2.15,1.76,22.34,77.0,High
+CY202000252,2020,West Bengal,East,Zaid,Groundnut,Loamy,Canal,16.32,615.0,29.4,71.9,6.77,141.4,3.52,1.78,2.1,34.33,98.0,High
+CY202100253,2021,Assam,North-East,Rabi,Rice,Alluvial,Tube well,3.06,1083.0,25.5,81.1,6.71,90.7,3.77,2.97,5.22,15.98,98.0,High
+CY201500254,2015,Maharashtra,West,Kharif,Cotton,Red,Rainfed,11.94,1083.0,27.1,85.5,6.35,69.4,1.55,1.37,1.19,14.22,60.4,Medium
+CY202100255,2021,Assam,North-East,Kharif,Millets,Loamy,Drip,7.65,2935.7,23.4,92.0,7.63,181.4,1.93,1.47,0.45,3.44,15.0,Low
+CY201700256,2017,Maharashtra,West,Rabi,Sugarcane,Sandy,Rainfed,8.93,754.3,28.2,65.2,7.33,162.9,2.71,81.66,35.0,312.56,63.1,Medium
+CY201700257,2017,West Bengal,East,Zaid,Rice,Red,Canal,22.86,485.1,29.4,77.1,7.13,72.8,4.97,3.23,3.33,76.13,67.3,Medium
+CY202000258,2020,Punjab,North,Zaid,Sugarcane,Red,Rainfed,21.26,215.3,24.1,56.7,6.91,137.9,3.49,77.15,42.88,911.71,51.3,Medium
+CY202400259,2024,Rajasthan,West,Rabi,Wheat,Sandy,Rainfed,14.56,197.9,29.6,46.7,5.79,131.0,0.53,3.06,1.27,18.42,41.5,Low
+CY202200260,2022,Andhra Pradesh,South,Kharif,Maize,Clayey,Tube well,2.53,754.6,24.5,57.0,6.28,148.5,2.23,2.66,3.77,9.52,98.0,High
+CY201600261,2016,Tamil Nadu,South,Kharif,Groundnut,Laterite,Canal,15.32,797.8,33.3,77.3,6.74,176.2,4.02,1.7,1.44,21.98,74.8,High
+CY202300262,2023,Haryana,North,Rabi,Rice,Red,Rainfed,39.73,143.0,27.4,51.6,6.67,92.6,4.0,4.28,2.54,100.95,55.4,Medium
+CY201900263,2019,Assam,North-East,Kharif,Millets,Black,Sprinkler,5.82,1545.3,27.5,92.0,5.08,85.8,3.38,1.26,0.45,2.62,15.0,Low
+CY202000264,2020,Maharashtra,West,Kharif,Rice,Red,Rainfed,40.23,735.3,26.9,64.8,7.25,139.4,1.38,3.61,3.03,121.81,78.0,High
+CY202400265,2024,Rajasthan,West,Rabi,Pulses,Alluvial,Canal,10.62,235.9,29.8,52.7,6.7,128.2,2.35,1.38,1.37,14.53,78.9,High
+CY201900266,2019,Karnataka,South,Kharif,Pulses,Red,Rainfed,7.5,893.9,23.6,68.9,6.36,105.3,2.21,1.11,0.76,5.72,57.1,Medium
+CY201700267,2017,Uttar Pradesh,North,Rabi,Wheat,Laterite,Canal,21.89,884.6,24.7,63.9,7.0,153.6,2.86,3.15,2.72,59.44,60.5,Medium
+CY202400268,2024,Rajasthan,West,Kharif,Sugarcane,Alluvial,Rainfed,10.39,412.5,30.1,48.3,6.38,72.2,3.88,54.71,43.95,456.54,52.4,Medium
+CY202300269,2023,Gujarat,West,Kharif,Cotton,Clayey,Canal,20.48,981.9,30.1,73.5,6.68,84.1,1.41,1.85,2.08,42.52,83.0,High
+CY201600270,2016,Assam,North-East,Kharif,Groundnut,Black,Tube well,20.98,2624.3,27.4,92.0,8.2,122.0,3.54,1.24,0.45,9.44,15.0,Low
+CY201700271,2017,Haryana,North,Kharif,Pulses,Laterite,Tube well,14.62,607.5,23.4,65.8,7.43,30.2,3.35,1.49,0.87,12.75,69.3,Medium
+CY201700272,2017,Gujarat,West,Kharif,Millets,Clayey,Sprinkler,26.82,520.0,23.7,55.7,7.44,52.0,1.5,1.35,1.35,36.34,72.6,High
+CY202100273,2021,Rajasthan,West,Kharif,Sugarcane,Red,Drip,9.78,265.7,30.1,51.7,7.47,93.1,1.37,71.05,66.42,649.82,65.8,Medium
+CY201500274,2015,Karnataka,South,Zaid,Wheat,Laterite,Tube well,3.32,175.9,22.3,49.8,7.02,135.5,2.68,2.53,2.52,8.37,68.8,Medium
+CY201600275,2016,Punjab,North,Kharif,Wheat,Red,Sprinkler,12.79,803.6,24.4,75.2,6.51,189.0,3.15,3.36,2.81,36.0,68.2,Medium
+CY201700276,2017,Punjab,North,Kharif,Wheat,Clayey,Canal,40.76,454.2,22.6,59.1,6.45,148.0,3.81,3.6,4.24,172.85,98.0,High
+CY201600277,2016,Gujarat,West,Kharif,Rice,Clayey,Rainfed,26.28,882.1,28.8,78.2,7.94,163.9,3.33,4.71,3.17,83.26,82.3,High
+CY202400278,2024,Odisha,East,Rabi,Wheat,Clayey,Rainfed,9.21,640.5,32.1,63.3,7.21,94.4,1.94,3.08,2.38,21.88,53.3,Medium
+CY202100279,2021,Karnataka,South,Rabi,Millets,Clayey,Canal,19.35,315.2,25.1,46.8,6.65,151.8,4.33,1.28,1.73,33.44,97.4,High
+CY201700280,2017,Haryana,North,Kharif,Rice,Sandy,Rainfed,4.04,473.4,26.2,53.5,6.45,163.5,3.26,4.41,2.36,9.53,65.6,Medium
+CY201500281,2015,Uttar Pradesh,North,Kharif,Millets,Red,Drip,9.27,936.6,25.3,91.8,7.21,133.8,3.14,1.21,1.03,9.56,45.5,Low
+CY202000282,2020,West Bengal,East,Rabi,Rice,Loamy,Canal,46.69,731.0,26.3,60.1,7.09,144.1,4.11,4.22,4.45,207.81,94.2,High
+CY202200283,2022,Uttar Pradesh,North,Kharif,Millets,Red,Drip,11.27,881.6,26.5,64.9,7.66,189.9,3.67,1.71,1.11,12.55,56.5,Medium
+CY202000284,2020,Karnataka,South,Kharif,Wheat,Red,Tube well,4.98,1166.9,22.5,84.0,7.64,124.9,2.63,3.18,2.16,10.75,38.1,Low
+CY201500285,2015,Gujarat,West,Kharif,Cotton,Black,Rainfed,7.89,667.9,30.8,61.1,7.19,83.3,3.85,1.42,1.59,12.51,78.4,High
+CY202200286,2022,Odisha,East,Kharif,Rice,Alluvial,Rainfed,4.78,1433.3,27.7,75.9,6.41,124.2,2.13,3.63,3.27,15.62,83.5,High
+CY202300287,2023,West Bengal,East,Kharif,Maize,Sandy,Drip,15.36,1295.4,25.0,92.0,5.52,117.2,2.89,2.75,2.9,44.5,67.3,Medium
+CY202000288,2020,Punjab,North,Kharif,Millets,Laterite,Rainfed,22.73,371.9,26.3,55.1,6.68,87.5,0.8,1.61,1.14,25.98,78.4,High
+CY202000289,2020,Rajasthan,West,Rabi,Rice,Alluvial,Rainfed,5.62,220.7,30.3,49.5,6.22,164.9,3.11,2.95,3.0,16.85,64.3,Medium
+CY201600290,2016,Karnataka,South,Kharif,Pulses,Alluvial,Canal,7.59,1054.4,29.8,70.3,7.59,131.3,2.57,1.48,1.11,8.45,55.1,Medium
+CY202200291,2022,Haryana,North,Rabi,Millets,Loamy,Drip,9.43,402.4,25.5,42.8,6.58,168.5,1.33,1.32,2.13,20.09,98.0,High
+CY202300292,2023,Karnataka,South,Kharif,Wheat,Sandy,Drip,10.91,1021.3,24.6,71.7,5.91,82.4,1.79,3.72,1.9,20.72,35.9,Low
+CY202000293,2020,Uttar Pradesh,North,Kharif,Cotton,Laterite,Rainfed,10.38,608.6,24.7,65.7,6.08,20.0,2.45,2.08,1.24,12.84,67.5,Medium
+CY201500294,2015,Andhra Pradesh,South,Zaid,Pulses,Sandy,Rainfed,6.33,192.2,26.6,51.8,6.02,153.1,2.84,1.36,0.45,2.85,49.3,Low
+CY202300295,2023,Madhya Pradesh,Central,Kharif,Cotton,Black,Rainfed,4.85,635.8,26.2,62.2,6.44,76.7,2.36,2.21,1.93,9.35,92.2,High
+CY202100296,2021,Kerala,South,Rabi,Maize,Red,Rainfed,23.77,1147.8,25.5,68.9,5.79,189.4,3.13,3.54,1.79,42.57,60.7,Medium
+CY201500297,2015,Punjab,North,Kharif,Rice,Black,Tube well,12.06,748.9,27.2,67.7,6.12,157.7,0.38,3.48,3.78,45.57,88.5,High
+CY201600298,2016,Karnataka,South,Kharif,Maize,Laterite,Rainfed,5.36,1064.5,26.3,70.8,6.21,67.7,2.21,3.7,1.64,8.8,51.8,Medium
+CY201600299,2016,Andhra Pradesh,South,Rabi,Wheat,Laterite,Sprinkler,16.96,401.6,29.3,64.4,5.7,137.1,1.59,3.68,2.35,39.91,68.7,Medium
+CY201800300,2018,Haryana,North,Rabi,Maize,Clayey,Sprinkler,4.07,301.6,24.7,59.9,6.89,125.4,2.17,2.8,2.57,10.46,74.2,High
+CY202400301,2024,Uttar Pradesh,North,Rabi,Sugarcane,Alluvial,Rainfed,19.35,583.7,22.7,70.1,6.48,132.5,2.41,52.59,70.56,1365.2,72.2,High
+CY202000302,2020,Bihar,East,Kharif,Sugarcane,Loamy,Tube well,16.13,921.7,23.2,73.1,7.51,92.0,1.15,88.05,81.44,1313.9,81.9,High
+CY202400303,2024,Rajasthan,West,Rabi,Sugarcane,Alluvial,Sprinkler,36.82,187.6,27.9,49.2,7.34,76.6,3.0,57.57,83.7,3082.06,76.9,High
+CY201700304,2017,Karnataka,South,Rabi,Pulses,Laterite,Canal,14.32,412.4,23.3,56.7,5.58,176.2,3.07,1.23,1.12,15.97,91.9,High
+CY201800305,2018,Rajasthan,West,Kharif,Groundnut,Clayey,Drip,9.19,301.8,31.0,46.9,8.12,155.7,2.16,1.26,1.59,14.64,73.1,High
+CY201900306,2019,Andhra Pradesh,South,Rabi,Sugarcane,Sandy,Canal,11.38,475.0,28.3,52.9,8.22,186.4,1.53,66.06,62.92,716.18,76.6,High
+CY202000307,2020,Andhra Pradesh,South,Rabi,Millets,Black,Rainfed,6.41,480.8,28.1,58.6,6.35,63.2,2.04,1.54,1.28,8.19,80.1,High
+CY201900308,2019,Madhya Pradesh,Central,Rabi,Wheat,Black,Canal,6.72,648.0,23.0,69.5,5.36,131.3,0.51,3.96,3.61,24.29,86.4,High
+CY202400309,2024,Tamil Nadu,South,Rabi,Sugarcane,Red,Rainfed,11.15,560.3,28.8,48.2,6.21,124.3,2.01,70.74,49.71,554.45,64.9,Medium
+CY201800310,2018,Bihar,East,Rabi,Rice,Red,Drip,4.32,300.2,26.8,67.6,6.55,92.1,3.9,3.42,3.83,16.52,74.1,High
+CY201600311,2016,Kerala,South,Rabi,Wheat,Loamy,Canal,12.7,1662.9,31.2,92.0,7.41,66.3,1.53,3.68,0.45,5.71,15.0,Low
+CY202000312,2020,Punjab,North,Kharif,Rice,Alluvial,Canal,12.59,759.5,20.8,69.1,7.46,111.3,3.57,2.93,5.07,63.88,91.1,High
+CY201600313,2016,Odisha,East,Rabi,Groundnut,Clayey,Tube well,11.95,627.8,30.9,66.5,7.33,119.3,3.62,1.78,1.83,21.92,89.0,High
+CY201900314,2019,Kerala,South,Kharif,Wheat,Clayey,Tube well,3.87,2320.1,25.9,92.0,5.9,105.7,3.15,4.08,0.45,1.74,15.0,Low
+CY201900315,2019,Odisha,East,Zaid,Rice,Sandy,Rainfed,16.64,363.0,27.3,55.8,6.56,107.3,2.89,2.91,2.16,35.98,57.0,Medium
+CY201900316,2019,Tamil Nadu,South,Rabi,Cotton,Red,Rainfed,12.29,476.1,28.8,60.4,7.5,83.6,3.46,1.99,1.18,14.55,64.6,Medium
+CY201900317,2019,Odisha,East,Kharif,Wheat,Laterite,Sprinkler,5.73,873.5,29.3,59.4,7.24,147.7,3.12,3.5,2.45,14.03,50.0,Medium
+CY201600318,2016,Andhra Pradesh,South,Rabi,Sugarcane,Clayey,Canal,6.38,406.8,28.5,41.5,6.4,83.2,2.13,73.68,68.82,439.25,71.2,High
+CY202400319,2024,Tamil Nadu,South,Rabi,Rice,Loamy,Drip,9.64,455.3,29.2,57.5,7.04,113.8,4.63,3.35,4.78,46.09,87.5,High
+CY201600320,2016,Karnataka,South,Rabi,Groundnut,Alluvial,Drip,10.13,520.4,26.8,59.1,6.52,141.0,2.73,1.28,2.4,24.26,98.0,High
+CY202100321,2021,Maharashtra,West,Rabi,Maize,Clayey,Rainfed,7.74,510.2,30.5,59.7,7.48,200.4,2.86,3.39,2.24,17.3,73.0,High
+CY201700322,2017,Odisha,East,Kharif,Rice,Sandy,Canal,9.84,1551.4,28.0,91.8,7.78,114.6,3.11,3.29,3.28,32.25,79.9,High
+CY201900323,2019,Kerala,South,Kharif,Rice,Sandy,Rainfed,8.78,2014.1,27.9,92.0,6.93,51.5,3.08,3.86,1.69,14.8,46.1,Low
+CY201500324,2015,Madhya Pradesh,Central,Kharif,Maize,Loamy,Sprinkler,10.56,1395.5,28.9,85.8,6.72,53.2,3.16,3.56,2.47,26.05,45.8,Low
+CY201500325,2015,Punjab,North,Rabi,Sugarcane,Red,Rainfed,9.65,242.6,22.3,42.9,6.53,105.8,3.68,85.9,35.0,337.63,41.4,Low
+CY201500326,2015,Odisha,East,Zaid,Pulses,Clayey,Tube well,16.17,573.8,28.1,57.9,7.41,167.3,3.26,1.46,1.24,20.05,89.5,High
+CY202100327,2021,Punjab,North,Kharif,Groundnut,Laterite,Sprinkler,10.98,818.5,21.3,72.5,7.81,148.9,3.1,1.76,1.58,17.35,82.5,High
+CY201500328,2015,Kerala,South,Kharif,Pulses,Alluvial,Sprinkler,10.59,2690.6,30.9,92.0,7.67,85.2,3.45,1.01,0.45,4.76,15.0,Low
+CY202100329,2021,Gujarat,West,Rabi,Maize,Red,Tube well,19.24,319.4,30.6,53.4,5.98,201.7,2.37,3.17,2.72,52.31,72.5,High
+CY202300330,2023,Kerala,South,Rabi,Rice,Black,Rainfed,18.06,1676.9,24.2,88.1,7.97,142.2,3.83,2.84,2.94,53.11,72.9,High
+CY201800331,2018,Assam,North-East,Kharif,Wheat,Alluvial,Rainfed,11.6,2488.4,28.0,92.0,8.29,145.9,2.31,2.38,0.45,5.22,15.0,Low
+CY201700332,2017,Gujarat,West,Rabi,Wheat,Black,Rainfed,29.4,327.8,28.7,64.0,6.41,114.6,2.18,3.44,2.27,66.61,62.4,Medium
+CY202200333,2022,Haryana,North,Kharif,Rice,Alluvial,Rainfed,18.53,663.2,25.0,62.0,6.7,175.9,0.8,4.15,3.73,69.17,85.0,High
+CY201700334,2017,Assam,North-East,Kharif,Wheat,Sandy,Drip,8.45,2931.1,22.7,92.0,6.7,114.9,2.78,2.94,0.45,3.8,15.0,Low
+CY202400335,2024,Tamil Nadu,South,Rabi,Wheat,Red,Drip,12.24,385.7,24.5,48.6,7.88,49.0,4.77,2.67,3.64,44.53,85.1,High
+CY202400336,2024,Bihar,East,Kharif,Cotton,Clayey,Rainfed,3.07,1079.9,26.0,65.1,5.95,92.0,1.59,2.16,1.47,4.5,70.9,High
+CY202000337,2020,Odisha,East,Rabi,Wheat,Loamy,Drip,8.44,808.0,28.6,77.7,6.46,224.4,2.22,3.47,3.55,29.95,70.4,High
+CY201900338,2019,Maharashtra,West,Kharif,Maize,Black,Rainfed,9.18,860.8,27.3,90.6,8.04,143.5,3.26,2.93,2.59,23.81,78.4,High
+CY202100339,2021,Odisha,East,Rabi,Pulses,Loamy,Rainfed,8.47,563.3,28.3,65.8,7.18,166.9,3.16,1.04,1.16,9.84,86.8,High
+CY202400340,2024,Uttar Pradesh,North,Kharif,Maize,Sandy,Sprinkler,18.1,945.6,28.7,82.6,6.83,90.8,2.2,2.82,2.67,48.34,69.7,Medium
+CY201600341,2016,Kerala,South,Kharif,Cotton,Sandy,Drip,28.85,2683.3,29.3,92.0,7.02,118.7,3.43,1.95,0.45,12.98,15.0,Low
+CY202400342,2024,West Bengal,East,Rabi,Wheat,Alluvial,Rainfed,14.57,783.9,27.0,70.4,7.1,157.4,5.85,2.61,2.46,35.83,59.5,Medium
+CY202300343,2023,Rajasthan,West,Kharif,Wheat,Clayey,Rainfed,15.78,482.9,26.1,52.7,6.13,134.5,3.33,2.7,3.34,52.75,87.6,High
+CY201800344,2018,Odisha,East,Kharif,Rice,Clayey,Canal,11.55,1071.9,27.7,73.9,6.66,152.1,3.58,4.15,4.58,52.88,98.0,High
+CY201900345,2019,Bihar,East,Kharif,Rice,Red,Tube well,21.88,908.8,24.6,72.5,5.31,137.9,3.88,3.37,3.24,70.83,80.5,High
+CY201900346,2019,Haryana,North,Rabi,Rice,Black,Rainfed,16.69,263.4,22.2,61.0,5.92,142.9,1.87,3.2,2.77,46.24,58.4,Medium
+CY202400347,2024,Odisha,East,Kharif,Rice,Red,Sprinkler,7.12,1202.7,26.4,86.1,6.81,171.3,3.93,3.71,4.71,33.49,98.0,High
+CY201800348,2018,Rajasthan,West,Kharif,Groundnut,Red,Rainfed,5.91,295.0,26.8,56.7,6.56,147.1,3.56,1.37,1.26,7.43,69.5,Medium
+CY201800349,2018,Madhya Pradesh,Central,Zaid,Maize,Laterite,Canal,6.66,419.6,28.7,42.3,8.16,250.3,2.6,2.96,2.52,16.77,74.3,High
+CY201800350,2018,Maharashtra,West,Kharif,Rice,Laterite,Rainfed,4.82,775.2,27.5,57.2,5.85,131.5,0.77,3.1,2.48,11.94,71.0,High
+CY201500351,2015,Uttar Pradesh,North,Kharif,Wheat,Red,Drip,12.69,793.3,25.6,73.8,6.02,217.5,0.8,3.68,2.82,35.82,66.1,Medium
+CY202400352,2024,Bihar,East,Zaid,Millets,Black,Tube well,10.33,290.0,26.5,59.1,6.08,169.3,4.39,1.11,1.55,15.99,93.6,High
+CY202100353,2021,Rajasthan,West,Kharif,Cotton,Loamy,Rainfed,11.75,367.9,29.7,49.5,6.13,164.0,2.91,1.89,1.62,19.01,77.1,High
+CY201900354,2019,Assam,North-East,Kharif,Wheat,Alluvial,Rainfed,9.16,2136.7,24.1,92.0,6.68,100.2,2.83,3.09,0.45,4.12,15.0,Low
+CY202100355,2021,Gujarat,West,Kharif,Rice,Black,Rainfed,17.67,721.0,31.5,65.5,7.85,109.3,1.95,3.45,3.23,57.05,70.9,High
+CY201900356,2019,Kerala,South,Kharif,Rice,Clayey,Rainfed,11.75,2591.8,27.2,92.0,7.27,118.9,3.45,3.23,2.48,29.12,50.2,Medium
+CY201600357,2016,Bihar,East,Rabi,Rice,Laterite,Rainfed,8.81,503.7,24.2,68.6,5.79,131.0,2.51,4.24,2.42,21.35,61.3,Medium
+CY202200358,2022,Uttar Pradesh,North,Kharif,Rice,Black,Canal,4.39,872.2,27.7,76.7,5.95,111.1,1.92,2.87,4.12,18.06,90.5,High
+CY201500359,2015,Bihar,East,Rabi,Sugarcane,Laterite,Tube well,7.09,162.4,23.1,60.2,6.6,138.0,5.85,86.16,43.79,310.39,49.5,Low
+CY201600360,2016,Tamil Nadu,South,Rabi,Rice,Alluvial,Canal,9.93,280.8,28.5,58.0,6.88,158.1,3.57,2.99,4.8,47.61,88.9,High
+CY202100361,2021,West Bengal,East,Rabi,Rice,Alluvial,Rainfed,9.37,694.0,26.4,64.2,6.6,173.3,4.36,3.59,4.07,38.14,91.6,High
+CY202300362,2023,Madhya Pradesh,Central,Zaid,Millets,Alluvial,Tube well,17.29,461.6,24.7,51.9,7.43,180.9,2.06,1.21,1.74,30.07,98.0,High
+CY202400363,2024,Andhra Pradesh,South,Rabi,Rice,Red,Canal,9.11,400.5,30.0,66.6,6.78,108.9,1.71,4.26,3.33,30.36,67.6,Medium
+CY202300364,2023,Punjab,North,Zaid,Maize,Loamy,Canal,24.2,230.5,25.2,47.2,6.99,63.5,0.63,3.79,4.13,99.88,88.9,High
+CY202100365,2021,Kerala,South,Zaid,Wheat,Laterite,Rainfed,17.63,1051.4,23.9,91.9,6.09,129.9,2.84,3.69,1.65,29.09,35.8,Low
+CY202000366,2020,Andhra Pradesh,South,Rabi,Rice,Red,Drip,15.18,253.7,31.5,57.7,5.68,155.7,3.48,3.14,3.43,52.07,67.5,Medium
+CY202200367,2022,Tamil Nadu,South,Rabi,Groundnut,Laterite,Tube well,9.9,471.0,28.5,55.2,6.25,143.3,1.15,1.92,1.91,18.94,90.7,High
+CY201800368,2018,Punjab,North,Kharif,Cotton,Alluvial,Drip,8.13,826.5,22.9,67.8,6.58,49.8,2.66,2.09,2.12,17.25,88.2,High
+CY201500369,2015,Punjab,North,Zaid,Pulses,Alluvial,Canal,14.79,116.9,22.8,57.2,6.48,178.4,2.89,1.23,1.27,18.77,83.2,High
+CY202000370,2020,Punjab,North,Zaid,Groundnut,Sandy,Canal,14.14,258.2,24.4,49.9,6.47,73.5,3.53,2.0,1.29,18.17,64.4,Medium
+CY202200371,2022,Kerala,South,Kharif,Wheat,Black,Canal,6.41,2439.1,24.4,92.0,6.48,138.2,1.51,3.22,0.45,2.89,15.0,Low
+CY202100372,2021,Punjab,North,Zaid,Cotton,Sandy,Tube well,13.46,177.1,22.1,59.3,6.58,70.2,3.55,1.81,1.24,16.67,52.5,Medium
+CY201600373,2016,Maharashtra,West,Rabi,Cotton,Laterite,Tube well,4.36,354.9,30.2,52.1,6.79,175.5,2.17,1.85,1.67,7.29,78.2,High
+CY201900374,2019,Maharashtra,West,Rabi,Pulses,Black,Rainfed,29.41,649.6,23.9,82.4,6.91,108.5,3.37,0.97,1.03,30.3,79.1,High
+CY202100375,2021,Kerala,South,Rabi,Maize,Alluvial,Tube well,7.1,1836.1,27.0,90.9,6.4,69.2,2.72,2.89,1.62,11.5,20.8,Low
+CY201700376,2017,Uttar Pradesh,North,Kharif,Rice,Alluvial,Canal,6.42,587.0,22.3,68.1,6.89,210.8,1.7,3.51,4.34,27.83,85.3,High
+CY201500377,2015,Kerala,South,Kharif,Wheat,Red,Rainfed,21.03,3646.3,26.3,92.0,7.11,108.7,1.95,3.95,0.45,9.46,15.0,Low
+CY202000378,2020,Bihar,East,Zaid,Rice,Laterite,Canal,21.61,348.2,26.7,60.4,6.41,107.1,5.76,2.77,3.51,75.79,72.5,High
+CY201900379,2019,Haryana,North,Kharif,Wheat,Clayey,Canal,13.12,450.4,24.0,68.5,7.24,137.1,1.4,3.03,4.17,54.65,98.0,High
+CY201800380,2018,Uttar Pradesh,North,Rabi,Cotton,Red,Canal,5.33,404.5,26.0,70.7,5.92,116.2,2.93,2.13,1.72,9.18,82.4,High
+CY202200381,2022,Bihar,East,Rabi,Maize,Clayey,Sprinkler,10.52,682.1,25.7,53.6,6.45,169.6,4.12,2.96,4.28,45.02,98.0,High
+CY202400382,2024,Haryana,North,Rabi,Millets,Loamy,Canal,8.58,360.4,28.1,58.2,6.25,160.1,3.96,1.32,2.03,17.45,98.0,High
+CY202300383,2023,Bihar,East,Kharif,Maize,Red,Sprinkler,5.47,1350.7,28.4,91.8,6.65,129.0,1.63,3.14,2.59,14.19,56.6,Medium
+CY201900384,2019,Rajasthan,West,Kharif,Rice,Clayey,Drip,14.2,214.8,27.6,58.2,6.89,123.4,3.42,4.02,4.56,64.69,83.1,High
+CY202400385,2024,Tamil Nadu,South,Rabi,Sugarcane,Alluvial,Rainfed,3.91,288.4,31.3,44.0,6.62,152.6,2.74,61.85,61.63,240.84,66.5,Medium
+CY201900386,2019,Bihar,East,Kharif,Rice,Alluvial,Rainfed,3.43,1020.1,27.5,64.0,7.53,151.9,1.99,3.28,3.97,13.62,95.6,High
+CY202200387,2022,Punjab,North,Zaid,Wheat,Clayey,Canal,11.59,248.1,24.1,56.0,7.13,127.2,2.28,3.18,3.72,43.09,85.8,High
+CY201500388,2015,Haryana,North,Kharif,Maize,Laterite,Drip,11.47,829.0,22.6,72.3,7.65,173.5,4.78,3.17,3.14,35.99,89.9,High
+CY201900389,2019,Bihar,East,Rabi,Groundnut,Laterite,Tube well,18.45,667.4,26.5,64.1,7.08,106.6,4.87,1.87,1.65,30.5,90.0,High
+CY201500390,2015,Kerala,South,Kharif,Rice,Loamy,Canal,7.16,1625.7,28.9,92.0,6.71,142.9,2.44,3.36,4.88,34.96,98.0,High
+CY201900391,2019,Odisha,East,Kharif,Millets,Laterite,Rainfed,9.33,1334.6,29.4,80.4,7.08,168.9,2.08,1.65,0.45,4.2,15.0,Low
+CY201800392,2018,Uttar Pradesh,North,Rabi,Wheat,Alluvial,Rainfed,16.38,316.7,29.1,54.7,7.98,222.5,0.89,2.41,2.74,44.81,71.1,High
+CY201800393,2018,Uttar Pradesh,North,Kharif,Rice,Black,Sprinkler,6.83,845.0,28.4,70.6,7.11,117.5,3.3,3.54,4.0,27.34,87.9,High
+CY202000394,2020,Madhya Pradesh,Central,Kharif,Wheat,Laterite,Sprinkler,10.88,1202.4,28.6,83.0,5.75,94.5,2.51,3.74,0.57,6.26,15.0,Low
+CY202300395,2023,Kerala,South,Rabi,Cotton,Alluvial,Rainfed,5.49,1504.1,32.7,85.3,7.27,129.4,1.44,1.96,0.78,4.3,32.0,Low
+CY202400396,2024,Karnataka,South,Kharif,Maize,Laterite,Canal,9.63,1021.1,26.2,64.9,6.67,149.7,2.9,2.69,3.07,29.62,81.5,High
+CY202300397,2023,Odisha,East,Rabi,Groundnut,Clayey,Rainfed,26.48,668.5,31.4,66.2,6.37,231.8,2.9,2.03,1.57,41.55,84.2,High
+CY201900398,2019,Gujarat,West,Kharif,Pulses,Sandy,Drip,8.39,655.0,26.8,58.3,6.13,130.0,3.72,1.47,1.27,10.69,85.5,High
+CY202300399,2023,Maharashtra,West,Rabi,Wheat,Alluvial,Rainfed,12.05,581.3,24.1,56.2,8.51,159.3,1.83,2.47,3.49,42.02,89.2,High
+CY201800400,2018,Maharashtra,West,Rabi,Groundnut,Sandy,Rainfed,5.22,434.3,29.1,71.8,5.75,46.6,2.66,1.29,0.86,4.48,52.2,Medium
+CY201800401,2018,Punjab,North,Rabi,Rice,Laterite,Canal,11.06,419.6,18.2,57.7,7.42,88.5,1.71,3.44,2.36,26.06,46.1,Low
+CY202200402,2022,Uttar Pradesh,North,Rabi,Wheat,Loamy,Canal,13.42,429.7,27.3,57.9,6.92,63.4,0.94,3.78,4.21,56.53,92.3,High
+CY201800403,2018,West Bengal,East,Kharif,Pulses,Red,Drip,13.32,1288.3,26.0,72.2,7.86,130.6,2.55,1.17,0.67,8.87,32.3,Low
+CY202400404,2024,Punjab,North,Kharif,Pulses,Laterite,Rainfed,24.9,536.3,26.6,58.3,7.09,133.9,5.26,1.02,0.84,21.0,75.9,High
+CY202400405,2024,Gujarat,West,Kharif,Cotton,Red,Canal,9.07,778.6,30.8,65.7,6.9,159.7,2.36,1.46,2.27,20.62,98.0,High
+CY202200406,2022,Madhya Pradesh,Central,Kharif,Maize,Loamy,Rainfed,14.63,1436.2,29.3,81.9,7.67,108.5,2.3,3.74,1.8,26.29,38.7,Low
+CY201800407,2018,Haryana,North,Kharif,Pulses,Loamy,Drip,38.89,705.8,27.1,65.7,7.08,153.6,2.81,1.19,1.47,56.98,91.6,High
+CY202000408,2020,Karnataka,South,Rabi,Wheat,Red,Rainfed,7.27,538.3,26.6,71.2,7.23,185.1,4.03,2.88,2.39,17.4,74.2,High
+CY202200409,2022,Karnataka,South,Kharif,Rice,Loamy,Canal,40.81,955.1,27.5,64.4,7.03,141.6,1.9,3.6,5.31,216.72,98.0,High
+CY202100410,2021,Maharashtra,West,Zaid,Sugarcane,Clayey,Drip,38.08,136.9,26.7,46.8,5.72,120.1,2.59,57.87,74.16,2824.22,72.0,High
+CY201800411,2018,Odisha,East,Kharif,Millets,Red,Canal,14.38,1229.8,29.2,89.7,6.99,160.0,2.61,1.55,0.87,12.5,29.6,Low
+CY201700412,2017,Andhra Pradesh,South,Kharif,Cotton,Alluvial,Tube well,8.39,861.5,28.9,76.4,6.94,100.8,2.08,2.21,2.19,18.37,93.4,High
+CY202400413,2024,Kerala,South,Rabi,Maize,Black,Rainfed,27.32,1033.5,30.5,77.9,7.22,53.5,2.56,3.12,1.95,53.2,49.9,Low
+CY201800414,2018,Gujarat,West,Rabi,Cotton,Alluvial,Sprinkler,12.51,410.8,27.4,53.8,7.06,100.0,1.84,2.23,1.97,24.63,85.4,High
+CY201500415,2015,Punjab,North,Rabi,Rice,Laterite,Rainfed,2.28,274.2,23.0,65.5,5.79,79.3,1.59,3.2,1.62,3.7,40.8,Low
+CY202000416,2020,Bihar,East,Rabi,Groundnut,Clayey,Drip,6.44,473.4,23.9,58.9,6.48,177.0,3.31,1.55,2.15,13.84,98.0,High
+CY201700417,2017,Assam,North-East,Rabi,Rice,Red,Sprinkler,4.64,662.1,27.2,52.1,7.0,118.7,2.11,4.53,3.92,18.22,85.2,High
+CY201700418,2017,Assam,North-East,Rabi,Rice,Clayey,Tube well,5.25,721.5,24.0,52.8,6.14,185.3,1.47,3.68,3.77,19.79,85.0,High
+CY202000419,2020,Tamil Nadu,South,Kharif,Pulses,Alluvial,Rainfed,11.51,783.8,28.9,77.2,6.94,225.9,4.19,1.34,0.96,11.01,66.0,Medium
+CY201500420,2015,Tamil Nadu,South,Kharif,Rice,Black,Canal,4.28,861.9,26.4,76.0,6.97,146.2,0.2,4.67,4.57,19.54,98.0,High
+CY201800421,2018,Uttar Pradesh,North,Kharif,Cotton,Laterite,Canal,12.68,993.3,27.4,72.3,7.9,181.3,2.69,1.9,1.65,20.95,83.7,High
+CY202400422,2024,Tamil Nadu,South,Rabi,Cotton,Black,Rainfed,10.76,484.3,29.0,71.5,7.32,103.8,3.23,1.34,1.77,19.08,81.0,High
+CY201500423,2015,Punjab,North,Kharif,Groundnut,Loamy,Sprinkler,2.01,465.5,25.2,41.3,7.62,176.6,2.85,1.58,2.15,4.33,98.0,High
+CY201600424,2016,Assam,North-East,Rabi,Maize,Loamy,Canal,8.62,1433.7,23.7,87.1,7.64,28.9,4.54,3.57,2.42,20.87,45.6,Low
+CY202000425,2020,West Bengal,East,Kharif,Rice,Laterite,Tube well,4.58,1085.3,29.1,75.4,7.24,113.5,2.18,4.11,4.38,20.03,96.0,High
+CY202000426,2020,Kerala,South,Kharif,Groundnut,Black,Sprinkler,23.98,1864.3,29.0,92.0,5.89,62.4,1.98,1.45,0.77,18.41,15.0,Low
+CY202400427,2024,Andhra Pradesh,South,Kharif,Wheat,Clayey,Rainfed,17.95,772.4,30.6,63.6,6.19,202.6,2.99,3.43,1.82,32.63,46.6,Low
+CY202200428,2022,Madhya Pradesh,Central,Rabi,Rice,Laterite,Tube well,4.63,927.3,26.3,58.1,7.92,151.1,2.26,4.01,4.43,20.5,98.0,High
+CY201600429,2016,Kerala,South,Rabi,Rice,Alluvial,Drip,9.95,1272.9,27.4,66.3,6.67,51.7,2.67,3.83,5.4,53.73,98.0,High
+CY202400430,2024,Bihar,East,Kharif,Maize,Clayey,Tube well,8.24,1181.6,25.1,79.5,5.91,129.6,2.27,2.93,2.84,23.39,71.6,High
+CY201800431,2018,Kerala,South,Rabi,Rice,Alluvial,Rainfed,9.84,1203.2,26.0,60.8,7.29,242.6,2.79,4.23,4.18,41.11,98.0,High
+CY201500432,2015,Punjab,North,Kharif,Rice,Sandy,Drip,4.31,748.2,25.0,63.8,7.65,102.2,2.61,3.11,3.65,15.73,79.5,High
+CY201800433,2018,Maharashtra,West,Rabi,Groundnut,Alluvial,Rainfed,7.19,563.1,31.0,60.7,6.34,137.1,1.38,1.89,1.58,11.38,81.3,High
+CY201600434,2016,Bihar,East,Rabi,Sugarcane,Clayey,Canal,16.41,643.5,24.4,66.3,6.22,168.9,2.97,80.06,73.01,1198.15,80.4,High
+CY202000435,2020,Kerala,South,Rabi,Maize,Laterite,Tube well,6.56,1321.3,28.5,92.0,7.35,89.4,3.9,2.35,1.77,11.62,42.2,Low
+CY201600436,2016,Gujarat,West,Kharif,Maize,Red,Tube well,14.09,616.6,30.0,60.5,6.37,177.8,2.22,2.39,3.62,50.96,98.0,High
+CY202200437,2022,Haryana,North,Rabi,Rice,Alluvial,Sprinkler,8.48,224.8,19.9,35.6,6.66,118.0,3.17,2.96,3.51,29.77,60.7,Medium
+CY201600438,2016,Tamil Nadu,South,Rabi,Pulses,Red,Tube well,13.93,532.6,28.7,64.3,6.74,79.6,2.17,1.12,1.14,15.87,79.4,High
+CY201800439,2018,Bihar,East,Zaid,Millets,Clayey,Rainfed,5.11,390.8,29.4,60.4,6.44,96.5,2.68,1.01,1.41,7.22,92.5,High
+CY202100440,2021,Gujarat,West,Zaid,Wheat,Laterite,Canal,20.76,272.7,31.6,50.7,5.43,142.0,2.94,3.86,2.33,48.46,58.3,Medium
+CY202400441,2024,Punjab,North,Rabi,Pulses,Alluvial,Drip,12.47,347.0,22.7,63.6,6.62,185.8,4.08,0.91,1.65,20.62,98.0,High
+CY201600442,2016,Madhya Pradesh,Central,Kharif,Maize,Sandy,Rainfed,6.52,1486.5,26.2,88.6,7.45,135.0,2.88,2.78,1.16,7.53,34.4,Low
+CY202200443,2022,Tamil Nadu,South,Rabi,Rice,Black,Sprinkler,10.7,317.9,27.2,56.8,5.62,106.9,3.86,2.8,3.6,38.51,73.1,High
+CY202400444,2024,Assam,North-East,Kharif,Pulses,Laterite,Rainfed,6.86,3442.5,21.9,92.0,6.35,138.3,2.17,1.32,0.45,3.09,15.0,Low
+CY202300445,2023,Rajasthan,West,Rabi,Millets,Loamy,Sprinkler,11.24,187.4,28.1,35.4,7.84,176.9,3.13,1.48,1.88,21.11,98.0,High
+CY201700446,2017,Madhya Pradesh,Central,Zaid,Rice,Alluvial,Drip,13.36,374.2,30.8,38.3,6.81,183.6,2.66,3.88,3.7,49.35,75.7,High
+CY201600447,2016,Bihar,East,Kharif,Cotton,Black,Rainfed,6.9,977.0,23.4,67.1,7.44,181.4,4.49,2.08,1.51,10.4,78.8,High
+CY201600448,2016,Haryana,North,Kharif,Sugarcane,Loamy,Sprinkler,7.48,347.4,24.8,55.2,6.95,191.3,2.54,57.92,74.62,558.07,77.2,High
+CY202400449,2024,Tamil Nadu,South,Kharif,Cotton,Alluvial,Tube well,3.2,1251.9,26.5,76.0,7.08,76.2,1.16,1.53,1.72,5.48,68.9,Medium
+CY201900450,2019,Uttar Pradesh,North,Rabi,Maize,Laterite,Rainfed,9.65,438.3,23.3,55.6,5.99,148.5,4.23,3.42,2.81,27.11,82.9,High
+CY202400451,2024,Assam,North-East,Rabi,Groundnut,Alluvial,Canal,7.63,743.6,24.7,68.0,6.36,88.3,3.17,1.29,2.2,16.78,98.0,High
+CY201600452,2016,Rajasthan,West,Rabi,Millets,Clayey,Tube well,18.35,116.6,25.2,59.5,7.14,62.5,1.17,1.17,1.42,26.13,67.7,Medium
+CY201700453,2017,Kerala,South,Kharif,Maize,Alluvial,Rainfed,11.99,3358.1,28.2,92.0,7.19,169.0,1.72,2.73,0.45,5.4,15.0,Low
+CY202300454,2023,Kerala,South,Rabi,Cotton,Black,Tube well,11.22,1036.0,26.1,81.3,6.81,139.5,1.82,1.55,2.36,26.48,98.0,High
+CY202200455,2022,Maharashtra,West,Rabi,Rice,Laterite,Sprinkler,12.32,251.1,29.8,46.8,7.06,81.5,3.36,3.85,2.8,34.5,56.2,Medium
+CY202200456,2022,Madhya Pradesh,Central,Rabi,Wheat,Clayey,Drip,2.79,522.4,28.6,65.5,7.47,87.7,3.16,3.97,3.68,10.27,82.3,High
+CY201700457,2017,Haryana,North,Rabi,Sugarcane,Sandy,Canal,6.8,224.3,24.7,42.1,6.24,129.6,3.34,82.94,47.54,323.32,54.6,Medium
+CY202300458,2023,Andhra Pradesh,South,Rabi,Groundnut,Laterite,Sprinkler,6.92,670.3,29.5,65.1,7.73,86.1,5.23,1.62,1.51,10.43,79.7,High
+CY201500459,2015,Rajasthan,West,Rabi,Maize,Black,Drip,11.6,179.1,28.4,37.7,7.35,108.6,3.84,2.38,2.87,33.32,67.8,Medium
+CY201800460,2018,Madhya Pradesh,Central,Rabi,Sugarcane,Loamy,Rainfed,10.87,660.8,25.5,75.0,7.46,183.2,2.69,66.18,75.22,817.99,84.1,High
+CY201600461,2016,Odisha,East,Kharif,Maize,Loamy,Sprinkler,8.09,1761.4,29.5,88.3,6.26,105.5,2.06,3.71,2.24,18.13,32.0,Low
+CY202300462,2023,Karnataka,South,Rabi,Rice,Loamy,Drip,3.94,615.5,25.8,72.4,6.92,113.2,2.11,4.18,5.25,20.69,97.9,High
+CY201500463,2015,Andhra Pradesh,South,Kharif,Cotton,Alluvial,Canal,12.96,1033.4,34.0,72.3,6.64,135.2,3.98,1.35,1.59,20.55,67.3,Medium
+CY202000464,2020,Bihar,East,Kharif,Maize,Black,Canal,17.17,915.0,24.3,73.7,7.99,122.1,2.99,3.54,3.82,65.53,94.6,High
+CY201500465,2015,Punjab,North,Kharif,Rice,Clayey,Canal,8.75,665.6,26.6,68.5,5.24,130.3,3.75,4.1,3.37,29.48,79.3,High
+CY201900466,2019,Assam,North-East,Kharif,Pulses,Clayey,Sprinkler,34.74,3871.0,28.1,92.0,8.21,157.2,1.8,1.34,0.45,15.63,15.0,Low
+CY201500467,2015,Gujarat,West,Rabi,Wheat,Black,Tube well,5.71,358.8,30.8,47.2,7.88,155.2,2.14,2.39,3.51,20.04,81.4,High
+CY201700468,2017,Assam,North-East,Kharif,Pulses,Loamy,Canal,16.33,1540.3,23.4,92.0,6.52,137.1,1.46,0.93,0.81,13.21,29.4,Low
+CY201600469,2016,West Bengal,East,Kharif,Rice,Alluvial,Sprinkler,32.14,2260.8,28.4,92.0,7.26,80.5,3.0,3.06,3.34,107.39,62.2,Medium
+CY202400470,2024,Assam,North-East,Kharif,Wheat,Alluvial,Canal,25.94,2280.5,25.1,92.0,8.07,162.4,2.91,3.34,0.45,11.67,15.0,Low
+CY202200471,2022,Odisha,East,Rabi,Wheat,Alluvial,Sprinkler,28.71,869.4,25.3,79.7,7.6,125.7,3.3,2.77,3.0,86.07,61.9,Medium
+CY202400472,2024,Uttar Pradesh,North,Rabi,Cotton,Sandy,Canal,8.05,516.4,21.7,58.6,7.46,229.4,2.4,1.91,1.52,12.22,78.0,High
+CY201800473,2018,Andhra Pradesh,South,Zaid,Rice,Clayey,Tube well,7.49,312.7,32.9,49.7,6.05,61.2,4.14,3.21,2.96,22.15,52.8,Medium
+CY202100474,2021,Punjab,North,Rabi,Sugarcane,Alluvial,Rainfed,3.71,420.7,24.3,64.0,6.04,61.0,4.54,68.75,46.25,171.52,50.6,Medium
+CY201700475,2017,Rajasthan,West,Rabi,Wheat,Alluvial,Canal,12.52,143.7,34.2,52.0,6.78,185.7,1.2,3.63,2.88,36.08,57.3,Medium
+CY201600476,2016,West Bengal,East,Rabi,Pulses,Red,Drip,13.58,502.4,27.1,69.4,6.84,81.9,4.7,1.41,1.24,16.87,87.4,High
+CY202100477,2021,Bihar,East,Kharif,Wheat,Laterite,Canal,5.22,989.9,26.6,72.9,7.11,58.0,3.6,2.94,2.09,10.9,35.1,Low
+CY201500478,2015,Haryana,North,Kharif,Groundnut,Laterite,Rainfed,4.55,331.7,24.2,56.4,8.42,154.7,4.73,1.56,0.97,4.4,65.4,Medium
+CY201600479,2016,Assam,North-East,Rabi,Maize,Alluvial,Canal,9.28,1552.9,25.9,92.0,5.74,127.0,3.01,2.59,2.78,25.77,55.1,Medium
+CY202100480,2021,Karnataka,South,Kharif,Pulses,Red,Rainfed,19.74,738.1,28.4,73.1,7.89,98.9,4.3,1.14,0.75,14.88,56.7,Medium
+CY201800481,2018,Tamil Nadu,South,Rabi,Cotton,Loamy,Rainfed,7.44,628.8,30.0,74.2,6.05,92.2,2.83,1.84,1.54,11.47,77.9,High
+CY202000482,2020,Assam,North-East,Kharif,Maize,Black,Tube well,8.2,2203.4,22.5,92.0,7.36,160.9,3.68,3.18,1.21,9.91,15.0,Low
+CY202200483,2022,Madhya Pradesh,Central,Zaid,Millets,Laterite,Rainfed,19.92,449.1,24.9,61.2,6.62,171.0,3.69,1.52,1.22,24.31,84.7,High
+CY201900484,2019,Odisha,East,Kharif,Pulses,Laterite,Canal,20.02,1252.4,30.0,70.6,6.87,94.0,3.02,1.21,0.63,12.67,23.6,Low
+CY201600485,2016,Haryana,North,Kharif,Sugarcane,Clayey,Sprinkler,13.46,483.4,23.8,61.1,6.78,165.0,4.23,61.48,61.81,831.63,69.5,Medium
+CY202200486,2022,Assam,North-East,Rabi,Rice,Laterite,Drip,15.62,520.1,26.9,54.9,7.21,86.8,2.07,3.4,3.66,57.16,76.5,High
+CY202400487,2024,Odisha,East,Rabi,Maize,Black,Drip,12.06,546.5,30.6,49.7,6.41,117.0,2.67,2.67,4.04,48.68,96.2,High
+CY202000488,2020,Bihar,East,Kharif,Maize,Alluvial,Rainfed,6.04,1072.5,25.7,74.3,6.87,133.4,2.32,2.77,3.16,19.08,80.0,High
+CY201800489,2018,Maharashtra,West,Rabi,Maize,Clayey,Rainfed,3.02,407.8,29.3,52.2,6.27,96.4,3.24,2.34,2.09,6.31,62.8,Medium
+CY202100490,2021,Andhra Pradesh,South,Rabi,Wheat,Clayey,Canal,24.62,469.4,28.7,66.1,5.1,170.2,2.33,2.79,3.71,91.26,92.4,High
+CY201800491,2018,Kerala,South,Kharif,Sugarcane,Sandy,Sprinkler,29.22,2462.2,27.4,92.0,6.99,161.5,3.34,85.93,59.99,1752.76,74.4,High
+CY202400492,2024,Uttar Pradesh,North,Kharif,Maize,Black,Drip,3.12,849.3,22.8,63.9,6.11,166.4,2.93,2.7,3.8,11.86,98.0,High
+CY201900493,2019,Maharashtra,West,Rabi,Rice,Alluvial,Canal,9.04,481.6,28.0,54.7,7.99,216.9,4.41,3.0,4.19,37.87,86.6,High
+CY201800494,2018,Odisha,East,Rabi,Millets,Black,Drip,3.52,335.4,31.6,58.1,6.48,99.2,2.15,1.18,1.93,6.79,98.0,High
+CY201600495,2016,Odisha,East,Zaid,Rice,Red,Rainfed,6.49,559.7,27.6,52.9,5.19,113.9,2.26,4.09,2.4,15.58,64.0,Medium
+CY201700496,2017,Odisha,East,Rabi,Rice,Black,Rainfed,17.79,641.9,27.2,69.1,5.76,135.2,1.44,2.77,2.92,51.97,74.3,High
+CY202000497,2020,Punjab,North,Kharif,Cotton,Black,Canal,23.14,481.3,25.2,45.3,7.13,123.7,4.46,1.53,2.02,46.75,92.2,High
+CY201500498,2015,Assam,North-East,Rabi,Maize,Laterite,Sprinkler,6.6,1193.3,25.6,80.4,6.3,148.7,1.95,2.5,2.15,14.18,62.1,Medium
+CY202300499,2023,Bihar,East,Rabi,Millets,Red,Canal,9.5,447.4,24.3,59.3,7.88,149.4,3.39,1.12,1.68,15.92,96.6,High
+CY201500500,2015,Haryana,North,Kharif,Cotton,Sandy,Canal,5.53,719.1,24.4,66.4,7.44,108.2,3.49,1.49,1.87,10.35,93.0,High
+CY201800501,2018,Punjab,North,Kharif,Millets,Alluvial,Sprinkler,25.14,720.3,21.6,77.0,7.86,169.7,1.96,1.06,1.22,30.6,62.5,Medium
+CY202400502,2024,Odisha,East,Rabi,Maize,Red,Rainfed,13.49,437.6,29.7,62.3,6.48,142.4,3.11,3.68,2.59,34.91,74.6,High
+CY201900503,2019,Bihar,East,Rabi,Maize,Sandy,Canal,13.75,753.9,24.0,71.8,6.59,111.9,1.02,2.43,3.27,44.98,91.6,High
+CY201500504,2015,Gujarat,West,Zaid,Pulses,Clayey,Drip,11.38,252.6,28.6,57.4,6.36,82.6,4.77,1.0,1.17,13.26,69.9,Medium
+CY201900505,2019,West Bengal,East,Rabi,Groundnut,Clayey,Rainfed,9.2,407.2,23.0,67.0,6.17,106.0,3.96,1.73,1.1,10.15,66.0,Medium
+CY202100506,2021,Bihar,East,Rabi,Millets,Clayey,Tube well,15.46,649.9,29.2,63.1,6.4,175.7,2.72,1.39,1.67,25.81,92.7,High
+CY202300507,2023,West Bengal,East,Kharif,Rice,Loamy,Tube well,20.84,1872.6,25.6,92.0,8.12,118.9,3.69,3.66,5.1,106.22,94.4,High
+CY201600508,2016,Bihar,East,Rabi,Wheat,Clayey,Canal,4.77,611.5,25.1,67.7,6.99,129.6,3.87,2.53,2.96,14.09,76.3,High
+CY202100509,2021,Odisha,East,Zaid,Rice,Laterite,Rainfed,11.94,343.8,29.7,49.9,5.66,82.9,2.99,3.44,1.92,22.89,47.9,Low
+CY201800510,2018,Tamil Nadu,South,Kharif,Rice,Clayey,Rainfed,2.77,1016.3,28.3,79.7,7.03,98.7,2.24,3.98,2.73,7.55,74.9,High
+CY202400511,2024,Assam,North-East,Rabi,Maize,Red,Tube well,1.9,957.8,27.4,65.2,6.35,139.5,0.96,3.18,3.41,6.49,86.0,High
+CY201500512,2015,Kerala,South,Kharif,Millets,Alluvial,Drip,6.77,3008.1,26.9,92.0,6.02,199.1,2.68,1.71,0.45,3.05,15.0,Low
+CY202200513,2022,Punjab,North,Rabi,Maize,Sandy,Rainfed,19.33,115.2,23.1,34.5,6.67,125.8,2.25,3.28,1.71,33.04,52.2,Medium
+CY201900514,2019,Karnataka,South,Kharif,Millets,Sandy,Rainfed,3.53,706.3,26.2,65.7,5.97,74.5,1.61,1.02,0.59,2.07,41.8,Low
+CY201700515,2017,Gujarat,West,Rabi,Sugarcane,Black,Tube well,21.33,309.5,29.6,53.1,7.44,123.2,2.25,61.71,55.72,1188.69,63.2,Medium
+CY201900516,2019,Odisha,East,Kharif,Maize,Sandy,Tube well,10.8,1096.9,28.6,91.5,7.63,66.7,1.21,3.16,1.76,18.96,48.7,Low
+CY202400517,2024,Assam,North-East,Kharif,Rice,Sandy,Canal,12.75,2919.3,27.1,92.0,5.91,204.7,4.35,3.47,2.34,29.84,45.8,Low
+CY201500518,2015,Maharashtra,West,Zaid,Rice,Clayey,Canal,5.76,266.3,28.9,52.0,7.37,159.2,2.3,3.7,3.54,20.38,73.2,High
+CY201900519,2019,Rajasthan,West,Zaid,Rice,Alluvial,Canal,5.75,139.0,30.4,45.0,6.53,83.9,2.7,4.25,3.69,21.23,63.7,Medium
+CY202300520,2023,Madhya Pradesh,Central,Kharif,Wheat,Clayey,Rainfed,17.04,1193.5,23.2,82.1,6.99,100.2,4.63,2.39,1.53,26.02,24.8,Low
+CY201900521,2019,Punjab,North,Rabi,Wheat,Red,Rainfed,32.25,386.4,23.9,64.4,6.26,139.5,1.46,3.01,2.78,89.56,81.9,High
+CY202100522,2021,Maharashtra,West,Rabi,Maize,Red,Rainfed,11.1,384.2,28.1,53.9,7.14,111.0,3.87,3.32,1.94,21.5,62.7,Medium
+CY202000523,2020,Odisha,East,Kharif,Rice,Loamy,Drip,16.72,1424.6,30.0,85.8,6.01,62.1,4.21,3.83,4.08,68.22,84.4,High
+CY201500524,2015,Haryana,North,Zaid,Wheat,Alluvial,Tube well,7.37,145.3,25.9,37.7,6.31,35.2,1.23,2.64,3.11,22.91,61.2,Medium
+CY201600525,2016,Uttar Pradesh,North,Kharif,Millets,Sandy,Canal,40.24,1192.9,24.3,83.5,7.09,103.1,1.15,1.05,0.45,18.11,15.0,Low
+CY202400526,2024,Uttar Pradesh,North,Rabi,Cotton,Sandy,Sprinkler,9.33,569.4,29.6,53.1,7.18,58.4,2.31,2.04,1.65,15.42,76.2,High
+CY201600527,2016,Rajasthan,West,Kharif,Wheat,Black,Sprinkler,6.58,647.4,31.5,64.5,6.37,172.9,1.93,3.24,2.83,18.61,66.7,Medium
+CY202000528,2020,Kerala,South,Rabi,Rice,Laterite,Rainfed,6.44,2428.3,28.2,92.0,7.06,145.8,0.62,4.23,2.07,13.32,49.6,Low
+CY201500529,2015,Kerala,South,Rabi,Groundnut,Alluvial,Tube well,16.59,1000.4,28.7,70.3,7.13,130.4,2.62,1.62,1.55,25.76,73.2,High
+CY202200530,2022,Odisha,East,Rabi,Sugarcane,Clayey,Rainfed,18.21,405.5,30.7,61.5,7.2,128.5,3.91,59.21,55.64,1013.22,63.5,Medium
+CY201500531,2015,Kerala,South,Kharif,Pulses,Red,Rainfed,5.47,2405.3,27.2,92.0,6.88,221.9,3.43,0.94,0.45,2.46,15.0,Low
+CY202300532,2023,Punjab,North,Rabi,Groundnut,Red,Tube well,16.2,245.6,22.6,61.3,7.39,72.1,1.6,1.66,1.98,32.05,79.4,High
+CY201700533,2017,Assam,North-East,Rabi,Rice,Sandy,Sprinkler,50.1,1137.2,17.6,78.1,6.9,102.8,0.46,3.03,3.15,157.81,70.7,High
+CY202000534,2020,Kerala,South,Kharif,Pulses,Loamy,Drip,8.34,1998.5,27.1,92.0,7.69,173.2,0.83,1.22,0.57,4.72,15.0,Low
+CY201700535,2017,Karnataka,South,Zaid,Rice,Clayey,Drip,21.25,169.6,23.1,44.5,6.05,51.1,2.9,4.6,3.84,81.66,62.5,Medium
+CY202100536,2021,Karnataka,South,Rabi,Wheat,Sandy,Rainfed,22.78,377.5,26.5,56.8,6.11,217.5,2.27,3.56,2.18,49.57,71.0,High
+CY202200537,2022,Karnataka,South,Rabi,Maize,Loamy,Tube well,26.5,519.8,24.6,73.5,8.11,168.4,3.52,2.45,4.03,106.87,98.0,High
+CY201600538,2016,Maharashtra,West,Rabi,Groundnut,Red,Rainfed,5.3,250.9,25.2,68.9,6.69,127.4,3.45,1.86,1.34,7.1,70.7,High
+CY202300539,2023,Assam,North-East,Kharif,Wheat,Loamy,Drip,10.99,2610.5,26.6,92.0,7.31,119.5,3.58,3.42,0.45,4.94,15.0,Low
+CY202200540,2022,Gujarat,West,Zaid,Sugarcane,Black,Rainfed,29.09,182.5,29.2,51.2,6.72,227.9,4.02,65.2,58.31,1696.08,65.7,Medium
+CY201800541,2018,Karnataka,South,Rabi,Rice,Black,Tube well,3.97,330.2,28.0,52.0,6.57,149.6,3.19,4.58,4.2,16.65,82.9,High
+CY202400542,2024,Madhya Pradesh,Central,Kharif,Wheat,Clayey,Rainfed,3.19,1227.8,29.2,69.1,6.91,177.6,2.31,3.27,1.17,3.73,15.4,Low
+CY202300543,2023,Rajasthan,West,Rabi,Rice,Sandy,Drip,4.57,206.6,33.8,55.2,5.6,200.2,1.98,4.11,2.64,12.08,54.5,Medium
+CY202000544,2020,Odisha,East,Kharif,Cotton,Red,Tube well,9.39,1867.0,24.9,92.0,7.25,152.9,2.94,1.73,1.42,13.37,45.3,Low
+CY201700545,2017,Odisha,East,Rabi,Sugarcane,Clayey,Canal,11.41,945.7,32.0,64.2,5.87,83.8,2.73,73.54,86.67,988.89,86.1,High
+CY202000546,2020,West Bengal,East,Kharif,Wheat,Alluvial,Sprinkler,12.13,1378.6,29.8,92.0,7.51,78.3,2.51,3.29,1.33,16.17,15.0,Low
+CY201700547,2017,Bihar,East,Rabi,Groundnut,Loamy,Canal,5.92,467.4,26.0,55.0,7.72,45.6,3.83,2.09,2.17,12.81,92.7,High
+CY202200548,2022,Maharashtra,West,Kharif,Millets,Laterite,Tube well,82.4,542.4,28.3,60.3,6.46,150.8,3.37,1.53,1.44,118.45,89.2,High
+CY202100549,2021,Uttar Pradesh,North,Rabi,Groundnut,Clayey,Canal,1.36,393.6,25.0,56.3,6.39,198.9,0.28,1.88,2.16,2.93,98.0,High
+CY202100550,2021,Assam,North-East,Kharif,Cotton,Clayey,Tube well,16.91,2813.3,28.3,92.0,7.36,146.0,2.38,1.39,0.45,7.61,15.0,Low
+CY202400551,2024,West Bengal,East,Kharif,Groundnut,Laterite,Rainfed,23.84,846.6,25.7,77.7,6.15,148.7,1.97,1.94,1.3,30.95,78.5,High
+CY201900552,2019,Andhra Pradesh,South,Zaid,Cotton,Sandy,Drip,21.39,412.5,30.4,73.2,6.21,64.5,3.89,2.2,1.49,31.9,65.9,Medium
+CY202000553,2020,Odisha,East,Rabi,Cotton,Black,Tube well,12.09,824.7,28.6,80.5,5.87,182.0,5.4,1.67,2.08,25.17,98.0,High
+CY202400554,2024,Bihar,East,Rabi,Millets,Loamy,Canal,5.34,321.1,30.1,70.7,6.12,129.6,1.39,1.1,1.96,10.47,98.0,High
+CY202400555,2024,Assam,North-East,Rabi,Sugarcane,Sandy,Tube well,5.31,1022.3,25.6,60.1,6.03,113.6,2.32,52.97,56.88,302.2,73.7,High
+CY201500556,2015,Maharashtra,West,Rabi,Sugarcane,Clayey,Drip,10.21,432.3,26.1,55.6,7.47,176.7,3.86,51.84,78.62,802.8,83.5,High
+CY201500557,2015,Andhra Pradesh,South,Kharif,Pulses,Clayey,Sprinkler,14.64,1033.9,29.5,71.2,6.75,139.7,3.5,1.14,0.87,12.71,48.1,Low
+CY202200558,2022,Kerala,South,Kharif,Millets,Black,Tube well,9.73,3205.2,28.7,92.0,7.51,206.8,2.24,1.19,0.45,4.38,15.0,Low
+CY202000559,2020,Odisha,East,Rabi,Cotton,Laterite,Canal,15.06,825.1,29.8,66.8,7.53,98.3,1.64,2.16,1.77,26.62,82.4,High
+CY201700560,2017,Bihar,East,Kharif,Pulses,Laterite,Rainfed,39.59,1090.5,28.5,67.7,7.3,177.1,3.75,1.17,0.45,17.81,34.1,Low
+CY201900561,2019,Maharashtra,West,Rabi,Maize,Laterite,Tube well,6.45,401.3,25.7,50.3,6.92,103.2,2.65,3.05,2.77,17.88,78.5,High
+CY201700562,2017,Bihar,East,Rabi,Cotton,Red,Rainfed,6.88,432.8,26.4,41.8,5.97,199.3,1.78,1.57,1.62,11.15,84.5,High
+CY202200563,2022,Punjab,North,Kharif,Rice,Sandy,Canal,14.63,714.2,26.4,78.3,8.06,103.9,5.52,3.61,2.93,42.89,72.7,High
+CY202000564,2020,Andhra Pradesh,South,Kharif,Sugarcane,Red,Sprinkler,9.24,853.0,31.4,69.2,7.79,131.6,2.35,79.24,63.93,590.77,75.3,High
+CY201500565,2015,Karnataka,South,Kharif,Wheat,Loamy,Tube well,19.71,872.8,25.7,90.0,6.02,96.7,2.77,4.07,3.52,69.32,65.8,Medium
+CY201700566,2017,Rajasthan,West,Zaid,Rice,Red,Rainfed,21.95,137.9,29.3,61.1,6.19,197.4,3.42,4.66,1.81,39.78,50.2,Medium
+CY201600567,2016,Tamil Nadu,South,Rabi,Maize,Sandy,Sprinkler,2.44,354.9,30.9,57.2,5.97,56.6,4.27,2.6,1.48,3.6,46.1,Low
+CY202100568,2021,Punjab,North,Rabi,Wheat,Alluvial,Drip,12.66,345.3,26.6,55.5,6.0,114.5,2.85,3.29,3.57,45.24,84.4,High
+CY201900569,2019,Bihar,East,Rabi,Sugarcane,Black,Rainfed,18.74,399.0,25.2,62.0,5.48,183.1,3.96,86.0,51.85,971.52,64.8,Medium
+CY201700570,2017,Odisha,East,Rabi,Maize,Sandy,Tube well,7.97,801.1,29.9,61.6,5.9,135.2,0.2,2.52,2.87,22.87,80.0,High
+CY201700571,2017,Gujarat,West,Kharif,Rice,Alluvial,Canal,12.57,460.2,29.1,46.8,7.15,88.4,2.3,3.66,4.22,53.12,79.1,High
+CY201700572,2017,Haryana,North,Rabi,Wheat,Sandy,Rainfed,15.45,182.6,23.6,50.9,6.82,121.7,4.29,4.09,1.44,22.27,51.3,Medium
+CY202000573,2020,Maharashtra,West,Kharif,Cotton,Loamy,Tube well,7.38,633.1,26.8,62.8,6.08,78.2,5.12,1.43,2.15,15.87,96.9,High
+CY202200574,2022,Gujarat,West,Rabi,Rice,Clayey,Drip,4.93,497.5,31.7,58.8,6.72,170.2,2.2,4.1,3.61,17.82,75.6,High
+CY201500575,2015,Karnataka,South,Rabi,Wheat,Sandy,Sprinkler,8.72,369.0,25.3,50.5,7.4,150.7,3.08,2.39,3.04,26.5,83.4,High
+CY202100576,2021,Madhya Pradesh,Central,Kharif,Rice,Clayey,Rainfed,6.42,1172.4,27.5,88.2,5.81,147.7,2.73,3.95,3.49,22.42,92.7,High
+CY201600577,2016,Tamil Nadu,South,Zaid,Sugarcane,Sandy,Sprinkler,11.72,182.2,30.8,45.8,6.14,95.4,1.32,59.98,51.55,604.32,54.2,Medium
+CY201800578,2018,Bihar,East,Zaid,Maize,Red,Rainfed,7.63,254.9,25.1,43.8,6.41,104.6,4.6,3.2,2.37,18.08,68.0,Medium
+CY201700579,2017,Odisha,East,Kharif,Rice,Clayey,Drip,4.39,846.6,30.5,67.7,6.89,104.2,1.41,4.58,4.08,17.9,84.6,High
+CY201900580,2019,Odisha,East,Kharif,Cotton,Black,Tube well,23.8,1495.1,28.4,84.0,5.23,158.7,4.07,2.13,1.24,29.39,52.5,Medium
+CY202200581,2022,Punjab,North,Kharif,Pulses,Red,Rainfed,16.79,505.0,26.7,52.0,6.39,100.1,0.92,0.87,0.96,16.18,79.0,High
+CY201600582,2016,Bihar,East,Kharif,Pulses,Loamy,Canal,17.45,1385.9,23.0,82.3,7.46,176.2,4.43,1.01,0.93,16.3,45.7,Low
+CY202100583,2021,Odisha,East,Rabi,Wheat,Laterite,Canal,16.96,642.0,28.7,61.5,6.87,166.3,2.93,2.7,3.02,51.14,73.1,High
+CY201900584,2019,Kerala,South,Kharif,Rice,Sandy,Canal,26.63,2972.8,25.0,92.0,6.91,169.0,3.36,3.28,2.14,57.1,40.0,Low
+CY201900585,2019,Uttar Pradesh,North,Rabi,Groundnut,Black,Drip,16.01,247.2,23.5,52.3,7.47,116.6,4.0,2.07,2.35,37.63,94.5,High
+CY202400586,2024,Assam,North-East,Rabi,Maize,Black,Sprinkler,7.17,974.2,27.4,59.4,7.74,49.5,4.29,3.06,2.66,19.08,66.8,Medium
+CY201700587,2017,Odisha,East,Kharif,Cotton,Laterite,Tube well,2.87,1427.5,27.1,85.8,7.21,105.1,0.74,1.56,1.63,4.69,62.2,Medium
+CY201700588,2017,Punjab,North,Zaid,Pulses,Loamy,Tube well,22.47,136.9,24.1,56.4,6.7,88.4,2.14,1.18,1.25,28.1,74.6,High
+CY202200589,2022,Rajasthan,West,Rabi,Groundnut,Loamy,Sprinkler,11.02,205.4,31.2,41.3,6.13,118.9,2.39,1.87,1.71,18.86,69.0,Medium
+CY202100590,2021,Madhya Pradesh,Central,Rabi,Sugarcane,Sandy,Canal,21.04,492.7,25.9,54.9,6.47,204.4,3.57,74.48,66.82,1405.8,75.8,High
+CY202100591,2021,Rajasthan,West,Kharif,Rice,Loamy,Drip,4.7,206.9,32.6,51.5,6.04,189.3,4.07,4.58,4.55,21.39,79.5,High
+CY201900592,2019,Haryana,North,Rabi,Rice,Laterite,Tube well,15.69,200.2,26.8,60.9,6.07,189.3,1.9,3.68,3.56,55.86,75.6,High
+CY201500593,2015,Rajasthan,West,Kharif,Wheat,Red,Canal,3.67,429.3,29.8,53.6,6.65,105.6,4.17,2.43,3.46,12.7,81.9,High
+CY201500594,2015,Punjab,North,Rabi,Rice,Black,Rainfed,36.64,387.9,23.6,60.0,6.45,106.1,0.71,3.58,2.7,99.04,59.1,Medium
+CY201700595,2017,Karnataka,South,Rabi,Wheat,Black,Canal,18.66,455.2,27.6,71.1,5.3,101.6,4.23,3.67,3.13,58.34,81.2,High
+CY202000596,2020,Assam,North-East,Rabi,Maize,Black,Tube well,3.74,615.4,26.7,54.9,7.19,138.5,2.16,2.42,4.36,16.33,98.0,High
+CY201700597,2017,Assam,North-East,Kharif,Millets,Sandy,Tube well,16.06,2681.3,25.4,92.0,6.64,171.2,3.59,1.7,0.45,7.23,15.0,Low
+CY201900598,2019,Kerala,South,Kharif,Maize,Clayey,Rainfed,11.57,3535.2,25.3,92.0,6.79,47.5,1.88,3.2,0.45,5.2,15.0,Low
+CY202100599,2021,Andhra Pradesh,South,Rabi,Maize,Black,Tube well,12.95,777.5,30.4,59.7,5.78,92.7,3.03,2.58,3.05,39.45,79.2,High
+CY202200600,2022,Haryana,North,Rabi,Pulses,Laterite,Rainfed,20.61,414.1,23.0,53.9,7.13,135.2,3.99,0.86,0.96,19.8,83.3,High
+CY201800601,2018,West Bengal,East,Kharif,Rice,Red,Canal,8.18,1232.6,26.7,84.2,6.52,155.8,2.37,3.77,4.69,38.32,98.0,High
+CY202300602,2023,Bihar,East,Rabi,Wheat,Black,Sprinkler,7.22,502.1,27.6,62.3,5.88,173.6,1.91,2.84,3.57,25.75,90.8,High
+CY201600603,2016,Haryana,North,Zaid,Sugarcane,Red,Canal,7.05,140.3,26.7,55.5,5.95,162.6,4.48,69.97,70.7,498.75,73.5,High
+CY201600604,2016,West Bengal,East,Rabi,Maize,Sandy,Tube well,7.7,523.7,29.4,62.0,6.62,132.2,2.68,2.86,3.08,23.76,84.6,High
+CY202000605,2020,Assam,North-East,Kharif,Sugarcane,Laterite,Tube well,16.2,2357.8,22.3,92.0,7.92,119.2,2.18,73.68,53.95,874.0,61.1,Medium
+CY201500606,2015,Bihar,East,Zaid,Maize,Alluvial,Drip,4.61,288.3,24.0,49.1,6.51,238.3,4.18,3.46,3.85,17.76,93.1,High
+CY202000607,2020,Madhya Pradesh,Central,Rabi,Sugarcane,Black,Canal,8.67,425.7,25.6,60.9,7.55,182.7,1.42,85.3,86.59,750.88,87.5,High
+CY201500608,2015,Madhya Pradesh,Central,Kharif,Sugarcane,Sandy,Sprinkler,7.63,1574.9,26.4,83.1,6.64,121.9,2.45,71.01,80.85,616.65,97.3,High
+CY201800609,2018,Haryana,North,Kharif,Wheat,Loamy,Canal,5.3,446.7,25.2,53.8,6.49,111.0,4.25,3.67,4.51,23.91,98.0,High
+CY201600610,2016,Uttar Pradesh,North,Zaid,Groundnut,Sandy,Rainfed,9.36,169.6,30.5,53.0,5.58,153.0,4.23,1.9,0.5,4.7,39.7,Low
+CY202000611,2020,Kerala,South,Rabi,Rice,Laterite,Tube well,6.94,944.5,30.1,68.9,6.34,181.0,4.56,3.21,4.03,27.96,92.8,High
+CY201500612,2015,Haryana,North,Rabi,Millets,Sandy,Canal,10.4,167.9,28.9,53.5,6.2,228.2,0.88,1.03,1.29,13.46,80.1,High
+CY202300613,2023,Kerala,South,Rabi,Wheat,Loamy,Sprinkler,6.26,1641.4,27.7,84.3,6.83,82.2,4.02,3.54,1.07,6.71,15.0,Low
+CY202200614,2022,Karnataka,South,Kharif,Rice,Clayey,Drip,7.3,814.1,26.3,69.4,5.84,126.4,1.9,3.7,3.6,26.25,84.3,High
+CY201900615,2019,Gujarat,West,Kharif,Wheat,Alluvial,Drip,43.76,850.6,24.2,64.8,5.67,87.2,0.2,3.27,3.38,147.72,66.4,Medium
+CY201700616,2017,Andhra Pradesh,South,Kharif,Maize,Clayey,Drip,37.86,1038.2,24.0,64.4,5.31,71.8,1.0,3.67,3.2,121.2,76.1,High
+CY202100617,2021,Madhya Pradesh,Central,Kharif,Rice,Clayey,Canal,40.53,1101.5,26.8,69.6,5.94,164.7,3.58,3.15,5.35,216.8,98.0,High
+CY201700618,2017,Bihar,East,Zaid,Maize,Red,Tube well,9.88,497.7,26.9,66.1,5.87,130.4,1.65,2.69,3.49,34.46,93.1,High
+CY201900619,2019,West Bengal,East,Rabi,Groundnut,Sandy,Tube well,20.41,679.6,27.2,50.7,7.16,111.8,4.36,1.74,1.65,33.7,88.9,High
+CY201700620,2017,Odisha,East,Rabi,Wheat,Red,Canal,11.37,384.1,28.2,70.2,6.94,105.0,2.58,3.97,3.4,38.61,80.9,High
+CY202400621,2024,Haryana,North,Kharif,Millets,Loamy,Canal,23.33,690.7,25.9,66.1,5.29,99.4,2.27,1.29,1.26,29.37,66.1,Medium
+CY202400622,2024,Uttar Pradesh,North,Kharif,Millets,Red,Rainfed,7.59,870.0,28.5,73.4,7.76,117.0,1.91,1.7,0.8,6.05,45.6,Low
+CY202000623,2020,Karnataka,South,Kharif,Maize,Sandy,Tube well,22.19,758.5,26.5,78.5,6.3,100.8,3.67,2.68,3.14,69.63,87.8,High
+CY202000624,2020,Bihar,East,Rabi,Wheat,Black,Rainfed,3.69,582.4,25.1,51.8,6.63,159.9,1.91,3.73,3.11,11.48,82.6,High
+CY202000625,2020,Maharashtra,West,Zaid,Wheat,Alluvial,Drip,7.52,365.6,29.6,43.3,5.97,76.4,2.01,3.07,4.06,30.55,84.3,High
+CY202400626,2024,Kerala,South,Kharif,Millets,Laterite,Sprinkler,7.92,1078.2,28.1,82.1,8.34,110.9,2.07,1.61,0.67,5.34,27.4,Low
+CY202300627,2023,Uttar Pradesh,North,Rabi,Sugarcane,Loamy,Rainfed,16.43,414.5,24.9,67.3,6.46,42.4,1.37,82.09,50.16,823.84,52.2,Medium
+CY201900628,2019,Gujarat,West,Rabi,Millets,Clayey,Canal,11.01,291.2,31.7,53.8,7.14,159.4,1.69,1.64,1.75,19.22,98.0,High
+CY201900629,2019,Assam,North-East,Kharif,Rice,Sandy,Rainfed,4.04,2622.0,27.8,92.0,7.02,128.1,2.31,3.53,1.84,7.44,42.0,Low
+CY202200630,2022,West Bengal,East,Kharif,Sugarcane,Loamy,Rainfed,8.51,1307.5,28.2,69.9,6.15,145.4,3.49,60.73,83.7,712.13,98.0,High
+CY201800631,2018,Madhya Pradesh,Central,Rabi,Millets,Black,Canal,14.48,417.6,26.7,42.7,6.19,159.7,1.73,1.55,1.66,24.03,98.0,High
+CY202100632,2021,Haryana,North,Kharif,Wheat,Red,Rainfed,8.32,814.5,24.5,74.2,6.7,46.8,0.55,3.57,1.77,14.71,42.6,Low
+CY202000633,2020,Rajasthan,West,Zaid,Groundnut,Loamy,Tube well,31.51,105.5,26.7,45.9,6.75,128.2,3.59,1.69,2.34,73.72,89.4,High
+CY202300634,2023,West Bengal,East,Kharif,Groundnut,Clayey,Sprinkler,10.4,1250.4,29.1,83.8,6.03,159.2,3.76,1.51,1.44,15.02,62.6,Medium
+CY201700635,2017,Rajasthan,West,Rabi,Millets,Alluvial,Tube well,6.77,180.0,30.3,54.8,6.11,94.2,3.14,1.13,1.39,9.44,77.1,High
+CY201600636,2016,Odisha,East,Rabi,Maize,Loamy,Rainfed,21.49,578.2,29.6,38.0,6.2,172.5,2.97,2.76,2.75,59.17,85.1,High
+CY202300637,2023,Assam,North-East,Rabi,Cotton,Alluvial,Tube well,19.56,1501.4,26.6,90.9,5.59,62.2,3.3,1.36,1.84,36.07,62.0,Medium
+CY201900638,2019,Kerala,South,Rabi,Rice,Loamy,Drip,3.89,1349.3,28.2,87.5,7.13,149.1,1.58,4.04,5.12,19.92,98.0,High
+CY201900639,2019,Karnataka,South,Kharif,Maize,Clayey,Canal,28.17,500.3,29.0,63.3,6.07,131.1,2.33,3.8,3.63,102.36,92.2,High
+CY201800640,2018,West Bengal,East,Kharif,Millets,Loamy,Canal,11.07,1491.9,22.5,92.0,6.14,92.6,2.22,1.15,0.45,4.98,15.0,Low
+CY201800641,2018,Maharashtra,West,Kharif,Wheat,Laterite,Sprinkler,12.14,866.1,28.2,69.6,8.28,70.1,0.61,2.5,1.87,22.7,37.6,Low
+CY202000642,2020,Uttar Pradesh,North,Kharif,Pulses,Loamy,Tube well,34.02,1067.6,25.2,75.5,6.18,105.8,2.37,1.22,1.14,38.75,60.1,Medium
+CY202400643,2024,Haryana,North,Kharif,Millets,Black,Canal,16.17,409.9,25.7,61.2,6.77,179.0,2.15,1.26,2.03,32.8,98.0,High
+CY201800644,2018,Andhra Pradesh,South,Rabi,Groundnut,Black,Rainfed,4.54,404.0,31.0,60.2,5.75,135.7,5.72,1.88,1.38,6.29,69.9,Medium
+CY201900645,2019,Maharashtra,West,Rabi,Cotton,Alluvial,Canal,18.68,456.9,29.9,59.4,7.29,128.3,3.06,1.65,2.29,42.82,93.9,High
+CY201800646,2018,Gujarat,West,Rabi,Maize,Black,Tube well,15.5,469.5,32.7,59.3,7.9,87.5,2.57,2.9,2.99,46.39,72.5,High
+CY202100647,2021,Andhra Pradesh,South,Kharif,Rice,Laterite,Rainfed,8.49,1281.2,30.1,92.0,6.68,155.0,2.54,3.18,2.89,24.58,81.1,High
+CY201600648,2016,West Bengal,East,Rabi,Wheat,Black,Rainfed,16.76,778.0,25.8,70.4,6.58,103.3,2.25,3.62,2.51,41.99,57.6,Medium
+CY202200649,2022,Haryana,North,Kharif,Sugarcane,Loamy,Rainfed,9.36,597.0,25.9,60.9,5.64,179.1,2.65,55.39,66.67,624.08,78.5,High
+CY201800650,2018,Bihar,East,Rabi,Wheat,Sandy,Canal,4.75,571.0,28.0,58.3,6.99,193.1,1.47,3.71,2.81,13.34,75.6,High
+CY201800651,2018,Uttar Pradesh,North,Kharif,Maize,Red,Drip,12.17,559.9,30.4,50.2,6.49,128.5,4.9,3.13,3.01,36.62,83.1,High
+CY201500652,2015,Punjab,North,Kharif,Cotton,Loamy,Canal,6.24,771.2,25.6,56.6,7.87,128.9,3.77,2.05,2.08,13.0,98.0,High
+CY201800653,2018,Odisha,East,Rabi,Maize,Black,Canal,12.87,877.1,30.3,65.1,7.37,106.5,2.63,2.78,3.28,42.17,80.0,High
+CY202000654,2020,Karnataka,South,Rabi,Rice,Loamy,Canal,9.33,348.8,27.0,66.0,7.67,161.9,3.5,4.49,4.98,46.5,95.1,High
+CY201900655,2019,West Bengal,East,Rabi,Cotton,Laterite,Rainfed,11.47,738.4,23.9,67.2,6.39,90.5,2.85,2.2,1.14,13.04,71.6,High
+CY202100656,2021,Kerala,South,Rabi,Wheat,Black,Canal,11.83,1894.3,30.3,92.0,7.45,129.0,2.67,2.87,0.45,5.32,15.0,Low
+CY201900657,2019,Punjab,North,Rabi,Pulses,Red,Tube well,10.03,270.8,22.3,52.8,6.81,203.5,2.14,1.25,1.29,12.95,89.9,High
+CY201500658,2015,Karnataka,South,Zaid,Wheat,Sandy,Rainfed,8.89,470.3,25.8,52.0,5.22,186.2,3.27,3.67,1.68,14.89,69.3,Medium
+CY202200659,2022,Madhya Pradesh,Central,Rabi,Wheat,Black,Drip,25.21,271.3,26.2,46.7,8.38,148.9,3.47,3.42,4.04,101.91,90.1,High
+CY201900660,2019,Andhra Pradesh,South,Kharif,Maize,Sandy,Rainfed,9.28,683.1,27.8,71.8,7.04,67.2,2.02,2.36,2.22,20.6,72.5,High
+CY201600661,2016,Kerala,South,Kharif,Cotton,Sandy,Canal,7.46,3217.8,29.4,92.0,6.89,126.7,2.94,2.1,0.45,3.36,15.0,Low
+CY201800662,2018,Odisha,East,Rabi,Sugarcane,Red,Sprinkler,8.07,1072.0,28.7,62.3,6.49,78.1,3.33,66.62,79.38,640.82,88.2,High
+CY201900663,2019,Madhya Pradesh,Central,Zaid,Groundnut,Loamy,Rainfed,12.94,287.9,26.1,43.3,7.63,167.7,3.58,1.88,1.53,19.77,79.2,High
+CY202400664,2024,Madhya Pradesh,Central,Rabi,Cotton,Laterite,Canal,5.82,322.1,29.3,64.4,7.29,145.6,4.0,1.63,1.67,9.71,75.7,High
+CY201700665,2017,Assam,North-East,Zaid,Maize,Red,Canal,13.09,514.7,26.7,62.3,5.97,192.1,5.04,3.78,3.33,43.57,95.0,High
+CY202100666,2021,Bihar,East,Rabi,Groundnut,Sandy,Sprinkler,15.56,600.7,20.2,53.0,5.86,139.7,4.2,1.24,1.51,23.43,82.7,High
+CY201500667,2015,Karnataka,South,Kharif,Rice,Laterite,Drip,12.07,957.3,26.5,71.2,6.85,195.1,3.32,4.14,4.34,52.39,98.0,High
+CY201600668,2016,Karnataka,South,Kharif,Cotton,Alluvial,Drip,15.28,733.5,26.5,79.0,6.1,228.4,1.1,1.64,2.45,37.46,98.0,High
+CY201500669,2015,Assam,North-East,Kharif,Wheat,Sandy,Drip,10.08,2200.7,31.3,92.0,6.87,119.5,2.3,2.89,0.45,4.53,15.0,Low
+CY201800670,2018,Haryana,North,Kharif,Maize,Loamy,Rainfed,13.56,197.6,22.9,34.2,7.86,122.3,3.06,3.34,2.34,31.77,64.0,Medium
+CY202100671,2021,Andhra Pradesh,South,Kharif,Pulses,Clayey,Canal,23.15,728.9,30.1,72.0,6.92,151.1,4.28,0.93,1.12,26.01,73.0,High
+CY201700672,2017,Rajasthan,West,Kharif,Maize,Alluvial,Canal,22.99,410.4,29.8,61.3,7.13,110.1,3.52,3.76,3.41,78.29,82.4,High
+CY202200673,2022,Madhya Pradesh,Central,Kharif,Millets,Sandy,Tube well,8.82,1313.8,29.3,81.2,6.12,173.0,4.1,1.42,0.45,3.97,15.0,Low
+CY201800674,2018,Maharashtra,West,Zaid,Wheat,Black,Drip,5.65,232.6,27.2,54.8,6.41,202.5,3.49,2.68,3.3,18.65,77.8,High
+CY201600675,2016,Odisha,East,Kharif,Millets,Clayey,Canal,15.22,1595.6,28.8,74.5,6.14,128.7,3.34,1.69,0.45,6.85,15.0,Low
+CY202400676,2024,Kerala,South,Rabi,Millets,Clayey,Rainfed,6.59,1101.5,29.1,67.0,5.42,182.0,1.55,1.4,0.48,3.18,26.5,Low
+CY202400677,2024,Tamil Nadu,South,Rabi,Cotton,Loamy,Rainfed,15.42,268.0,30.5,48.5,6.76,37.6,4.46,2.0,1.17,18.07,50.4,Medium
+CY201900678,2019,Assam,North-East,Kharif,Maize,Sandy,Rainfed,5.71,2226.8,26.9,92.0,6.33,59.8,1.94,2.94,0.45,2.57,15.0,Low
+CY201500679,2015,Odisha,East,Rabi,Maize,Loamy,Tube well,6.02,649.2,24.9,56.9,7.5,151.0,2.28,2.98,4.14,24.95,98.0,High
+CY202000680,2020,Haryana,North,Kharif,Cotton,Loamy,Drip,9.21,401.8,26.1,51.3,5.45,113.3,3.88,1.81,2.2,20.28,93.9,High
+CY202300681,2023,Maharashtra,West,Kharif,Sugarcane,Clayey,Sprinkler,10.54,847.8,27.4,73.5,6.09,81.6,1.56,79.05,91.68,966.72,92.5,High
+CY202100682,2021,Gujarat,West,Kharif,Cotton,Loamy,Sprinkler,31.16,731.3,30.5,75.3,7.21,112.7,2.17,1.52,2.29,71.41,98.0,High
+CY202100683,2021,Kerala,South,Kharif,Rice,Loamy,Sprinkler,6.82,1598.5,29.4,92.0,7.21,45.1,2.77,3.0,4.34,29.64,83.4,High
+CY202300684,2023,Tamil Nadu,South,Kharif,Rice,Laterite,Tube well,14.65,793.1,22.7,74.0,6.92,190.9,0.5,4.61,3.74,54.84,84.0,High
+CY201600685,2016,Punjab,North,Kharif,Sugarcane,Sandy,Rainfed,20.04,850.6,24.9,64.8,7.17,80.2,2.56,70.67,42.7,855.9,58.0,Medium
+CY202400686,2024,West Bengal,East,Rabi,Rice,Red,Canal,5.18,621.1,26.3,70.0,6.52,116.5,2.47,2.74,4.55,23.56,90.8,High
+CY201700687,2017,Rajasthan,West,Kharif,Pulses,Clayey,Drip,10.29,387.4,30.2,49.3,6.31,111.4,3.23,0.9,1.13,11.63,75.5,High
+CY201900688,2019,Bihar,East,Kharif,Rice,Loamy,Tube well,4.05,1054.8,25.3,64.4,7.23,194.1,1.57,3.69,5.48,22.2,98.0,High
+CY201800689,2018,Andhra Pradesh,South,Zaid,Pulses,Clayey,Canal,4.02,513.0,33.1,52.9,6.95,102.7,2.39,1.42,1.08,4.33,73.4,High
+CY202100690,2021,West Bengal,East,Rabi,Maize,Red,Drip,4.81,822.9,22.0,69.7,6.56,86.0,0.93,3.72,3.39,16.31,85.4,High
+CY201700691,2017,Bihar,East,Kharif,Wheat,Sandy,Rainfed,11.37,1268.1,25.1,89.8,6.79,99.4,2.79,2.71,0.45,5.12,15.0,Low
+CY201800692,2018,Andhra Pradesh,South,Kharif,Millets,Alluvial,Tube well,9.79,1150.6,30.4,75.6,7.4,223.1,2.06,1.56,1.18,11.52,42.1,Low
+CY201600693,2016,Odisha,East,Kharif,Wheat,Alluvial,Canal,3.55,1187.4,27.6,78.0,5.89,181.8,2.69,2.6,2.17,7.7,33.6,Low
+CY202100694,2021,Bihar,East,Rabi,Rice,Black,Drip,13.59,520.5,25.1,48.8,6.07,138.5,1.07,2.88,4.43,60.24,87.3,High
+CY202200695,2022,Assam,North-East,Rabi,Groundnut,Red,Canal,10.28,2052.9,23.6,90.3,6.85,195.5,2.08,1.58,0.91,9.33,22.4,Low
+CY202000696,2020,Maharashtra,West,Zaid,Wheat,Laterite,Canal,8.93,242.9,28.0,57.2,8.15,132.5,1.45,2.67,2.19,19.58,59.3,Medium
+CY201700697,2017,Karnataka,South,Rabi,Pulses,Sandy,Drip,29.85,355.8,26.4,64.9,6.42,86.6,5.63,1.31,1.09,32.57,76.0,High
+CY202400698,2024,Andhra Pradesh,South,Rabi,Rice,Clayey,Canal,19.47,228.0,32.4,55.8,6.62,184.8,2.97,3.18,4.27,83.13,77.0,High
+CY201900699,2019,Madhya Pradesh,Central,Rabi,Rice,Alluvial,Canal,21.59,265.1,27.2,53.7,8.01,137.3,2.4,4.52,4.07,87.97,80.2,High
+CY202400700,2024,Andhra Pradesh,South,Rabi,Millets,Loamy,Drip,9.1,527.6,30.8,71.0,6.25,209.5,2.47,1.66,2.24,20.39,98.0,High
+CY202200701,2022,Assam,North-East,Rabi,Wheat,Laterite,Rainfed,14.91,843.4,24.3,67.9,7.01,144.7,3.42,2.6,1.78,26.6,50.0,Low
+CY201900702,2019,Uttar Pradesh,North,Kharif,Groundnut,Sandy,Drip,4.97,738.3,25.6,69.7,7.64,93.4,3.77,1.29,1.68,8.35,88.2,High
+CY202200703,2022,Assam,North-East,Rabi,Sugarcane,Black,Drip,2.74,1091.9,26.2,79.0,6.04,61.2,4.49,69.87,97.01,266.27,96.4,High
+CY201500704,2015,Punjab,North,Rabi,Millets,Clayey,Tube well,8.01,277.8,23.5,52.6,6.38,180.1,1.98,1.14,1.46,11.7,86.1,High
+CY201800705,2018,Maharashtra,West,Zaid,Sugarcane,Black,Canal,8.24,379.3,30.2,47.1,5.76,49.7,0.75,54.85,75.68,623.27,69.6,Medium
+CY201600706,2016,Bihar,East,Rabi,Rice,Sandy,Sprinkler,7.01,617.8,28.4,52.2,6.95,54.8,1.88,3.65,2.69,18.83,62.3,Medium
+CY201800707,2018,Karnataka,South,Kharif,Groundnut,Laterite,Canal,11.29,908.4,23.5,80.7,7.49,53.1,2.69,1.4,1.5,16.93,72.0,High
+CY201700708,2017,Punjab,North,Rabi,Maize,Red,Rainfed,6.87,349.8,22.3,46.2,8.5,118.7,0.68,2.54,2.39,16.4,69.3,Medium
+CY202400709,2024,Punjab,North,Rabi,Rice,Laterite,Canal,16.07,408.7,25.2,53.8,7.6,119.3,0.96,4.7,3.8,61.04,76.1,High
+CY202200710,2022,Punjab,North,Zaid,Rice,Clayey,Rainfed,11.67,209.7,22.3,56.6,6.83,20.0,3.27,4.53,2.29,26.66,41.1,Low
+CY202300711,2023,Madhya Pradesh,Central,Kharif,Cotton,Sandy,Drip,6.66,1525.8,29.5,92.0,7.53,133.1,2.39,1.5,1.08,7.16,43.5,Low
+CY202300712,2023,Punjab,North,Rabi,Cotton,Alluvial,Rainfed,19.97,425.6,23.2,45.5,7.14,171.1,3.45,1.72,2.01,40.16,90.9,High
+CY202400713,2024,Haryana,North,Kharif,Rice,Alluvial,Rainfed,20.06,401.9,25.4,63.8,6.05,134.5,3.89,4.65,3.61,72.47,75.2,High
+CY202100714,2021,Karnataka,South,Kharif,Pulses,Laterite,Rainfed,64.72,963.6,27.4,66.3,6.93,119.8,1.94,1.36,0.78,50.19,49.5,Low
+CY201900715,2019,Odisha,East,Kharif,Wheat,Clayey,Rainfed,9.47,1490.2,27.6,92.0,7.09,147.2,3.93,2.82,0.45,4.26,15.0,Low
+CY202200716,2022,West Bengal,East,Kharif,Sugarcane,Clayey,Tube well,16.38,1344.1,27.6,87.2,6.05,137.6,0.42,81.5,95.53,1564.65,98.0,High
+CY202200717,2022,Andhra Pradesh,South,Kharif,Groundnut,Loamy,Canal,12.37,956.4,31.7,76.1,7.46,177.6,2.39,1.64,2.23,27.65,92.4,High
+CY202400718,2024,West Bengal,East,Kharif,Rice,Red,Drip,38.13,1119.0,26.9,86.3,6.33,108.2,2.48,3.32,4.87,185.74,98.0,High
+CY202000719,2020,Bihar,East,Rabi,Wheat,Clayey,Canal,9.42,353.6,28.6,57.1,7.4,186.8,1.79,3.07,3.6,33.94,87.1,High
+CY201700720,2017,Uttar Pradesh,North,Rabi,Millets,Clayey,Canal,4.78,584.4,27.3,57.9,6.35,158.8,3.59,1.01,1.46,6.96,86.4,High
+CY202200721,2022,Assam,North-East,Kharif,Maize,Red,Tube well,15.93,2907.3,20.9,92.0,6.77,200.0,3.49,3.71,0.45,7.17,15.0,Low
+CY201500722,2015,Odisha,East,Zaid,Groundnut,Clayey,Rainfed,9.13,279.1,28.9,45.9,6.85,140.2,2.11,1.85,1.2,10.92,63.5,Medium
+CY201600723,2016,Gujarat,West,Rabi,Millets,Clayey,Tube well,11.97,373.3,32.8,45.8,5.67,114.3,3.66,1.28,1.52,18.15,91.3,High
+CY201700724,2017,Rajasthan,West,Kharif,Maize,Alluvial,Sprinkler,3.52,396.8,28.1,57.0,7.78,51.7,1.92,3.48,3.09,10.85,74.9,High
+CY201800725,2018,Karnataka,South,Kharif,Rice,Black,Rainfed,8.6,988.4,25.7,76.6,6.29,140.3,3.66,3.78,3.4,29.28,85.9,High
+CY202300726,2023,Andhra Pradesh,South,Rabi,Maize,Sandy,Drip,7.8,661.1,27.3,58.6,6.87,119.4,2.53,3.37,3.8,29.64,98.0,High
+CY201900727,2019,Odisha,East,Rabi,Wheat,Loamy,Tube well,3.72,904.9,23.7,71.1,7.03,201.6,2.93,2.78,3.65,13.57,74.5,High
+CY201700728,2017,Kerala,South,Kharif,Sugarcane,Black,Tube well,28.05,2673.1,28.1,92.0,5.98,163.1,3.12,71.43,69.33,1944.6,77.6,High
+CY202400729,2024,Madhya Pradesh,Central,Rabi,Pulses,Red,Canal,4.45,467.8,26.6,56.3,6.71,127.5,4.21,1.26,1.2,5.36,89.1,High
+CY202000730,2020,Haryana,North,Kharif,Rice,Clayey,Sprinkler,20.83,519.8,25.4,49.1,7.9,183.6,2.58,3.98,3.74,77.96,82.6,High
+CY201900731,2019,Maharashtra,West,Rabi,Sugarcane,Alluvial,Tube well,6.94,640.4,27.2,70.5,7.32,117.1,2.64,56.28,79.74,553.12,84.4,High
+CY201600732,2016,Punjab,North,Kharif,Rice,Clayey,Drip,6.56,795.7,21.4,65.3,6.91,104.2,3.66,4.7,3.84,25.21,77.6,High
+CY202400733,2024,West Bengal,East,Kharif,Pulses,Loamy,Tube well,7.33,794.9,27.7,68.3,7.21,119.8,2.33,1.25,1.58,11.62,87.9,High
+CY201800734,2018,Andhra Pradesh,South,Kharif,Wheat,Red,Drip,14.91,1205.9,29.4,72.4,7.68,118.2,2.55,2.64,1.18,17.54,15.0,Low
+CY201500735,2015,West Bengal,East,Kharif,Rice,Alluvial,Canal,7.53,1649.5,27.4,75.9,7.2,150.4,0.86,4.61,5.17,38.91,98.0,High
+CY201800736,2018,Odisha,East,Kharif,Wheat,Laterite,Tube well,4.53,970.5,27.7,73.2,6.37,240.7,2.46,3.9,1.79,8.12,38.0,Low
+CY201700737,2017,Maharashtra,West,Kharif,Maize,Red,Sprinkler,22.49,994.2,26.8,67.3,6.65,184.1,1.35,3.29,3.12,70.21,84.2,High
+CY201900738,2019,West Bengal,East,Rabi,Groundnut,Alluvial,Tube well,4.97,659.8,27.5,63.9,6.56,20.0,2.07,1.51,2.17,10.76,94.9,High
+CY202300739,2023,Tamil Nadu,South,Rabi,Rice,Red,Canal,2.75,209.6,28.2,58.8,6.29,106.3,2.27,2.8,3.5,9.64,68.1,Medium
+CY201800740,2018,Kerala,South,Rabi,Sugarcane,Black,Sprinkler,22.88,1875.0,30.8,92.0,5.62,168.6,4.28,82.67,94.32,2157.85,98.0,High
+CY201500741,2015,Maharashtra,West,Kharif,Wheat,Laterite,Drip,8.46,877.5,30.6,57.4,5.95,184.9,4.4,3.41,1.87,15.83,42.2,Low
+CY202200742,2022,Karnataka,South,Kharif,Cotton,Red,Rainfed,3.73,726.9,27.5,71.9,6.4,119.6,2.76,1.68,1.62,6.04,87.5,High
+CY201900743,2019,Bihar,East,Zaid,Rice,Clayey,Canal,6.42,339.9,26.2,59.6,7.48,63.0,2.53,3.73,3.8,24.37,71.3,High
+CY202300744,2023,Madhya Pradesh,Central,Kharif,Cotton,Loamy,Tube well,4.6,801.7,24.9,73.3,6.01,115.1,3.3,1.43,2.39,11.01,98.0,High
+CY202200745,2022,Karnataka,South,Rabi,Rice,Loamy,Tube well,21.21,399.1,27.8,60.5,7.93,94.5,3.87,4.6,4.02,85.25,77.8,High
+CY201600746,2016,West Bengal,East,Kharif,Cotton,Sandy,Rainfed,15.83,1101.8,26.1,81.5,6.88,40.3,3.45,2.02,0.9,14.18,51.3,Medium
+CY202300747,2023,West Bengal,East,Kharif,Pulses,Laterite,Tube well,12.0,1277.4,27.6,79.1,5.73,90.1,0.99,1.04,0.45,5.4,18.9,Low
+CY202300748,2023,Assam,North-East,Rabi,Groundnut,Loamy,Canal,9.09,1428.3,17.2,88.1,5.92,120.4,2.47,2.07,1.64,14.91,52.0,Medium
+CY202200749,2022,Punjab,North,Zaid,Cotton,Alluvial,Tube well,9.06,178.1,24.5,36.6,8.27,153.5,3.23,1.47,1.62,14.67,72.8,High
+CY201700750,2017,Uttar Pradesh,North,Rabi,Sugarcane,Clayey,Sprinkler,18.82,378.0,28.9,58.8,6.81,127.9,1.54,69.29,69.85,1314.32,74.6,High
+CY202000751,2020,Punjab,North,Rabi,Maize,Clayey,Rainfed,3.92,450.0,19.9,56.2,6.33,98.4,3.22,3.7,2.64,10.37,71.4,High
+CY201500752,2015,Assam,North-East,Kharif,Rice,Alluvial,Drip,10.37,2117.6,27.9,92.0,8.47,76.8,3.12,3.44,4.23,43.91,76.3,High
+CY201500753,2015,Assam,North-East,Rabi,Cotton,Sandy,Rainfed,6.89,1236.1,24.1,77.5,8.01,177.5,3.93,1.57,0.99,6.81,57.7,Medium
+CY201600754,2016,Andhra Pradesh,South,Kharif,Cotton,Alluvial,Canal,10.54,807.8,28.0,78.2,6.77,128.7,2.32,1.83,2.3,24.2,98.0,High
+CY201600755,2016,Uttar Pradesh,North,Rabi,Pulses,Black,Drip,7.38,251.4,27.1,68.6,7.09,151.3,3.38,1.1,1.24,9.19,81.0,High
+CY202100756,2021,Kerala,South,Zaid,Cotton,Sandy,Rainfed,3.66,534.2,26.1,49.2,7.14,142.7,2.29,2.13,1.07,3.92,73.0,High
+CY201800757,2018,Assam,North-East,Rabi,Groundnut,Clayey,Rainfed,5.06,1074.5,24.1,77.0,6.15,109.7,4.79,1.86,1.31,6.6,66.3,Medium
+CY201800758,2018,Madhya Pradesh,Central,Rabi,Groundnut,Loamy,Sprinkler,6.96,327.1,30.2,61.9,7.46,146.6,1.57,1.48,1.84,12.77,80.9,High
+CY201800759,2018,Assam,North-East,Rabi,Wheat,Sandy,Tube well,12.7,1698.8,26.6,84.5,6.45,166.6,3.6,2.48,0.45,5.72,15.0,Low
+CY202000760,2020,Kerala,South,Rabi,Cotton,Red,Canal,8.45,815.6,26.3,69.5,7.4,113.2,4.37,1.8,2.19,18.55,98.0,High
+CY202200761,2022,Uttar Pradesh,North,Kharif,Cotton,Black,Tube well,3.45,842.9,29.1,67.9,7.06,180.7,5.52,1.66,2.06,7.11,96.8,High
+CY201800762,2018,Bihar,East,Rabi,Wheat,Alluvial,Sprinkler,6.18,540.3,24.7,62.3,7.74,164.3,2.1,2.79,3.64,22.52,93.2,High
+CY202300763,2023,Tamil Nadu,South,Rabi,Groundnut,Loamy,Rainfed,16.89,243.2,29.7,49.4,7.5,85.1,3.22,1.47,1.34,22.69,60.2,Medium
+CY201500764,2015,Odisha,East,Kharif,Maize,Black,Rainfed,13.01,1736.7,28.4,92.0,6.71,166.5,2.17,3.39,1.03,13.39,22.3,Low
+CY202100765,2021,West Bengal,East,Rabi,Maize,Loamy,Canal,15.21,739.0,27.3,59.3,6.75,111.7,1.89,3.46,4.51,68.56,98.0,High
+CY201900766,2019,Maharashtra,West,Rabi,Wheat,Clayey,Canal,11.82,381.4,25.9,59.6,6.24,210.8,4.5,3.26,3.85,45.48,95.1,High
+CY202300767,2023,Andhra Pradesh,South,Rabi,Cotton,Loamy,Rainfed,4.11,449.4,29.6,54.2,7.29,166.3,2.09,1.87,1.8,7.4,84.9,High
+CY202000768,2020,Assam,North-East,Rabi,Rice,Clayey,Rainfed,11.3,764.2,25.7,75.7,6.71,107.0,2.17,3.17,3.44,38.83,78.9,High
+CY202400769,2024,Haryana,North,Kharif,Rice,Clayey,Tube well,7.76,461.5,21.9,56.7,7.19,137.0,3.68,3.89,4.15,32.2,77.8,High
+CY201500770,2015,Bihar,East,Rabi,Wheat,Loamy,Rainfed,6.96,568.6,28.0,64.9,7.45,116.0,2.08,2.63,2.44,16.99,66.2,Medium
+CY201700771,2017,Maharashtra,West,Rabi,Maize,Laterite,Rainfed,6.24,478.9,31.6,69.6,6.27,176.9,2.2,3.41,1.87,11.65,65.7,Medium
+CY202100772,2021,Karnataka,South,Rabi,Maize,Clayey,Tube well,30.49,380.4,29.6,50.7,6.98,130.9,3.17,3.02,2.97,90.43,77.1,High
+CY201700773,2017,Tamil Nadu,South,Rabi,Pulses,Clayey,Canal,8.41,309.2,30.7,60.0,6.9,78.9,4.61,1.25,1.08,9.09,66.2,Medium
+CY202100774,2021,Assam,North-East,Rabi,Wheat,Red,Rainfed,14.99,379.3,22.7,57.1,7.12,137.5,3.47,2.42,2.68,40.14,81.8,High
+CY202000775,2020,Madhya Pradesh,Central,Kharif,Rice,Sandy,Rainfed,5.22,1487.5,24.1,89.8,6.7,132.8,4.43,3.21,1.7,8.89,61.2,Medium
+CY201700776,2017,Andhra Pradesh,South,Rabi,Millets,Alluvial,Sprinkler,10.5,356.7,31.8,54.9,6.32,146.6,1.37,1.42,1.61,16.86,97.2,High
+CY202100777,2021,Rajasthan,West,Rabi,Rice,Black,Canal,11.2,222.5,33.0,52.3,6.03,106.9,4.75,4.14,3.66,40.99,63.1,Medium
+CY202300778,2023,Andhra Pradesh,South,Kharif,Wheat,Laterite,Canal,19.52,974.2,26.0,80.3,6.61,44.8,3.14,4.03,2.11,41.23,36.0,Low
+CY201500779,2015,Bihar,East,Kharif,Wheat,Black,Sprinkler,16.75,1376.1,23.5,84.9,6.67,139.2,2.78,3.88,1.53,25.57,17.6,Low
+CY201800780,2018,Bihar,East,Kharif,Wheat,Loamy,Rainfed,28.38,1555.1,27.1,92.0,6.94,173.6,0.2,3.43,0.75,21.19,15.0,Low
+CY202000781,2020,Tamil Nadu,South,Rabi,Maize,Loamy,Tube well,9.93,537.2,28.8,60.2,6.61,94.5,3.9,3.51,3.87,38.41,94.3,High
+CY201600782,2016,Rajasthan,West,Rabi,Cotton,Red,Tube well,11.4,218.3,31.9,56.4,6.03,158.8,3.54,1.47,1.68,19.16,69.6,Medium
+CY201800783,2018,Tamil Nadu,South,Rabi,Pulses,Laterite,Canal,15.36,661.0,29.8,63.6,6.01,146.7,4.42,1.47,1.2,18.48,79.4,High
+CY202100784,2021,Assam,North-East,Kharif,Millets,Sandy,Drip,8.97,2480.0,23.4,92.0,6.01,131.2,2.55,1.67,0.45,4.03,15.0,Low
+CY201800785,2018,Haryana,North,Kharif,Rice,Laterite,Drip,24.91,569.7,30.4,56.0,7.43,153.0,2.23,3.2,3.8,94.77,80.0,High
+CY202000786,2020,Uttar Pradesh,North,Kharif,Millets,Alluvial,Tube well,26.29,993.4,28.0,76.6,5.33,179.2,2.87,1.64,1.18,31.03,54.4,Medium
+CY202100787,2021,Kerala,South,Kharif,Cotton,Red,Rainfed,7.73,2479.4,26.3,92.0,6.02,46.7,3.27,1.71,0.45,3.48,15.0,Low
+CY201500788,2015,Madhya Pradesh,Central,Rabi,Maize,Loamy,Drip,37.6,333.4,27.7,54.9,7.36,131.5,2.21,3.18,3.71,139.66,89.0,High
+CY202100789,2021,Rajasthan,West,Kharif,Pulses,Black,Rainfed,24.4,265.8,32.3,69.1,6.86,157.0,3.94,0.98,0.86,20.89,59.9,Medium
+CY201600790,2016,Madhya Pradesh,Central,Zaid,Wheat,Black,Tube well,6.66,297.6,25.0,59.4,5.88,111.8,1.64,2.56,3.36,22.39,81.0,High
+CY202200791,2022,Haryana,North,Kharif,Rice,Sandy,Canal,7.22,432.9,26.2,52.0,7.18,192.9,3.66,4.65,3.4,24.51,77.6,High
+CY201500792,2015,Punjab,North,Kharif,Rice,Loamy,Canal,17.31,1017.9,25.0,58.2,6.62,135.5,2.9,2.94,4.62,79.89,98.0,High
+CY202100793,2021,Madhya Pradesh,Central,Rabi,Rice,Clayey,Sprinkler,8.67,673.6,29.0,73.7,7.42,106.2,2.55,3.67,3.46,30.05,76.2,High
+CY202000794,2020,Karnataka,South,Rabi,Millets,Laterite,Tube well,12.1,540.8,24.4,67.4,5.79,97.7,2.93,1.44,1.06,12.8,66.7,Medium
+CY202100795,2021,Uttar Pradesh,North,Kharif,Rice,Sandy,Canal,27.74,1229.7,28.0,83.9,7.17,160.6,1.91,3.97,3.81,105.8,96.8,High
+CY202100796,2021,Odisha,East,Kharif,Millets,Loamy,Rainfed,10.58,1375.8,30.4,84.4,6.58,177.0,2.93,1.41,0.45,4.76,15.0,Low
+CY202300797,2023,Madhya Pradesh,Central,Kharif,Millets,Red,Rainfed,11.05,1005.0,29.5,75.5,7.26,130.4,3.96,1.12,0.62,6.84,32.5,Low
+CY201800798,2018,Bihar,East,Rabi,Rice,Laterite,Rainfed,4.23,443.8,23.9,64.0,6.94,55.1,1.89,4.42,1.74,7.37,45.0,Low
+CY201900799,2019,Haryana,North,Rabi,Rice,Red,Tube well,21.88,366.8,23.0,51.6,6.35,248.5,2.33,3.41,3.91,85.57,75.2,High
+CY201600800,2016,Tamil Nadu,South,Rabi,Groundnut,Clayey,Canal,6.47,656.2,30.2,76.9,6.58,138.7,1.74,1.76,1.9,12.29,94.1,High
+CY202400801,2024,Uttar Pradesh,North,Rabi,Wheat,Laterite,Rainfed,4.86,276.6,27.2,57.6,7.63,148.7,3.52,3.79,1.97,9.57,60.7,Medium
+CY202100802,2021,Bihar,East,Rabi,Rice,Alluvial,Canal,8.01,685.2,28.7,73.6,6.65,149.7,3.78,3.09,4.42,35.43,92.0,High
+CY201800803,2018,Maharashtra,West,Kharif,Wheat,Sandy,Tube well,5.9,900.0,27.8,59.4,6.71,173.5,1.56,3.36,2.46,14.51,53.2,Medium
+CY202400804,2024,Madhya Pradesh,Central,Rabi,Wheat,Red,Rainfed,12.79,417.0,27.2,41.2,6.54,177.6,3.5,2.91,2.95,37.72,84.1,High
+CY202400805,2024,Tamil Nadu,South,Rabi,Wheat,Loamy,Rainfed,12.69,533.7,27.9,50.9,6.45,217.9,1.58,3.73,3.53,44.74,86.5,High
+CY201600806,2016,Rajasthan,West,Kharif,Maize,Black,Canal,21.25,280.1,30.5,50.9,6.63,191.4,2.32,2.26,3.39,71.95,81.1,High
+CY201600807,2016,Punjab,North,Rabi,Maize,Alluvial,Rainfed,14.06,194.5,24.0,43.9,7.43,114.9,3.21,3.29,2.62,36.78,68.8,Medium
+CY201600808,2016,Haryana,North,Kharif,Wheat,Alluvial,Sprinkler,14.22,758.1,23.8,77.0,6.46,200.4,3.63,3.55,3.01,42.82,74.0,High
+CY201500809,2015,Bihar,East,Rabi,Sugarcane,Alluvial,Sprinkler,14.28,390.5,24.4,55.5,7.21,109.0,3.64,81.68,70.0,999.92,69.2,Medium
+CY201600810,2016,Bihar,East,Kharif,Wheat,Loamy,Rainfed,9.21,1220.6,23.3,77.0,6.73,20.3,3.9,3.05,1.11,10.21,15.0,Low
+CY201600811,2016,Bihar,East,Kharif,Rice,Loamy,Rainfed,9.33,1314.3,28.4,84.8,7.21,102.6,3.78,3.08,3.86,35.99,90.0,High
+CY201600812,2016,Karnataka,South,Rabi,Cotton,Laterite,Rainfed,8.63,319.2,24.2,63.4,5.86,103.0,2.1,1.58,1.03,8.87,58.3,Medium
+CY202300813,2023,Karnataka,South,Rabi,Wheat,Sandy,Rainfed,7.06,722.4,24.4,67.4,7.88,145.1,2.4,3.85,1.3,9.19,49.9,Low
+CY201900814,2019,Haryana,North,Kharif,Wheat,Alluvial,Rainfed,26.57,495.0,23.0,65.7,6.51,130.3,3.62,3.52,3.95,105.05,98.0,High
+CY202000815,2020,Karnataka,South,Rabi,Sugarcane,Red,Rainfed,8.31,380.1,28.4,64.1,6.59,111.8,2.77,56.75,50.07,416.08,61.6,Medium
+CY202400816,2024,Maharashtra,West,Kharif,Maize,Black,Canal,4.37,759.0,29.6,69.3,6.26,148.0,1.93,3.37,3.87,16.91,97.9,High
+CY201500817,2015,Assam,North-East,Kharif,Groundnut,Sandy,Rainfed,9.05,2501.3,23.5,92.0,7.37,54.7,0.47,1.6,0.45,4.07,15.0,Low
+CY201600818,2016,Karnataka,South,Zaid,Maize,Red,Canal,18.2,306.8,28.6,64.0,6.14,139.0,3.72,2.91,2.89,52.57,75.3,High
+CY201800819,2018,Haryana,North,Kharif,Millets,Laterite,Sprinkler,6.69,457.8,26.6,56.9,6.52,176.5,4.25,1.19,1.17,7.86,85.5,High
+CY202400820,2024,Uttar Pradesh,North,Rabi,Cotton,Alluvial,Sprinkler,16.67,432.7,23.0,61.2,7.3,114.5,3.94,2.22,1.99,33.18,85.5,High
+CY201500821,2015,Madhya Pradesh,Central,Kharif,Millets,Laterite,Rainfed,3.22,1013.0,27.7,82.7,5.14,79.4,2.16,1.66,0.45,1.45,20.9,Low
+CY202200822,2022,Tamil Nadu,South,Kharif,Sugarcane,Clayey,Tube well,20.23,1040.6,28.4,87.5,7.71,172.0,0.2,75.99,98.56,1993.89,98.0,High
+CY201800823,2018,Haryana,North,Kharif,Rice,Laterite,Tube well,40.29,576.2,21.9,59.0,6.85,133.4,1.43,3.13,2.79,112.28,63.7,Medium
+CY202100824,2021,Punjab,North,Kharif,Rice,Black,Canal,9.97,797.8,25.1,65.3,6.6,137.5,0.54,4.49,5.14,51.3,98.0,High
+CY202300825,2023,Uttar Pradesh,North,Zaid,Wheat,Black,Drip,28.78,211.0,26.6,51.4,7.3,100.3,2.17,3.69,3.74,107.55,77.9,High
+CY202400826,2024,Haryana,North,Zaid,Rice,Alluvial,Canal,27.43,104.0,24.6,56.5,7.82,151.3,3.38,4.67,3.88,106.47,72.5,High
+CY202200827,2022,Kerala,South,Kharif,Maize,Laterite,Rainfed,5.55,2349.0,25.9,92.0,6.41,176.3,2.85,2.9,0.45,2.5,15.0,Low
+CY201900828,2019,Kerala,South,Kharif,Rice,Alluvial,Rainfed,6.43,3164.4,27.2,92.0,7.68,188.3,2.49,4.7,1.87,12.05,35.6,Low
+CY202200829,2022,Gujarat,West,Kharif,Rice,Black,Rainfed,7.04,608.1,25.4,68.7,6.4,150.8,2.45,3.69,3.46,24.37,79.2,High
+CY202300830,2023,Haryana,North,Rabi,Millets,Loamy,Drip,8.13,308.5,26.3,35.2,6.66,151.3,1.92,1.25,1.92,15.58,98.0,High
+CY202200831,2022,Madhya Pradesh,Central,Rabi,Pulses,Red,Rainfed,6.3,470.6,29.5,56.1,5.89,151.1,3.78,1.47,0.83,5.25,73.0,High
+CY201600832,2016,Uttar Pradesh,North,Kharif,Groundnut,Clayey,Canal,8.86,900.3,23.0,65.2,6.26,113.2,1.78,1.74,1.74,15.4,83.1,High
+CY202000833,2020,Bihar,East,Rabi,Wheat,Sandy,Sprinkler,8.75,738.3,26.1,60.5,6.41,114.6,2.88,3.34,2.74,23.97,63.5,Medium
+CY201500834,2015,Punjab,North,Zaid,Sugarcane,Alluvial,Tube well,9.21,244.3,24.4,50.0,6.6,70.7,1.56,59.72,69.81,642.71,63.4,Medium
+CY202200835,2022,Uttar Pradesh,North,Rabi,Maize,Red,Rainfed,5.57,396.8,27.8,66.0,6.28,165.7,1.97,3.49,3.09,17.19,85.0,High
+CY201500836,2015,Tamil Nadu,South,Kharif,Groundnut,Sandy,Rainfed,9.39,1038.9,27.7,61.8,6.61,78.6,4.03,1.85,0.91,8.55,51.8,Medium
+CY201500837,2015,Tamil Nadu,South,Kharif,Rice,Loamy,Drip,7.98,1120.0,29.2,83.0,7.37,203.4,2.41,4.34,5.01,39.93,98.0,High
+CY201900838,2019,West Bengal,East,Rabi,Pulses,Red,Sprinkler,15.9,513.7,28.9,61.2,7.78,122.0,3.49,1.44,1.27,20.14,88.4,High
+CY202000839,2020,Rajasthan,West,Rabi,Wheat,Sandy,Tube well,3.53,324.2,27.6,57.7,7.32,164.0,3.99,2.63,2.72,9.6,74.2,High
+CY201600840,2016,Rajasthan,West,Rabi,Wheat,Black,Sprinkler,10.11,177.5,29.1,51.9,7.8,78.9,1.36,3.37,2.51,25.36,53.7,Medium
+CY202300841,2023,Bihar,East,Rabi,Rice,Alluvial,Rainfed,25.96,757.6,28.4,60.2,7.32,185.6,4.53,2.82,3.28,85.04,82.2,High
+CY202400842,2024,Uttar Pradesh,North,Kharif,Pulses,Clayey,Sprinkler,7.3,782.7,23.5,70.4,7.31,113.8,3.69,1.17,1.27,9.24,82.4,High
+CY202400843,2024,West Bengal,East,Kharif,Pulses,Red,Rainfed,4.75,1586.3,27.2,92.0,6.01,186.8,2.99,1.22,0.45,2.14,15.0,Low
+CY202200844,2022,Bihar,East,Rabi,Rice,Sandy,Rainfed,21.28,828.0,23.5,69.1,8.1,94.0,0.2,2.89,1.45,30.96,52.3,Medium
+CY202400845,2024,Andhra Pradesh,South,Rabi,Sugarcane,Laterite,Drip,2.75,317.9,29.9,57.9,6.79,92.6,4.13,61.77,74.31,204.64,71.9,High
+CY202200846,2022,Odisha,East,Kharif,Maize,Loamy,Drip,26.05,1389.8,28.4,84.4,4.93,202.2,3.34,3.79,3.08,80.22,65.2,Medium
+CY202300847,2023,Karnataka,South,Kharif,Pulses,Sandy,Rainfed,15.88,812.8,26.7,60.3,5.97,140.7,3.55,0.98,0.45,7.15,47.7,Low
+CY202200848,2022,West Bengal,East,Kharif,Millets,Black,Rainfed,15.75,1973.7,23.2,92.0,6.67,81.5,4.87,1.71,0.45,7.09,15.0,Low
+CY202300849,2023,Gujarat,West,Kharif,Maize,Black,Rainfed,21.15,592.8,30.1,47.8,7.17,104.2,1.45,3.11,3.11,65.68,84.2,High
+CY201500850,2015,Tamil Nadu,South,Kharif,Wheat,Sandy,Canal,9.26,899.3,28.7,62.3,5.88,132.1,1.18,3.22,1.74,16.09,38.5,Low
+CY202000851,2020,Punjab,North,Kharif,Maize,Alluvial,Canal,5.61,809.1,23.2,66.8,7.28,211.3,4.26,3.1,3.72,20.86,98.0,High
+CY202300852,2023,Rajasthan,West,Rabi,Maize,Red,Rainfed,10.28,221.9,29.5,59.3,7.04,100.0,3.93,2.26,1.98,20.34,54.1,Medium
+CY201800853,2018,West Bengal,East,Rabi,Wheat,Black,Canal,3.12,831.6,26.1,60.4,7.35,154.7,3.71,2.51,2.59,8.1,59.8,Medium
+CY202300854,2023,Karnataka,South,Kharif,Rice,Loamy,Canal,31.49,799.8,24.7,73.6,4.79,115.7,2.23,4.01,4.63,145.88,93.0,High
+CY201800855,2018,Kerala,South,Rabi,Wheat,Clayey,Rainfed,13.99,1193.6,25.4,72.9,6.29,61.2,1.56,3.35,0.98,13.69,15.0,Low
+CY201800856,2018,Andhra Pradesh,South,Rabi,Groundnut,Sandy,Sprinkler,19.28,188.2,31.6,73.2,5.99,159.5,2.88,1.38,0.86,16.51,48.7,Low
+CY202100857,2021,Madhya Pradesh,Central,Rabi,Groundnut,Laterite,Rainfed,10.13,467.1,27.1,47.8,7.21,121.9,4.1,2.07,0.86,8.71,63.0,Medium
+CY202200858,2022,Gujarat,West,Zaid,Wheat,Black,Drip,11.72,319.7,27.8,50.3,6.41,176.8,2.3,3.04,4.09,47.87,93.2,High
+CY202100859,2021,Punjab,North,Kharif,Rice,Red,Canal,6.3,768.1,27.2,70.7,5.32,155.0,2.11,3.1,3.68,23.22,87.6,High
+CY201700860,2017,Bihar,East,Rabi,Maize,Black,Tube well,14.54,323.7,25.8,43.6,6.09,148.2,2.22,2.62,3.32,48.28,87.2,High
+CY202300861,2023,Maharashtra,West,Rabi,Sugarcane,Clayey,Tube well,23.69,816.1,27.6,75.8,5.76,88.8,1.93,87.84,71.86,1702.66,80.5,High
+CY202100862,2021,Tamil Nadu,South,Kharif,Millets,Black,Sprinkler,16.4,1137.4,30.7,91.3,6.32,203.9,3.32,1.57,1.03,16.86,38.4,Low
+CY202000863,2020,Rajasthan,West,Rabi,Rice,Red,Sprinkler,18.46,233.1,31.8,54.9,6.65,94.1,3.22,4.24,3.22,59.42,58.8,Medium
+CY202100864,2021,Tamil Nadu,South,Rabi,Groundnut,Black,Drip,7.92,127.2,30.3,64.5,6.31,79.8,3.6,2.04,1.7,13.44,63.8,Medium
+CY202300865,2023,Uttar Pradesh,North,Kharif,Wheat,Clayey,Rainfed,8.52,899.3,26.5,63.3,5.82,175.4,3.02,2.73,2.08,17.71,50.1,Medium
+CY201900866,2019,Rajasthan,West,Rabi,Rice,Laterite,Tube well,30.48,138.1,27.8,65.8,6.65,99.2,3.77,3.0,3.64,111.07,68.3,Medium
+CY202400867,2024,Kerala,South,Kharif,Cotton,Laterite,Tube well,11.44,2456.4,30.7,92.0,7.88,96.9,1.39,1.69,0.45,5.15,15.0,Low
+CY202400868,2024,Odisha,East,Zaid,Wheat,Black,Canal,16.12,597.7,27.8,51.9,6.65,143.4,1.5,2.57,3.79,61.05,85.5,High
+CY201600869,2016,Odisha,East,Kharif,Millets,Alluvial,Rainfed,4.79,1064.9,28.4,82.2,7.05,119.9,2.46,1.39,0.83,3.98,34.4,Low
+CY201600870,2016,Haryana,North,Kharif,Millets,Sandy,Rainfed,9.2,554.3,23.5,59.6,6.28,125.5,2.3,1.25,0.81,7.46,59.0,Medium
+CY202000871,2020,West Bengal,East,Rabi,Wheat,Sandy,Canal,8.98,879.5,30.2,67.6,6.26,131.2,3.91,3.0,1.77,15.86,37.6,Low
+CY201700872,2017,Punjab,North,Zaid,Cotton,Red,Rainfed,9.89,234.0,22.9,48.2,6.07,63.4,0.2,1.78,0.92,9.06,47.1,Low
+CY201700873,2017,Odisha,East,Rabi,Maize,Sandy,Canal,30.15,545.2,25.2,65.3,6.35,167.2,3.86,2.53,2.76,83.15,90.0,High
+CY202000874,2020,Haryana,North,Rabi,Wheat,Loamy,Tube well,12.97,248.5,25.1,53.8,6.88,143.4,4.81,2.57,3.26,42.29,79.3,High
+CY202200875,2022,Andhra Pradesh,South,Rabi,Maize,Clayey,Canal,9.75,479.7,28.1,70.1,7.46,134.8,1.39,3.82,3.31,32.3,88.5,High
+CY201500876,2015,Odisha,East,Kharif,Rice,Loamy,Rainfed,2.34,1060.8,26.7,85.0,6.32,138.1,3.05,3.69,4.33,10.14,98.0,High
+CY202200877,2022,Madhya Pradesh,Central,Zaid,Millets,Sandy,Rainfed,9.03,376.7,27.8,34.1,7.07,246.6,2.79,1.62,1.11,10.03,84.7,High
+CY201800878,2018,Madhya Pradesh,Central,Kharif,Groundnut,Laterite,Rainfed,9.05,1199.6,30.4,86.0,6.49,79.8,2.35,1.96,0.7,6.3,36.0,Low
+CY202200879,2022,Maharashtra,West,Rabi,Rice,Laterite,Tube well,3.47,525.1,29.1,56.8,5.89,94.0,1.97,4.48,2.85,9.87,64.5,Medium
+CY202000880,2020,West Bengal,East,Rabi,Cotton,Sandy,Drip,4.22,783.2,29.9,59.8,7.41,125.9,4.09,1.5,1.99,8.4,91.8,High
+CY202200881,2022,Gujarat,West,Rabi,Pulses,Laterite,Rainfed,2.09,264.2,28.3,55.7,6.42,146.1,2.03,1.41,0.78,1.63,61.9,Medium
+CY202400882,2024,Assam,North-East,Kharif,Pulses,Clayey,Canal,11.66,2284.9,26.1,92.0,6.58,148.9,2.94,1.35,0.45,5.25,15.0,Low
+CY202100883,2021,Uttar Pradesh,North,Kharif,Rice,Laterite,Tube well,7.43,673.7,25.4,56.5,6.97,77.7,5.37,4.54,3.86,28.69,79.0,High
+CY201500884,2015,Andhra Pradesh,South,Kharif,Maize,Black,Drip,11.72,1017.9,29.3,86.0,6.23,125.4,3.06,2.79,3.25,38.1,77.3,High
+CY201600885,2016,Andhra Pradesh,South,Rabi,Groundnut,Loamy,Rainfed,11.66,385.6,26.7,57.9,7.5,101.9,1.3,1.31,1.55,18.05,77.0,High
+CY201600886,2016,Punjab,North,Rabi,Wheat,Black,Canal,9.89,249.0,22.1,53.1,6.78,66.5,0.2,3.7,4.17,41.29,89.8,High
+CY202400887,2024,Andhra Pradesh,South,Kharif,Maize,Alluvial,Sprinkler,10.67,897.4,28.6,75.5,7.09,128.6,4.46,3.58,2.86,30.55,77.7,High
+CY202300888,2023,Gujarat,West,Rabi,Cotton,Laterite,Drip,12.62,411.8,30.5,63.5,6.04,133.6,2.71,1.64,1.92,24.19,82.4,High
+CY201800889,2018,Karnataka,South,Rabi,Rice,Sandy,Rainfed,8.65,350.9,26.2,49.0,7.15,105.8,2.69,3.73,1.51,13.04,48.0,Low
+CY201600890,2016,Gujarat,West,Kharif,Sugarcane,Laterite,Rainfed,6.62,809.0,31.6,68.1,6.94,155.2,2.25,69.89,49.97,330.68,67.6,Medium
+CY202200891,2022,Bihar,East,Kharif,Groundnut,Alluvial,Canal,26.95,1120.5,29.5,72.0,5.58,60.1,2.07,1.52,1.75,47.07,66.6,Medium
+CY202200892,2022,Assam,North-East,Kharif,Wheat,Sandy,Drip,7.58,3044.4,25.1,92.0,7.34,114.6,3.81,2.71,0.45,3.41,15.0,Low
+CY202000893,2020,Uttar Pradesh,North,Rabi,Groundnut,Loamy,Canal,8.79,435.4,24.3,53.8,6.22,95.4,2.97,1.5,2.18,19.18,96.6,High
+CY202100894,2021,Gujarat,West,Rabi,Rice,Black,Canal,19.19,433.2,28.0,61.6,6.03,240.1,3.83,3.6,4.15,79.69,84.3,High
+CY201700895,2017,Madhya Pradesh,Central,Rabi,Groundnut,Sandy,Rainfed,20.63,422.6,25.0,44.0,7.1,137.1,2.06,1.53,1.17,24.18,74.0,High
+CY201500896,2015,Rajasthan,West,Kharif,Cotton,Black,Canal,7.87,420.7,29.8,55.5,7.78,143.8,1.07,1.41,2.15,16.94,90.5,High
+CY201900897,2019,Punjab,North,Rabi,Wheat,Sandy,Tube well,30.57,337.0,24.9,42.2,6.11,93.5,5.45,3.94,3.0,91.78,76.8,High
+CY201600898,2016,Tamil Nadu,South,Zaid,Rice,Loamy,Drip,5.56,322.0,33.6,55.9,5.73,53.0,2.72,4.07,3.42,18.99,56.8,Medium
+CY201900899,2019,Tamil Nadu,South,Zaid,Cotton,Red,Drip,5.25,371.1,30.3,54.5,5.98,145.6,4.05,1.92,1.8,9.43,79.2,High
+CY202400900,2024,Maharashtra,West,Zaid,Wheat,Alluvial,Rainfed,32.66,335.9,30.1,61.6,6.32,73.7,2.49,3.74,3.15,102.86,69.2,Medium
+CY201900901,2019,West Bengal,East,Rabi,Cotton,Alluvial,Canal,4.48,782.2,24.8,64.7,6.65,146.6,2.68,1.99,2.56,11.5,98.0,High
+CY201700902,2017,Rajasthan,West,Rabi,Sugarcane,Sandy,Drip,10.03,148.5,31.7,53.5,7.09,141.3,1.76,58.63,64.74,649.26,64.6,Medium
+CY201600903,2016,Haryana,North,Rabi,Rice,Alluvial,Rainfed,9.84,373.0,25.9,56.9,7.65,149.7,2.18,4.45,2.38,23.46,62.2,Medium
+CY201700904,2017,Haryana,North,Rabi,Wheat,Black,Tube well,16.53,294.0,20.9,47.3,7.41,129.4,2.72,3.9,3.88,64.09,95.2,High
+CY201800905,2018,West Bengal,East,Kharif,Pulses,Red,Drip,9.14,1187.0,24.4,81.6,7.11,163.6,2.66,1.09,1.16,10.61,61.1,Medium
+CY202100906,2021,Madhya Pradesh,Central,Kharif,Maize,Laterite,Rainfed,11.32,1225.8,26.8,77.2,6.48,97.8,2.4,2.85,2.16,24.46,55.0,Medium
+CY201800907,2018,Kerala,South,Rabi,Rice,Loamy,Canal,39.27,1653.1,28.4,87.4,6.12,128.4,2.95,2.93,4.67,183.35,94.7,High
+CY202100908,2021,Odisha,East,Rabi,Rice,Sandy,Rainfed,5.46,700.9,24.3,80.9,6.58,95.3,0.93,4.56,2.36,12.87,61.6,Medium
+CY202000909,2020,Odisha,East,Kharif,Groundnut,Alluvial,Tube well,7.98,1422.8,32.9,88.1,6.45,92.5,2.26,1.98,1.63,13.0,49.5,Low
+CY202200910,2022,Karnataka,South,Zaid,Maize,Black,Rainfed,8.63,185.9,24.1,42.9,7.07,168.9,4.67,3.84,2.42,20.92,70.5,High
+CY201900911,2019,Gujarat,West,Zaid,Pulses,Clayey,Rainfed,33.45,256.0,28.9,65.9,5.44,64.8,3.31,1.29,0.7,23.36,50.7,Medium
+CY202200912,2022,Kerala,South,Rabi,Maize,Black,Canal,7.14,2226.3,24.8,92.0,6.7,134.8,3.4,3.73,1.83,13.06,17.2,Low
+CY202400913,2024,Rajasthan,West,Rabi,Wheat,Laterite,Tube well,7.86,175.5,28.2,44.6,7.1,172.3,0.74,3.79,3.06,24.03,70.4,High
+CY202300914,2023,Andhra Pradesh,South,Rabi,Groundnut,Sandy,Rainfed,44.08,552.0,26.3,58.5,4.96,116.5,3.51,1.34,1.22,53.74,76.5,High
+CY202300915,2023,Gujarat,West,Rabi,Groundnut,Red,Drip,19.46,249.6,27.2,47.2,7.17,106.9,1.51,2.08,2.09,40.64,85.7,High
+CY202400916,2024,West Bengal,East,Kharif,Millets,Loamy,Canal,14.78,1073.2,26.9,82.4,6.78,87.4,4.09,1.33,0.89,13.16,30.8,Low
+CY201900917,2019,Maharashtra,West,Rabi,Millets,Red,Sprinkler,7.42,455.3,26.0,54.8,7.25,50.5,3.85,1.71,1.2,8.93,75.0,High
+CY201600918,2016,Rajasthan,West,Zaid,Wheat,Black,Tube well,20.66,159.8,34.4,45.2,6.12,104.2,1.32,2.51,2.66,54.92,49.0,Low
+CY202400919,2024,Madhya Pradesh,Central,Kharif,Sugarcane,Loamy,Rainfed,15.87,1346.2,26.2,75.5,6.49,90.6,1.12,66.59,89.35,1417.6,98.0,High
+CY201500920,2015,Bihar,East,Rabi,Rice,Sandy,Sprinkler,21.36,552.6,23.8,70.4,6.74,136.7,3.42,3.51,2.58,55.06,64.0,Medium
+CY202300921,2023,Madhya Pradesh,Central,Kharif,Wheat,Alluvial,Rainfed,2.92,1198.0,23.2,73.2,7.19,39.4,2.98,2.85,1.04,3.04,15.0,Low
+CY201800922,2018,Punjab,North,Kharif,Pulses,Loamy,Tube well,27.16,710.4,23.5,68.1,8.17,163.9,2.03,1.45,1.44,39.03,96.6,High
+CY201500923,2015,Karnataka,South,Rabi,Cotton,Loamy,Drip,10.72,362.2,23.5,45.4,6.9,141.6,1.91,1.92,2.21,23.7,91.6,High
+CY202400924,2024,Gujarat,West,Zaid,Cotton,Loamy,Tube well,9.89,226.1,28.7,60.4,7.15,77.5,2.65,1.33,2.35,23.22,84.4,High
+CY202300925,2023,Punjab,North,Rabi,Pulses,Red,Rainfed,22.56,499.5,25.3,72.4,7.64,67.5,0.61,0.95,1.09,24.58,83.2,High
+CY201600926,2016,Assam,North-East,Kharif,Wheat,Black,Drip,39.4,2565.4,22.9,92.0,6.45,149.5,2.75,3.64,0.45,17.73,15.0,Low
+CY202400927,2024,Rajasthan,West,Kharif,Wheat,Clayey,Rainfed,11.59,362.7,29.3,54.4,6.05,117.9,4.07,3.45,2.27,26.34,63.9,Medium
+CY202100928,2021,Madhya Pradesh,Central,Kharif,Sugarcane,Laterite,Rainfed,8.42,1212.9,27.5,80.1,7.61,159.8,2.04,81.7,58.39,491.42,84.6,High
+CY201700929,2017,West Bengal,East,Kharif,Groundnut,Loamy,Rainfed,56.88,1568.3,22.9,85.5,5.59,115.2,0.61,1.72,0.82,46.56,33.1,Low
+CY202400930,2024,West Bengal,East,Rabi,Millets,Loamy,Sprinkler,7.13,529.1,27.5,63.9,6.46,189.4,4.24,1.67,1.64,11.69,97.0,High
+CY201900931,2019,Madhya Pradesh,Central,Kharif,Sugarcane,Laterite,Rainfed,6.35,1054.0,27.7,88.5,5.75,151.7,4.43,78.88,55.94,355.25,80.0,High
+CY202400932,2024,Assam,North-East,Kharif,Groundnut,Clayey,Sprinkler,36.22,2589.6,27.6,92.0,6.22,229.9,2.13,1.77,0.45,16.3,15.0,Low
+CY201500933,2015,Assam,North-East,Kharif,Cotton,Loamy,Sprinkler,27.58,1717.9,25.7,82.0,7.12,144.8,2.49,1.89,1.41,38.76,50.7,Medium
+CY201500934,2015,Tamil Nadu,South,Kharif,Maize,Clayey,Canal,11.91,1198.5,29.6,76.4,6.86,212.8,1.84,3.29,2.82,33.59,66.7,Medium
+CY202300935,2023,Madhya Pradesh,Central,Kharif,Rice,Loamy,Rainfed,18.73,1070.9,28.6,88.6,8.21,123.7,3.39,4.13,3.85,72.18,91.2,High
+CY201600936,2016,West Bengal,East,Kharif,Rice,Alluvial,Rainfed,9.79,1282.0,27.1,88.8,7.27,102.4,2.03,3.2,3.67,35.93,90.3,High
+CY201800937,2018,Uttar Pradesh,North,Kharif,Wheat,Sandy,Tube well,39.48,720.7,24.7,65.4,5.51,129.9,2.58,3.46,2.61,103.14,66.1,Medium
+CY202000938,2020,Karnataka,South,Kharif,Wheat,Laterite,Rainfed,11.55,810.1,29.1,74.6,6.09,144.7,2.03,3.82,1.26,14.56,37.5,Low
+CY201600939,2016,Bihar,East,Zaid,Wheat,Black,Rainfed,11.36,359.8,26.7,48.0,6.9,129.3,3.82,3.35,3.13,35.53,80.2,High
+CY202000940,2020,Haryana,North,Rabi,Wheat,Sandy,Canal,22.43,107.2,25.0,54.4,6.54,185.1,1.77,3.45,3.03,67.92,71.1,High
+CY202000941,2020,West Bengal,East,Zaid,Wheat,Loamy,Sprinkler,6.21,411.1,25.2,57.9,7.18,160.2,0.21,3.92,4.0,24.81,98.0,High
+CY201600942,2016,Assam,North-East,Zaid,Wheat,Clayey,Tube well,4.59,851.9,24.2,73.1,6.51,29.4,3.62,3.61,2.15,9.87,44.8,Low
+CY202300943,2023,Madhya Pradesh,Central,Rabi,Pulses,Black,Tube well,17.71,484.1,30.4,50.1,5.22,152.1,3.55,0.87,1.32,23.29,90.4,High
+CY201700944,2017,Rajasthan,West,Rabi,Rice,Clayey,Drip,13.35,162.0,30.7,65.4,6.55,109.7,4.1,4.13,3.53,47.19,64.1,Medium
+CY202100945,2021,West Bengal,East,Kharif,Maize,Black,Rainfed,10.56,1675.8,28.4,92.0,6.98,189.5,2.22,3.29,1.58,16.72,33.0,Low
+CY201800946,2018,Bihar,East,Kharif,Pulses,Loamy,Rainfed,11.78,1349.1,25.1,89.0,7.14,198.6,2.67,0.98,0.57,6.75,30.1,Low
+CY202200947,2022,Karnataka,South,Rabi,Wheat,Clayey,Tube well,10.01,376.4,29.7,58.6,7.34,200.8,3.03,3.11,3.44,34.49,84.0,High
+CY202200948,2022,Punjab,North,Rabi,Maize,Alluvial,Tube well,20.92,353.6,25.6,52.5,7.66,176.8,2.67,3.29,4.13,86.37,98.0,High
+CY201900949,2019,Maharashtra,West,Kharif,Maize,Black,Rainfed,13.48,857.9,28.5,74.9,6.89,100.9,2.11,3.27,2.38,32.03,70.0,Medium
+CY202300950,2023,Karnataka,South,Kharif,Pulses,Red,Sprinkler,9.71,1113.5,27.1,72.6,6.42,107.4,3.76,0.95,0.77,7.46,41.2,Low
+CY201900951,2019,Madhya Pradesh,Central,Kharif,Maize,Loamy,Rainfed,7.79,836.9,30.2,73.4,7.69,74.9,3.12,3.38,2.73,21.27,71.1,High
+CY202000952,2020,Punjab,North,Kharif,Rice,Loamy,Canal,19.96,704.2,24.5,62.9,7.08,187.0,2.05,3.07,5.04,100.6,98.0,High
+CY201800953,2018,Bihar,East,Kharif,Maize,Clayey,Drip,19.74,1135.4,27.4,77.4,6.82,171.9,2.59,2.82,3.49,68.8,83.1,High
+CY202100954,2021,Andhra Pradesh,South,Rabi,Sugarcane,Black,Rainfed,56.75,615.4,26.0,58.2,6.03,117.2,2.42,89.11,54.24,3078.06,66.2,Medium
+CY201700955,2017,Andhra Pradesh,South,Zaid,Rice,Loamy,Drip,11.06,221.0,28.8,59.8,7.07,114.5,1.9,4.08,3.78,41.79,71.5,High
+CY202200956,2022,Andhra Pradesh,South,Zaid,Sugarcane,Red,Canal,5.94,323.4,30.3,46.2,6.81,31.9,4.09,73.85,62.33,370.53,58.7,Medium
+CY201900957,2019,West Bengal,East,Kharif,Maize,Laterite,Rainfed,9.62,1285.8,25.5,74.7,6.18,103.3,2.41,2.63,1.42,13.66,44.3,Low
+CY201800958,2018,Karnataka,South,Rabi,Pulses,Alluvial,Tube well,5.96,442.0,25.2,58.5,6.41,55.9,0.81,1.04,1.54,9.15,96.2,High
+CY202300959,2023,Bihar,East,Zaid,Rice,Sandy,Rainfed,17.78,210.7,25.2,50.4,5.88,110.4,3.39,3.6,1.62,28.75,45.3,Low
+CY201900960,2019,Odisha,East,Kharif,Rice,Black,Tube well,18.05,1057.4,31.1,74.8,5.89,78.6,3.18,4.24,4.13,74.63,86.5,High
+CY201600961,2016,Madhya Pradesh,Central,Kharif,Maize,Black,Tube well,4.72,977.9,26.4,61.2,6.2,169.3,3.75,2.62,2.97,14.02,83.0,High
+CY201800962,2018,Bihar,East,Rabi,Millets,Clayey,Sprinkler,5.7,300.8,28.1,56.4,5.89,98.2,0.84,1.17,1.61,9.2,92.7,High
+CY201900963,2019,Tamil Nadu,South,Rabi,Maize,Alluvial,Canal,11.58,664.3,29.0,62.9,7.48,168.8,2.64,2.33,3.66,42.38,98.0,High
+CY202000964,2020,Bihar,East,Kharif,Wheat,Loamy,Tube well,8.66,661.6,23.1,60.0,7.11,179.6,2.56,3.36,3.85,33.31,92.6,High
+CY202000965,2020,Andhra Pradesh,South,Rabi,Cotton,Clayey,Tube well,15.72,427.0,29.8,54.6,7.69,107.5,0.42,2.05,2.01,31.66,84.1,High
+CY202000966,2020,Haryana,North,Kharif,Wheat,Alluvial,Tube well,15.13,464.6,22.9,65.1,6.47,180.0,4.01,3.02,4.34,65.72,98.0,High
+CY202200967,2022,Bihar,East,Kharif,Millets,Alluvial,Tube well,15.28,707.4,25.8,66.3,6.65,122.2,1.06,1.19,1.59,24.3,77.5,High
+CY201500968,2015,Maharashtra,West,Rabi,Pulses,Sandy,Canal,18.72,762.9,28.5,68.5,5.31,151.5,2.21,1.04,1.03,19.27,70.2,High
+CY201800969,2018,Uttar Pradesh,North,Rabi,Groundnut,Clayey,Rainfed,4.99,493.2,28.3,57.2,7.17,170.6,3.39,1.28,1.72,8.56,89.1,High
+CY202200970,2022,Madhya Pradesh,Central,Zaid,Pulses,Laterite,Sprinkler,6.49,349.4,26.7,56.9,6.9,210.6,4.76,0.99,1.2,7.76,85.6,High
+CY202100971,2021,Bihar,East,Kharif,Cotton,Sandy,Rainfed,10.24,749.7,29.9,58.9,5.72,120.4,1.74,2.03,1.23,12.54,73.4,High
+CY202300972,2023,Andhra Pradesh,South,Zaid,Wheat,Alluvial,Rainfed,6.58,312.7,28.8,48.7,7.04,196.6,1.31,2.65,3.39,22.31,81.2,High
+CY202400973,2024,Bihar,East,Rabi,Pulses,Sandy,Sprinkler,39.73,331.3,27.9,57.8,6.97,55.2,5.15,0.96,0.78,31.13,58.3,Medium
+CY202000974,2020,Uttar Pradesh,North,Kharif,Groundnut,Loamy,Sprinkler,5.31,1018.7,25.4,66.7,6.55,175.6,3.01,1.7,2.12,11.24,96.3,High
+CY201500975,2015,Kerala,South,Rabi,Pulses,Clayey,Rainfed,12.22,875.4,25.1,75.5,6.36,67.3,4.01,1.02,0.94,11.51,59.2,Medium
+CY202200976,2022,Gujarat,West,Rabi,Rice,Laterite,Canal,11.7,391.9,26.5,58.6,5.36,93.4,3.59,4.3,3.15,36.89,67.7,Medium
+CY202000977,2020,Karnataka,South,Kharif,Sugarcane,Laterite,Tube well,5.9,875.3,25.8,76.0,6.6,208.3,1.05,59.34,78.0,460.29,89.0,High
+CY202200978,2022,Tamil Nadu,South,Kharif,Maize,Alluvial,Drip,19.65,604.6,26.1,49.0,6.33,190.6,1.49,3.44,4.35,85.48,98.0,High
+CY201700979,2017,Andhra Pradesh,South,Rabi,Cotton,Clayey,Tube well,15.8,523.1,32.5,66.1,5.97,60.6,3.1,1.88,1.69,26.72,71.4,High
+CY202000980,2020,Tamil Nadu,South,Kharif,Rice,Red,Sprinkler,44.24,1148.7,29.5,81.9,7.18,205.8,4.09,4.67,4.47,197.82,98.0,High
+CY201800981,2018,Rajasthan,West,Kharif,Rice,Black,Tube well,6.84,488.2,31.6,49.3,5.92,180.3,1.86,2.74,4.38,29.98,85.2,High
+CY202300982,2023,Gujarat,West,Kharif,Groundnut,Black,Rainfed,5.16,421.0,30.4,58.8,6.71,67.0,4.6,1.44,1.29,6.67,63.0,Medium
+CY201700983,2017,Gujarat,West,Zaid,Groundnut,Laterite,Rainfed,10.87,282.1,31.2,51.8,6.93,50.1,1.04,2.01,0.97,10.54,46.5,Low
+CY201900984,2019,West Bengal,East,Kharif,Rice,Clayey,Tube well,6.64,1846.9,22.6,92.0,6.73,116.1,2.82,4.68,3.95,26.22,76.6,High
+CY201800985,2018,Bihar,East,Kharif,Sugarcane,Loamy,Drip,25.61,922.5,25.7,75.6,6.67,173.8,1.6,87.23,87.71,2245.81,96.7,High
+CY202400986,2024,Maharashtra,West,Kharif,Rice,Sandy,Sprinkler,8.45,601.4,27.8,53.9,6.65,80.1,3.22,3.22,3.95,33.35,80.0,High
+CY202300987,2023,Bihar,East,Kharif,Rice,Clayey,Drip,4.91,1077.8,27.0,73.7,5.56,68.2,1.41,4.45,4.57,22.44,97.4,High
+CY201700988,2017,West Bengal,East,Kharif,Wheat,Alluvial,Sprinkler,23.03,1027.4,28.9,80.1,5.54,189.5,2.9,3.63,2.37,54.55,42.9,Low
+CY202300989,2023,Assam,North-East,Kharif,Cotton,Alluvial,Canal,24.01,2468.0,27.7,92.0,6.74,185.5,3.78,2.18,1.36,32.66,23.0,Low
+CY202000990,2020,Karnataka,South,Kharif,Groundnut,Sandy,Canal,7.13,760.3,24.8,68.9,7.32,116.8,1.9,1.82,1.9,13.5,95.7,High
+CY201900991,2019,Uttar Pradesh,North,Kharif,Sugarcane,Laterite,Rainfed,10.79,707.1,27.1,59.1,6.13,75.9,0.93,65.99,49.0,528.79,62.5,Medium
+CY202400992,2024,Uttar Pradesh,North,Kharif,Rice,Loamy,Sprinkler,18.49,844.6,28.6,62.2,7.77,97.8,2.82,3.16,4.31,79.74,89.6,High
+CY202100993,2021,Maharashtra,West,Zaid,Sugarcane,Clayey,Tube well,12.03,360.9,27.9,44.7,6.38,29.7,2.6,54.19,77.32,929.78,71.8,High
+CY201800994,2018,Madhya Pradesh,Central,Zaid,Maize,Alluvial,Rainfed,41.63,266.1,27.3,61.1,7.37,128.4,2.15,2.52,2.7,112.35,72.0,High
+CY201900995,2019,Odisha,East,Rabi,Pulses,Laterite,Sprinkler,64.26,1106.3,28.5,70.4,6.89,148.6,2.47,1.47,0.73,46.87,41.5,Low
+CY201600996,2016,Uttar Pradesh,North,Kharif,Wheat,Sandy,Canal,13.24,1145.4,26.5,92.0,6.02,129.1,2.39,2.64,1.06,13.98,18.6,Low
+CY201900997,2019,Karnataka,South,Kharif,Millets,Alluvial,Rainfed,4.45,859.5,27.0,64.0,6.54,104.5,2.28,1.54,0.83,3.71,44.0,Low
+CY202100998,2021,Andhra Pradesh,South,Kharif,Maize,Clayey,Rainfed,15.4,667.3,28.8,56.7,7.44,120.7,4.42,3.77,3.1,47.66,88.8,High
+CY201800999,2018,Maharashtra,West,Rabi,Cotton,Red,Rainfed,14.78,366.1,27.0,66.6,7.31,181.4,5.18,2.23,1.5,22.13,78.9,High
+CY202401000,2024,Karnataka,South,Kharif,Groundnut,Alluvial,Rainfed,11.71,740.8,23.9,61.9,6.63,124.1,2.92,1.94,1.97,23.1,97.8,High
+CY201701001,2017,Uttar Pradesh,North,Rabi,Groundnut,Loamy,Rainfed,19.95,402.7,23.0,54.3,6.77,128.3,2.69,1.92,1.7,33.98,83.5,High
+CY201501002,2015,Haryana,North,Rabi,Pulses,Red,Tube well,18.4,245.0,25.9,52.0,6.6,151.7,2.35,0.88,1.06,19.55,75.8,High
+CY202201003,2022,Rajasthan,West,Rabi,Sugarcane,Clayey,Tube well,4.93,190.9,31.6,52.5,6.11,188.8,0.93,89.25,73.69,363.38,73.5,High
+CY202101004,2021,Tamil Nadu,South,Rabi,Millets,Loamy,Drip,13.57,541.4,28.6,54.4,7.66,132.9,1.93,1.48,2.08,28.19,98.0,High
+CY201601005,2016,Gujarat,West,Kharif,Pulses,Red,Tube well,9.68,1006.3,27.8,75.6,6.86,79.5,2.49,1.44,0.87,8.38,46.7,Low
+CY202401006,2024,Haryana,North,Kharif,Maize,Clayey,Canal,19.23,548.3,23.3,54.5,6.36,49.6,1.7,3.23,3.36,64.64,86.5,High
+CY201901007,2019,Tamil Nadu,South,Kharif,Rice,Black,Canal,28.99,756.1,28.4,71.9,5.7,120.0,3.4,3.13,4.11,119.1,87.6,High
+CY201601008,2016,Haryana,North,Zaid,Maize,Red,Rainfed,7.41,187.7,24.9,63.9,6.4,102.2,2.61,3.44,2.47,18.31,66.6,Medium
+CY202201009,2022,Kerala,South,Kharif,Maize,Alluvial,Rainfed,3.88,2904.4,28.8,92.0,7.7,168.9,0.42,3.28,0.45,1.75,15.0,Low
+CY202401010,2024,West Bengal,East,Kharif,Maize,Red,Canal,6.21,1628.6,24.2,84.2,5.96,145.4,4.04,3.06,2.19,13.6,45.4,Low
+CY201801011,2018,Madhya Pradesh,Central,Kharif,Rice,Black,Canal,11.71,1262.0,28.8,85.3,6.9,140.7,2.73,4.61,5.12,59.97,98.0,High
+CY201701012,2017,West Bengal,East,Rabi,Rice,Sandy,Drip,11.89,1071.2,28.6,56.2,7.81,132.9,1.85,4.29,3.9,46.41,92.6,High
+CY202201013,2022,Kerala,South,Kharif,Millets,Laterite,Rainfed,11.93,2211.3,27.2,92.0,7.37,141.6,2.07,1.44,0.45,5.37,15.0,Low
+CY201901014,2019,Assam,North-East,Rabi,Rice,Black,Rainfed,6.97,1329.9,26.3,83.3,6.45,49.1,3.77,3.57,3.76,26.19,85.0,High
+CY202101015,2021,Andhra Pradesh,South,Rabi,Rice,Clayey,Rainfed,3.28,360.9,25.1,46.4,7.44,151.9,1.73,4.05,2.64,8.68,63.9,Medium
+CY202101016,2021,Karnataka,South,Kharif,Groundnut,Red,Tube well,8.78,647.1,26.9,64.9,7.69,149.7,1.76,1.8,1.87,16.43,98.0,High
+CY202401017,2024,Bihar,East,Kharif,Millets,Clayey,Canal,21.16,1406.3,25.6,80.4,6.19,108.0,0.54,1.5,0.45,9.52,15.0,Low
+CY202001018,2020,Odisha,East,Kharif,Wheat,Sandy,Drip,8.17,1421.5,26.7,85.8,6.15,157.5,4.17,3.9,1.05,8.58,15.0,Low
+CY201601019,2016,Punjab,North,Zaid,Maize,Red,Sprinkler,7.29,164.9,23.0,43.3,6.6,205.9,1.19,2.55,2.47,17.98,68.1,Medium
+CY201601020,2016,Maharashtra,West,Kharif,Sugarcane,Loamy,Rainfed,8.79,454.0,27.6,56.7,6.7,101.8,3.04,88.46,61.44,540.18,69.1,Medium
+CY201501021,2015,Haryana,North,Kharif,Rice,Loamy,Rainfed,38.49,546.9,22.3,78.0,6.38,83.2,1.7,3.96,3.18,122.57,64.2,Medium
+CY201701022,2017,Uttar Pradesh,North,Rabi,Wheat,Black,Sprinkler,14.81,279.1,28.3,57.8,6.97,124.0,2.29,2.39,3.53,52.32,78.4,High
+CY202401023,2024,Tamil Nadu,South,Zaid,Wheat,Alluvial,Rainfed,14.53,506.8,26.8,54.4,7.79,236.7,0.88,2.39,3.58,52.08,89.8,High
+CY201801024,2018,Madhya Pradesh,Central,Kharif,Maize,Alluvial,Rainfed,9.05,1346.0,31.6,85.2,6.11,193.6,3.42,2.86,1.91,17.29,45.5,Low
+CY202001025,2020,Punjab,North,Kharif,Pulses,Loamy,Drip,19.12,587.3,25.2,70.4,6.97,38.4,0.64,1.39,1.56,29.91,94.3,High
+CY201501026,2015,Tamil Nadu,South,Rabi,Wheat,Loamy,Sprinkler,13.32,758.9,30.4,59.4,6.94,93.4,3.7,3.28,2.86,38.1,55.7,Medium
+CY201601027,2016,Andhra Pradesh,South,Zaid,Rice,Laterite,Rainfed,6.31,303.3,29.3,56.1,7.06,143.9,4.6,4.63,2.71,17.07,62.3,Medium
+CY202001028,2020,Madhya Pradesh,Central,Kharif,Rice,Clayey,Tube well,17.57,629.2,25.9,59.7,7.6,97.1,2.71,4.01,4.23,74.38,84.9,High
+CY202401029,2024,Odisha,East,Rabi,Pulses,Alluvial,Rainfed,25.99,520.3,27.8,64.3,7.03,47.7,2.67,1.27,1.34,34.84,86.1,High
+CY201701030,2017,Bihar,East,Kharif,Cotton,Alluvial,Drip,4.35,1411.3,26.2,83.7,7.13,140.6,3.64,1.99,2.02,8.78,76.7,High
+CY201701031,2017,West Bengal,East,Zaid,Maize,Alluvial,Tube well,7.19,349.7,25.4,60.8,7.29,173.1,1.52,3.14,3.48,24.98,93.1,High
+CY201901032,2019,West Bengal,East,Kharif,Rice,Clayey,Sprinkler,9.35,1485.4,26.6,86.8,6.6,86.2,1.67,2.8,4.04,37.77,88.7,High
+CY202001033,2020,Kerala,South,Kharif,Maize,Clayey,Canal,6.26,3663.9,27.4,92.0,6.18,155.7,2.66,2.3,0.45,2.82,15.0,Low
+CY201601034,2016,Kerala,South,Kharif,Sugarcane,Clayey,Tube well,7.88,1794.9,26.9,92.0,7.4,95.2,2.16,63.27,92.12,725.8,98.0,High
+CY202001035,2020,Gujarat,West,Kharif,Rice,Loamy,Rainfed,9.03,384.9,26.9,47.6,6.7,87.4,2.23,3.82,3.28,29.65,69.3,Medium
+CY201701036,2017,Tamil Nadu,South,Rabi,Maize,Sandy,Drip,5.63,426.8,27.4,63.5,5.59,115.0,1.84,2.55,2.65,14.94,76.2,High
+CY201601037,2016,West Bengal,East,Kharif,Millets,Clayey,Sprinkler,18.91,1517.8,29.5,85.1,6.99,165.3,3.27,1.39,0.6,11.41,15.0,Low
+CY202301038,2023,Kerala,South,Rabi,Wheat,Black,Rainfed,10.45,2451.5,27.4,92.0,6.52,99.1,4.72,2.72,0.45,4.7,15.0,Low
+CY202301039,2023,West Bengal,East,Kharif,Cotton,Clayey,Drip,27.65,1251.0,28.7,78.8,6.34,91.1,0.71,1.69,2.0,55.25,74.1,High
+CY202201040,2022,Uttar Pradesh,North,Rabi,Pulses,Black,Rainfed,14.68,213.2,25.4,47.9,5.72,71.3,4.21,1.07,0.83,12.21,59.3,Medium
+CY202001041,2020,Kerala,South,Kharif,Sugarcane,Loamy,Rainfed,4.52,3173.9,25.2,92.0,5.78,148.4,2.44,69.71,42.6,192.5,47.2,Low
+CY202401042,2024,Gujarat,West,Kharif,Sugarcane,Red,Rainfed,16.59,449.1,31.8,61.6,8.6,223.6,2.79,74.62,52.98,879.12,63.2,Medium
+CY201701043,2017,Tamil Nadu,South,Kharif,Maize,Red,Tube well,13.33,863.5,28.5,86.4,6.61,30.9,2.21,3.39,2.63,35.01,67.2,Medium
+CY202201044,2022,Gujarat,West,Rabi,Wheat,Sandy,Rainfed,19.88,510.1,28.3,46.6,6.12,217.4,3.86,2.57,2.43,48.41,72.5,High
+CY202101045,2021,Madhya Pradesh,Central,Kharif,Maize,Red,Rainfed,4.1,879.4,28.3,65.4,7.31,218.5,2.83,2.54,2.4,9.85,74.5,High
+CY201701046,2017,Gujarat,West,Kharif,Rice,Laterite,Tube well,7.24,604.9,26.7,69.5,6.28,180.0,3.38,3.21,3.61,26.1,84.9,High
+CY202101047,2021,Tamil Nadu,South,Rabi,Rice,Black,Canal,16.18,603.2,27.6,68.2,7.07,147.6,3.11,3.54,4.73,76.52,95.3,High
+CY202001048,2020,Punjab,North,Rabi,Wheat,Laterite,Sprinkler,21.41,283.8,25.5,58.9,5.81,175.0,1.7,3.19,2.97,63.66,79.5,High
+CY202201049,2022,Maharashtra,West,Kharif,Wheat,Clayey,Rainfed,11.46,1063.8,29.6,56.7,7.14,139.3,2.18,4.05,0.97,11.09,18.2,Low
+CY201501050,2015,Kerala,South,Kharif,Rice,Alluvial,Tube well,3.55,3027.4,29.5,92.0,7.39,168.0,2.78,4.07,3.1,11.02,49.3,Low
+CY202201051,2022,Haryana,North,Rabi,Maize,Black,Drip,7.99,370.5,20.0,62.6,6.83,193.9,2.83,2.81,4.46,35.65,98.0,High
+CY202301052,2023,Madhya Pradesh,Central,Rabi,Rice,Clayey,Canal,24.9,408.2,22.3,52.4,7.23,116.8,1.9,3.9,3.94,98.05,73.0,High
+CY201501053,2015,Assam,North-East,Kharif,Cotton,Alluvial,Sprinkler,5.97,1392.5,23.5,83.1,7.08,187.6,3.15,2.06,2.02,12.06,76.7,High
+CY201501054,2015,Haryana,North,Rabi,Pulses,Alluvial,Tube well,11.47,442.9,25.6,55.5,6.66,83.1,2.89,1.28,1.36,15.63,91.5,High
+CY201601055,2016,Haryana,North,Rabi,Pulses,Alluvial,Rainfed,30.59,163.4,27.5,41.2,6.47,154.8,2.85,1.31,0.93,28.49,64.6,Medium
+CY201501056,2015,Punjab,North,Zaid,Groundnut,Alluvial,Canal,12.83,181.9,25.2,38.7,7.0,83.6,2.78,1.77,1.7,21.79,73.9,High
+CY201901057,2019,Odisha,East,Kharif,Rice,Sandy,Canal,9.44,1129.4,28.7,78.8,6.11,72.1,3.32,4.63,3.43,32.4,82.9,High
+CY201501058,2015,Andhra Pradesh,South,Zaid,Groundnut,Red,Tube well,32.39,496.5,30.3,64.6,6.1,138.7,4.41,1.25,1.54,49.91,78.8,High
+CY202401059,2024,Haryana,North,Rabi,Rice,Black,Canal,13.41,217.8,26.7,41.0,5.39,169.0,1.33,4.31,4.49,60.25,86.7,High
+CY202401060,2024,Andhra Pradesh,South,Rabi,Sugarcane,Laterite,Rainfed,7.03,647.0,29.0,54.9,6.57,119.8,2.75,67.63,44.71,314.19,62.4,Medium
+CY201701061,2017,Rajasthan,West,Rabi,Wheat,Alluvial,Canal,6.31,262.8,31.2,53.2,7.21,135.9,2.79,3.18,3.37,21.23,71.8,High
+CY202101062,2021,Madhya Pradesh,Central,Kharif,Maize,Sandy,Canal,44.54,914.4,23.0,54.3,7.46,127.9,3.0,2.79,2.36,105.13,72.1,High
+CY201901063,2019,Haryana,North,Kharif,Rice,Laterite,Tube well,5.62,455.1,27.4,60.0,7.0,89.6,0.2,4.66,3.36,18.87,71.3,High
+CY201501064,2015,Haryana,North,Kharif,Cotton,Laterite,Drip,14.73,478.3,25.9,74.2,6.94,179.6,2.48,1.85,2.13,31.31,98.0,High
+CY201701065,2017,Haryana,North,Kharif,Sugarcane,Black,Canal,6.7,396.3,25.2,58.2,5.82,131.8,3.12,89.23,77.81,521.6,77.3,High
+CY202001066,2020,Rajasthan,West,Kharif,Cotton,Laterite,Canal,8.89,317.2,29.7,57.8,6.77,79.1,1.42,1.48,1.68,14.91,69.5,Medium
+CY202101067,2021,Assam,North-East,Rabi,Wheat,Black,Rainfed,4.64,777.5,26.2,56.0,6.51,157.8,3.26,3.65,2.32,10.79,59.2,Medium
+CY202101068,2021,Maharashtra,West,Kharif,Rice,Sandy,Rainfed,9.1,673.1,28.2,63.0,5.5,82.3,4.85,3.86,2.04,18.61,58.5,Medium
+CY201801069,2018,Madhya Pradesh,Central,Kharif,Maize,Loamy,Rainfed,5.93,1264.7,27.4,81.3,6.56,165.9,2.63,2.88,1.93,11.45,54.9,Medium
+CY202001070,2020,Odisha,East,Kharif,Rice,Black,Tube well,13.62,1496.8,30.9,90.5,7.11,129.5,2.29,3.6,4.4,59.97,91.2,High
+CY202401071,2024,Assam,North-East,Rabi,Wheat,Clayey,Rainfed,3.4,1464.6,22.6,92.0,6.71,134.8,3.41,3.84,0.95,3.23,15.0,Low
+CY201801072,2018,Punjab,North,Zaid,Wheat,Clayey,Rainfed,8.58,206.6,23.6,53.4,5.87,139.4,1.81,3.22,2.52,21.66,68.9,Medium
+CY201501073,2015,West Bengal,East,Kharif,Sugarcane,Sandy,Rainfed,16.09,1336.1,28.4,71.2,6.55,82.5,3.93,60.45,52.34,842.25,76.5,High
+CY201501074,2015,Uttar Pradesh,North,Rabi,Wheat,Black,Rainfed,7.84,583.6,25.7,65.3,7.6,98.2,2.29,3.95,2.56,20.07,68.8,Medium
+CY202001075,2020,Karnataka,South,Kharif,Sugarcane,Sandy,Tube well,25.46,490.5,29.2,70.0,6.8,170.3,2.6,82.13,54.66,1391.52,70.2,High
+CY201801076,2018,West Bengal,East,Rabi,Millets,Loamy,Canal,20.78,1020.5,28.1,66.7,6.97,173.0,1.53,1.5,1.48,30.79,62.4,Medium
+CY202101077,2021,Andhra Pradesh,South,Kharif,Maize,Laterite,Tube well,4.2,1042.9,28.9,61.0,5.51,100.9,2.71,3.29,2.78,11.65,68.0,Medium
+CY202401078,2024,Gujarat,West,Rabi,Wheat,Black,Canal,12.66,249.2,30.4,52.5,7.2,135.9,4.58,3.91,2.98,37.72,67.0,Medium
+CY201701079,2017,Tamil Nadu,South,Rabi,Sugarcane,Red,Rainfed,5.61,376.3,27.0,49.3,6.26,208.9,3.73,56.13,46.92,263.41,62.9,Medium
+CY202301080,2023,Uttar Pradesh,North,Rabi,Sugarcane,Red,Canal,21.83,220.1,23.8,51.0,6.42,182.1,2.27,54.02,66.19,1445.32,68.6,Medium
+CY202301081,2023,West Bengal,East,Zaid,Maize,Sandy,Rainfed,6.03,365.9,27.9,57.8,7.17,158.0,2.9,3.54,2.14,12.89,69.3,Medium
+CY201801082,2018,Madhya Pradesh,Central,Rabi,Groundnut,Clayey,Sprinkler,8.82,317.1,25.2,48.4,6.69,100.9,1.91,1.46,1.8,15.86,83.1,High
+CY201901083,2019,Bihar,East,Rabi,Rice,Loamy,Tube well,6.73,233.7,28.2,58.2,7.0,101.9,2.78,3.04,3.75,25.2,71.1,High
+CY202301084,2023,Rajasthan,West,Kharif,Rice,Alluvial,Rainfed,17.55,383.7,30.1,53.1,7.35,194.5,3.68,4.1,3.54,62.13,74.7,High
+CY201601085,2016,Gujarat,West,Kharif,Cotton,Sandy,Tube well,9.7,779.4,28.8,69.5,6.41,83.4,5.35,1.77,1.56,15.15,79.1,High
+CY201901086,2019,Madhya Pradesh,Central,Kharif,Wheat,Clayey,Sprinkler,8.15,1008.3,23.5,72.3,7.15,145.3,4.47,3.82,2.41,19.66,50.6,Medium
+CY201801087,2018,Gujarat,West,Kharif,Wheat,Red,Drip,10.68,797.9,31.1,74.9,7.08,220.0,2.65,2.48,2.95,31.51,59.2,Medium
+CY202401088,2024,West Bengal,East,Kharif,Rice,Laterite,Rainfed,15.06,1596.8,25.6,92.0,7.09,144.5,0.77,3.61,2.56,38.6,72.3,High
+CY201801089,2018,Punjab,North,Kharif,Rice,Loamy,Tube well,6.71,742.4,26.4,76.9,7.07,178.8,2.18,4.08,4.84,32.43,98.0,High
+CY201601090,2016,Maharashtra,West,Rabi,Maize,Loamy,Rainfed,18.83,394.8,26.9,67.2,7.55,114.2,2.15,2.72,2.09,39.34,67.5,Medium
+CY201701091,2017,Andhra Pradesh,South,Kharif,Maize,Black,Rainfed,10.21,856.2,27.3,71.7,6.2,52.0,2.82,2.37,2.22,22.69,65.4,Medium
+CY201701092,2017,Kerala,South,Kharif,Maize,Laterite,Drip,20.6,2573.6,31.7,92.0,6.91,20.0,3.29,3.54,0.45,9.27,15.0,Low
+CY202401093,2024,West Bengal,East,Rabi,Pulses,Loamy,Canal,26.23,748.4,26.4,69.6,6.66,163.3,4.02,1.05,1.41,37.0,89.3,High
+CY202301094,2023,Odisha,East,Rabi,Wheat,Laterite,Tube well,24.74,1029.2,25.6,72.4,6.16,47.9,3.96,3.53,1.49,36.84,25.4,Low
+CY202101095,2021,Maharashtra,West,Rabi,Cotton,Clayey,Sprinkler,4.53,421.6,29.0,58.8,6.19,65.3,1.4,2.12,2.03,9.18,81.9,High
+CY202001096,2020,Rajasthan,West,Kharif,Rice,Clayey,Tube well,4.67,425.1,26.4,72.5,6.63,81.8,3.36,4.66,3.62,16.89,72.8,High
+CY202301097,2023,Karnataka,South,Rabi,Pulses,Red,Rainfed,10.3,364.2,23.8,51.2,6.39,180.0,2.24,1.0,0.98,10.05,83.7,High
+CY201601098,2016,Madhya Pradesh,Central,Rabi,Rice,Alluvial,Rainfed,12.96,369.9,26.6,49.0,7.27,82.9,1.71,3.43,2.96,38.39,64.3,Medium
+CY202001099,2020,Madhya Pradesh,Central,Kharif,Pulses,Laterite,Rainfed,8.93,1244.3,27.0,81.6,6.97,101.4,1.91,0.9,0.45,4.03,22.4,Low
+CY202301100,2023,Gujarat,West,Rabi,Rice,Red,Rainfed,18.69,377.0,32.4,51.5,6.8,130.9,1.43,3.67,2.4,44.91,54.5,Medium
+CY202201101,2022,Madhya Pradesh,Central,Rabi,Millets,Black,Rainfed,35.61,452.3,29.2,67.6,6.43,87.5,2.74,1.63,1.33,47.31,86.6,High
+CY201701102,2017,Madhya Pradesh,Central,Zaid,Rice,Loamy,Rainfed,11.49,215.2,27.3,34.0,7.39,224.5,2.95,3.43,3.57,41.01,74.6,High
+CY202401103,2024,Odisha,East,Rabi,Rice,Black,Tube well,3.34,617.3,27.8,71.8,6.39,102.3,3.93,3.21,4.69,15.69,91.0,High
+CY201501104,2015,West Bengal,East,Rabi,Wheat,Laterite,Rainfed,22.46,478.0,30.3,61.3,6.45,122.0,3.72,3.77,2.23,50.0,65.4,Medium
+CY201501105,2015,Rajasthan,West,Kharif,Millets,Sandy,Tube well,6.1,335.4,30.5,57.6,5.95,146.1,1.46,1.1,1.33,8.09,88.9,High
+CY202201106,2022,Maharashtra,West,Zaid,Maize,Sandy,Canal,5.23,268.2,30.7,60.2,6.93,136.9,3.15,3.3,2.84,14.85,69.7,Medium
+CY201901107,2019,Karnataka,South,Kharif,Rice,Loamy,Tube well,9.56,855.5,27.3,64.1,6.85,49.4,3.37,3.8,4.65,44.5,91.8,High
+CY202001108,2020,Uttar Pradesh,North,Kharif,Wheat,Laterite,Drip,13.07,857.2,24.8,70.5,6.31,174.1,2.57,4.04,3.5,45.73,74.4,High
+CY202301109,2023,Madhya Pradesh,Central,Rabi,Maize,Alluvial,Rainfed,15.54,794.3,25.4,68.8,7.92,168.7,2.24,3.2,2.94,45.65,91.0,High
+CY202401110,2024,Madhya Pradesh,Central,Kharif,Wheat,Black,Drip,12.12,763.6,25.1,67.0,6.25,119.7,4.13,2.84,3.61,43.73,75.9,High
+CY202201111,2022,Karnataka,South,Rabi,Rice,Alluvial,Canal,11.11,456.7,26.2,55.1,7.27,164.4,3.04,3.39,4.67,51.9,92.6,High
+CY202401112,2024,Gujarat,West,Kharif,Groundnut,Sandy,Rainfed,23.62,626.7,27.1,64.2,5.73,100.3,4.14,1.61,1.22,28.88,76.9,High
+CY201801113,2018,Haryana,North,Zaid,Rice,Red,Rainfed,26.17,232.9,25.5,64.7,5.83,122.7,3.93,3.63,1.93,50.43,50.9,Medium
+CY201901114,2019,Odisha,East,Rabi,Rice,Clayey,Rainfed,6.81,664.1,28.3,64.4,5.82,115.0,3.43,4.43,3.15,21.46,74.0,High
+CY202101115,2021,Punjab,North,Zaid,Maize,Loamy,Rainfed,23.39,103.3,23.1,57.0,6.37,199.2,2.03,2.35,2.33,54.51,64.2,Medium
+CY202001116,2020,Madhya Pradesh,Central,Rabi,Sugarcane,Laterite,Sprinkler,7.15,462.8,26.4,59.1,6.45,62.8,4.15,70.98,50.15,358.81,57.0,Medium
+CY201701117,2017,Rajasthan,West,Rabi,Wheat,Clayey,Sprinkler,53.09,187.9,29.2,66.1,7.43,121.1,2.82,3.22,3.02,160.26,64.7,Medium
+CY201701118,2017,Punjab,North,Kharif,Millets,Black,Sprinkler,13.84,618.4,25.9,69.7,6.73,201.7,3.26,1.27,1.54,21.28,85.2,High
+CY202201119,2022,Haryana,North,Kharif,Maize,Sandy,Tube well,8.43,560.0,25.0,46.6,7.76,183.9,3.82,3.6,3.6,30.33,98.0,High
+CY201501120,2015,Karnataka,South,Kharif,Cotton,Red,Rainfed,20.29,1078.2,24.5,80.6,6.4,102.7,4.12,1.99,1.1,22.24,60.5,Medium
+CY202201121,2022,Andhra Pradesh,South,Rabi,Rice,Laterite,Rainfed,15.87,203.6,26.2,59.8,7.29,149.1,3.69,3.15,2.23,35.39,57.3,Medium
+CY201901122,2019,Haryana,North,Kharif,Wheat,Sandy,Canal,9.55,639.5,26.0,52.6,5.95,221.6,3.44,3.63,2.71,25.88,72.2,High
+CY202301123,2023,West Bengal,East,Kharif,Rice,Black,Sprinkler,22.08,1173.5,25.0,86.9,8.07,167.9,4.23,4.38,4.79,105.76,98.0,High
+CY202201124,2022,Bihar,East,Rabi,Pulses,Black,Tube well,4.85,567.1,25.2,65.0,7.36,171.4,2.51,1.25,1.43,6.95,98.0,High
+CY201801125,2018,Odisha,East,Kharif,Maize,Clayey,Rainfed,10.1,1586.4,25.9,91.0,8.17,166.7,2.71,3.83,1.47,14.82,38.2,Low
+CY201501126,2015,Rajasthan,West,Zaid,Maize,Loamy,Canal,14.66,141.3,29.4,53.2,7.46,90.4,3.26,2.78,3.07,44.99,66.1,Medium
+CY201801127,2018,Gujarat,West,Kharif,Sugarcane,Alluvial,Canal,8.23,839.4,28.8,69.4,5.83,78.4,4.22,78.04,79.6,655.29,84.3,High
+CY201901128,2019,West Bengal,East,Zaid,Millets,Laterite,Canal,10.15,453.4,28.3,59.4,7.25,130.0,0.89,1.68,1.52,15.43,95.7,High
+CY202301129,2023,Haryana,North,Kharif,Maize,Laterite,Tube well,16.18,329.9,24.8,61.3,6.36,218.2,2.94,2.4,3.3,53.34,88.7,High
+CY202301130,2023,Tamil Nadu,South,Rabi,Maize,Sandy,Tube well,8.45,283.4,29.5,55.7,5.63,182.1,3.71,3.19,2.58,21.78,71.5,High
+CY201901131,2019,Madhya Pradesh,Central,Kharif,Groundnut,Red,Rainfed,16.74,1186.3,26.8,89.4,7.03,144.5,1.77,2.05,1.17,19.56,60.0,Medium
+CY201701132,2017,Haryana,North,Rabi,Maize,Red,Rainfed,6.27,275.5,23.8,46.8,7.26,70.2,3.09,3.25,1.96,12.28,58.2,Medium
+CY202201133,2022,Tamil Nadu,South,Rabi,Rice,Black,Canal,19.89,605.7,25.5,48.4,6.38,98.8,2.81,3.64,4.58,91.06,88.0,High
+CY201801134,2018,Kerala,South,Kharif,Cotton,Alluvial,Drip,13.63,3333.1,28.2,92.0,7.25,113.8,3.79,1.33,0.45,6.13,15.0,Low
+CY202101135,2021,Bihar,East,Zaid,Wheat,Loamy,Sprinkler,39.36,544.8,27.2,70.7,6.75,79.8,4.23,2.65,3.64,143.34,81.9,High
+CY201701136,2017,Madhya Pradesh,Central,Kharif,Wheat,Laterite,Rainfed,14.6,1029.3,25.2,82.9,7.82,194.2,0.41,2.7,1.45,21.2,35.8,Low
+CY202001137,2020,Gujarat,West,Kharif,Maize,Alluvial,Rainfed,34.4,510.0,30.9,55.8,6.26,189.3,2.89,2.38,2.9,99.84,82.5,High
+CY202401138,2024,Bihar,East,Rabi,Maize,Clayey,Tube well,28.7,398.0,27.3,60.8,6.63,222.8,2.77,2.41,4.07,116.82,98.0,High
+CY202401139,2024,Uttar Pradesh,North,Kharif,Millets,Clayey,Canal,9.5,544.0,28.7,68.7,5.26,124.1,2.78,1.73,1.77,16.87,98.0,High
+CY202101140,2021,Bihar,East,Rabi,Rice,Loamy,Tube well,14.25,456.3,26.5,55.7,6.79,130.5,0.2,3.32,4.94,70.37,93.4,High
+CY201501141,2015,Karnataka,South,Rabi,Groundnut,Red,Rainfed,38.03,282.2,27.3,52.0,6.89,128.3,2.91,1.74,1.13,43.0,63.4,Medium
+CY202101142,2021,Haryana,North,Kharif,Millets,Sandy,Tube well,63.86,286.7,25.1,44.3,7.2,111.9,3.91,1.24,1.33,84.94,79.4,High
+CY201901143,2019,Odisha,East,Zaid,Rice,Laterite,Canal,3.76,520.9,26.1,70.9,6.81,168.1,1.69,2.74,4.13,15.54,87.8,High
+CY202101144,2021,Haryana,North,Rabi,Wheat,Alluvial,Tube well,10.63,158.1,26.2,57.1,7.04,145.9,3.88,3.05,3.62,38.46,77.9,High
+CY201501145,2015,Bihar,East,Kharif,Pulses,Red,Drip,33.25,999.7,24.4,76.8,6.97,103.6,1.92,0.91,1.19,39.65,66.5,Medium
+CY201901146,2019,Haryana,North,Kharif,Wheat,Sandy,Canal,12.5,658.2,24.6,68.1,5.92,158.3,1.75,2.38,2.94,36.69,76.6,High
+CY202401147,2024,Assam,North-East,Zaid,Sugarcane,Loamy,Tube well,7.27,917.2,22.5,66.2,7.08,180.6,3.83,88.55,81.72,593.77,88.1,High
+CY201801148,2018,Punjab,North,Kharif,Cotton,Black,Rainfed,11.55,957.8,24.4,89.5,7.27,73.2,4.35,1.93,1.35,15.6,68.5,Medium
+CY201501149,2015,Rajasthan,West,Zaid,Cotton,Laterite,Canal,19.8,130.0,30.0,50.7,7.08,121.7,4.84,2.09,1.33,26.4,57.5,Medium
+CY202101150,2021,Punjab,North,Rabi,Rice,Black,Rainfed,5.37,224.2,24.7,52.4,6.1,53.0,2.39,4.57,3.07,16.47,57.0,Medium
+CY201801151,2018,Rajasthan,West,Zaid,Wheat,Sandy,Rainfed,11.28,140.7,31.5,31.1,5.61,71.6,0.87,2.68,0.81,9.16,24.2,Low
+CY202001152,2020,West Bengal,East,Kharif,Pulses,Loamy,Drip,19.96,1603.2,28.1,92.0,6.63,82.4,0.76,1.32,0.7,14.02,15.0,Low
+CY202201153,2022,Odisha,East,Zaid,Maize,Alluvial,Tube well,16.29,456.8,26.8,51.0,6.88,166.6,2.15,2.67,4.22,68.68,98.0,High
+CY201601154,2016,Gujarat,West,Rabi,Rice,Sandy,Rainfed,17.01,246.8,26.9,53.2,6.99,158.4,2.74,2.87,2.05,34.86,57.9,Medium
+CY201601155,2016,Punjab,North,Zaid,Pulses,Loamy,Rainfed,20.21,249.1,22.9,66.9,6.58,37.9,2.53,1.12,1.13,22.83,72.9,High
+CY201801156,2018,Maharashtra,West,Rabi,Pulses,Sandy,Tube well,16.03,394.9,28.1,58.9,7.19,78.8,3.32,0.97,0.81,12.95,64.2,Medium
+CY201801157,2018,Karnataka,South,Rabi,Rice,Loamy,Canal,10.73,570.2,23.4,67.2,6.14,131.0,2.42,3.97,4.57,49.06,86.9,High
+CY201601158,2016,Odisha,East,Zaid,Rice,Black,Drip,6.74,490.7,30.9,63.5,7.14,147.3,4.01,4.19,4.0,26.95,79.4,High
+CY201701159,2017,Punjab,North,Rabi,Rice,Clayey,Drip,12.07,355.4,22.2,64.7,7.63,167.2,2.21,4.49,4.27,51.52,80.1,High
+CY202101160,2021,Punjab,North,Kharif,Rice,Laterite,Tube well,13.02,932.9,23.6,72.3,5.8,104.9,2.56,3.11,3.49,45.47,79.7,High
+CY202301161,2023,Gujarat,West,Kharif,Wheat,Loamy,Canal,4.17,379.3,25.5,49.1,7.26,114.0,2.39,3.36,4.2,17.49,96.3,High
+CY201501162,2015,Andhra Pradesh,South,Rabi,Maize,Clayey,Drip,19.95,735.3,30.0,69.6,8.46,126.6,3.83,3.46,3.13,62.41,85.5,High
+CY202201163,2022,Punjab,North,Kharif,Millets,Alluvial,Canal,10.77,609.0,24.8,73.6,6.99,181.4,2.48,1.07,1.58,16.96,86.2,High
+CY202101164,2021,Punjab,North,Rabi,Wheat,Alluvial,Rainfed,8.04,373.2,25.7,57.2,8.32,137.2,2.19,3.83,3.75,30.19,91.6,High
+CY202201165,2022,West Bengal,East,Kharif,Pulses,Clayey,Rainfed,3.41,1541.9,27.9,78.1,7.06,100.1,1.97,1.44,0.45,1.53,15.0,Low
+CY201901166,2019,Kerala,South,Kharif,Rice,Clayey,Tube well,3.92,2435.2,26.9,92.0,6.64,126.0,1.02,3.75,3.53,13.85,66.7,Medium
+CY201601167,2016,Haryana,North,Rabi,Rice,Sandy,Tube well,9.74,343.9,27.2,55.9,6.51,175.2,0.2,3.62,3.4,33.16,77.2,High
+CY202101168,2021,Andhra Pradesh,South,Rabi,Groundnut,Alluvial,Tube well,17.08,500.5,31.8,52.8,8.6,130.0,3.84,1.46,1.91,32.56,85.6,High
+CY201501169,2015,West Bengal,East,Rabi,Wheat,Loamy,Rainfed,10.95,831.9,28.0,72.0,7.21,151.0,2.51,3.16,1.73,18.93,44.7,Low
+CY202301170,2023,Odisha,East,Rabi,Millets,Clayey,Canal,9.03,665.7,29.3,66.8,8.42,150.4,2.29,1.18,1.4,12.6,80.7,High
+CY202201171,2022,Assam,North-East,Rabi,Groundnut,Red,Canal,22.96,1171.8,24.8,75.6,7.17,210.6,2.9,1.52,1.68,38.47,77.7,High
+CY202401172,2024,Uttar Pradesh,North,Rabi,Sugarcane,Black,Rainfed,9.42,481.0,24.3,57.1,5.87,79.2,2.38,56.47,57.61,542.71,60.3,Medium
+CY201601173,2016,Madhya Pradesh,Central,Kharif,Millets,Black,Rainfed,5.61,1108.7,29.2,81.2,7.84,42.7,2.95,1.16,0.56,3.15,17.1,Low
+CY201901174,2019,Bihar,East,Kharif,Maize,Loamy,Tube well,9.45,805.8,23.3,80.4,6.96,136.0,0.93,3.84,4.18,39.53,98.0,High
+CY201601175,2016,Karnataka,South,Rabi,Rice,Sandy,Rainfed,17.02,395.1,24.4,70.0,7.47,95.0,3.51,3.31,2.19,37.26,53.4,Medium
+CY201501176,2015,Maharashtra,West,Rabi,Sugarcane,Laterite,Canal,1.64,742.6,26.2,60.5,6.68,163.9,1.33,85.0,79.41,130.24,88.3,High
+CY202401177,2024,Rajasthan,West,Kharif,Sugarcane,Sandy,Drip,8.63,431.5,33.9,51.6,7.64,65.0,0.92,56.97,54.82,473.29,53.2,Medium
+CY201601178,2016,Rajasthan,West,Zaid,Cotton,Sandy,Canal,29.38,98.6,28.5,48.7,5.82,100.2,2.71,2.0,1.47,43.05,60.0,Medium
+CY202301179,2023,West Bengal,East,Rabi,Rice,Laterite,Rainfed,24.14,502.9,27.3,66.8,5.49,142.3,3.09,3.04,2.83,68.37,70.8,High
+CY202101180,2021,Rajasthan,West,Kharif,Rice,Sandy,Tube well,3.73,423.8,27.5,56.4,6.41,107.2,3.49,3.33,3.22,11.99,70.3,High
+CY202201181,2022,Punjab,North,Zaid,Maize,Sandy,Drip,16.48,247.0,25.7,47.2,6.22,90.4,3.41,3.34,2.56,42.27,68.4,Medium
+CY202101182,2021,Tamil Nadu,South,Zaid,Rice,Red,Canal,4.56,178.3,26.7,41.4,7.41,43.4,2.58,4.33,3.59,16.37,64.5,Medium
+CY201601183,2016,Punjab,North,Kharif,Cotton,Clayey,Tube well,12.7,420.6,23.0,72.1,7.0,128.7,4.33,1.88,1.59,20.16,76.2,High
+CY202201184,2022,Punjab,North,Kharif,Rice,Loamy,Rainfed,16.3,487.1,23.2,53.1,6.78,118.8,2.38,3.04,3.29,53.67,68.6,Medium
+CY201501185,2015,Karnataka,South,Rabi,Cotton,Loamy,Canal,2.5,385.7,24.8,54.7,7.89,100.1,3.43,1.94,1.82,4.56,81.1,High
+CY202101186,2021,Kerala,South,Rabi,Rice,Loamy,Canal,12.88,1356.1,26.5,65.3,6.91,94.6,1.94,3.66,5.18,66.71,98.0,High
+CY201801187,2018,Gujarat,West,Kharif,Rice,Clayey,Canal,8.27,1019.0,26.8,83.9,7.38,118.5,3.01,3.08,4.52,37.41,98.0,High
+CY202201188,2022,Gujarat,West,Rabi,Pulses,Alluvial,Canal,2.94,257.9,32.8,54.7,6.3,195.9,0.82,1.2,1.18,3.45,71.6,High
+CY201901189,2019,Assam,North-East,Rabi,Groundnut,Clayey,Rainfed,7.26,1186.8,24.6,92.0,6.05,64.9,1.99,1.53,0.85,6.2,47.0,Low
+CY202301190,2023,Maharashtra,West,Kharif,Wheat,Clayey,Canal,6.37,855.9,26.7,79.8,6.82,213.2,3.24,2.93,2.37,15.07,54.9,Medium
+CY202401191,2024,Uttar Pradesh,North,Rabi,Rice,Clayey,Rainfed,5.92,495.5,27.5,61.4,7.67,117.8,2.47,3.77,2.95,17.45,69.6,Medium
+CY201601192,2016,Uttar Pradesh,North,Rabi,Cotton,Sandy,Rainfed,8.57,644.4,25.9,57.1,5.65,155.3,3.47,1.31,1.5,12.84,88.7,High
+CY202301193,2023,Maharashtra,West,Kharif,Maize,Sandy,Sprinkler,13.93,539.7,30.1,54.7,6.47,156.9,2.79,2.87,3.32,46.31,89.8,High
+CY202301194,2023,Punjab,North,Kharif,Cotton,Loamy,Rainfed,15.16,621.6,25.9,66.9,7.06,52.8,2.84,1.66,1.77,26.78,85.7,High
+CY202101195,2021,West Bengal,East,Kharif,Pulses,Sandy,Drip,14.59,1695.8,25.3,80.8,5.46,140.4,3.89,1.45,0.45,6.57,15.0,Low
+CY202101196,2021,Kerala,South,Rabi,Millets,Black,Tube well,9.36,1710.4,28.7,92.0,6.37,104.4,3.51,1.53,0.45,4.21,15.0,Low
+CY201701197,2017,Haryana,North,Kharif,Pulses,Black,Rainfed,7.79,662.0,26.0,61.7,6.79,113.1,2.55,1.18,1.04,8.13,76.2,High
+CY201901198,2019,Gujarat,West,Rabi,Sugarcane,Red,Rainfed,3.35,333.2,29.6,57.8,6.08,133.3,1.8,55.05,54.09,181.32,63.3,Medium
+CY201501199,2015,Odisha,East,Kharif,Wheat,Red,Rainfed,14.62,1055.3,26.9,74.0,6.59,163.9,3.83,3.07,1.22,17.77,28.2,Low
+CY201901200,2019,Kerala,South,Kharif,Groundnut,Clayey,Rainfed,18.73,3201.5,29.7,92.0,6.37,180.4,3.19,1.95,0.45,8.43,15.0,Low
+CY201701201,2017,Madhya Pradesh,Central,Rabi,Wheat,Laterite,Canal,31.53,272.4,30.1,65.1,6.88,144.1,2.87,3.27,1.98,62.42,55.8,Medium
+CY202401202,2024,Assam,North-East,Zaid,Cotton,Sandy,Sprinkler,3.69,606.2,24.6,67.7,7.12,110.6,1.53,1.69,1.94,7.16,92.5,High
+CY201801203,2018,Bihar,East,Kharif,Wheat,Laterite,Rainfed,31.99,1153.7,28.0,71.5,7.39,170.3,2.69,2.96,0.78,25.02,15.6,Low
+CY202201204,2022,Punjab,North,Kharif,Pulses,Red,Canal,10.41,620.9,21.5,61.0,6.18,156.4,4.24,1.16,1.23,12.82,91.3,High
+CY202101205,2021,Punjab,North,Rabi,Cotton,Sandy,Rainfed,5.46,326.9,25.2,49.5,6.4,155.2,2.95,2.19,1.22,6.64,69.2,Medium
+CY201501206,2015,Haryana,North,Kharif,Wheat,Loamy,Rainfed,12.58,516.2,25.7,55.1,6.41,121.8,3.16,2.78,3.37,42.45,85.8,High
+CY202001207,2020,Kerala,South,Kharif,Rice,Loamy,Tube well,9.05,2710.1,27.1,92.0,6.9,66.8,3.25,3.58,4.02,36.43,61.7,Medium
+CY201801208,2018,Assam,North-East,Kharif,Millets,Alluvial,Sprinkler,7.21,2712.6,24.2,92.0,6.38,114.5,2.64,1.53,0.45,3.24,15.0,Low
+CY201901209,2019,Punjab,North,Rabi,Rice,Red,Rainfed,38.52,357.4,21.5,55.0,7.59,111.6,4.65,3.74,1.7,65.51,43.8,Low
+CY201901210,2019,Karnataka,South,Kharif,Pulses,Black,Rainfed,11.06,708.1,29.8,65.2,7.26,171.8,4.74,1.22,0.8,8.89,64.3,Medium
+CY202401211,2024,Punjab,North,Rabi,Millets,Black,Drip,10.48,518.1,25.5,62.5,6.97,196.4,2.05,1.54,1.86,19.48,98.0,High
+CY201801212,2018,Odisha,East,Kharif,Maize,Clayey,Rainfed,26.96,1091.3,32.2,85.0,7.08,88.1,2.6,3.31,1.7,45.88,44.4,Low
+CY201701213,2017,Assam,North-East,Kharif,Rice,Loamy,Rainfed,10.16,2286.9,26.1,92.0,7.51,103.2,2.77,4.1,2.41,24.52,53.4,Medium
+CY201801214,2018,Kerala,South,Zaid,Sugarcane,Clayey,Rainfed,13.27,859.6,28.6,68.9,6.68,136.2,4.0,85.97,66.51,882.65,81.6,High
+CY202001215,2020,Kerala,South,Rabi,Wheat,Sandy,Canal,8.81,1031.8,30.4,73.3,5.97,116.4,1.74,3.97,1.23,10.85,20.4,Low
+CY201901216,2019,Karnataka,South,Kharif,Groundnut,Black,Rainfed,5.21,869.1,27.1,75.9,6.41,131.3,1.11,1.59,1.57,8.16,81.2,High
+CY201601217,2016,Kerala,South,Kharif,Pulses,Red,Sprinkler,10.0,2425.0,25.6,92.0,6.44,161.0,3.53,1.24,0.45,4.5,15.0,Low
+CY202101218,2021,Rajasthan,West,Kharif,Wheat,Clayey,Canal,27.46,379.9,28.3,51.2,7.89,189.0,2.56,3.5,3.82,104.85,91.8,High
+CY201501219,2015,Tamil Nadu,South,Kharif,Pulses,Laterite,Tube well,20.72,842.9,27.5,76.6,5.92,85.1,3.36,1.02,0.96,19.79,59.3,Medium
+CY202201220,2022,Maharashtra,West,Rabi,Wheat,Alluvial,Drip,23.19,367.8,32.1,47.0,7.04,253.7,2.87,3.27,3.96,91.88,84.8,High
+CY202101221,2021,Kerala,South,Rabi,Groundnut,Loamy,Canal,3.0,1198.9,28.7,88.9,6.24,89.3,3.84,1.25,1.65,4.93,64.5,Medium
+CY201901222,2019,Bihar,East,Kharif,Cotton,Sandy,Tube well,7.41,1203.7,27.0,86.7,5.54,188.2,3.56,2.15,1.23,9.09,65.9,Medium
+CY202201223,2022,Assam,North-East,Kharif,Groundnut,Clayey,Rainfed,8.91,2458.3,28.0,92.0,5.89,104.2,4.18,1.51,0.45,4.01,15.0,Low
+CY202101224,2021,Gujarat,West,Kharif,Millets,Loamy,Drip,6.87,760.2,29.1,68.0,5.29,130.7,2.52,1.22,1.62,11.14,80.8,High
+CY201801225,2018,Andhra Pradesh,South,Kharif,Wheat,Clayey,Rainfed,24.36,1095.2,31.3,71.9,7.5,97.4,2.86,4.04,0.61,14.92,15.0,Low
+CY201601226,2016,West Bengal,East,Kharif,Wheat,Clayey,Tube well,12.29,1220.1,26.4,77.6,5.79,153.5,3.45,2.57,1.57,19.29,23.7,Low
+CY201801227,2018,Tamil Nadu,South,Kharif,Maize,Red,Sprinkler,8.29,1020.2,27.2,64.3,6.47,91.7,1.49,2.24,3.09,25.63,75.3,High
+CY202401228,2024,Haryana,North,Rabi,Maize,Laterite,Rainfed,3.6,331.8,23.5,52.3,6.92,82.1,2.29,3.16,2.38,8.59,67.1,Medium
+CY201701229,2017,Tamil Nadu,South,Kharif,Wheat,Loamy,Sprinkler,17.51,797.4,32.2,67.1,6.44,156.6,1.72,3.0,2.9,50.73,56.8,Medium
+CY202401230,2024,Uttar Pradesh,North,Rabi,Wheat,Loamy,Tube well,51.15,352.6,25.4,60.7,7.67,112.6,4.03,3.97,4.7,240.3,98.0,High
+CY202001231,2020,West Bengal,East,Kharif,Maize,Black,Rainfed,9.83,1704.2,29.4,92.0,7.7,198.9,3.73,2.5,1.09,10.71,22.9,Low
+CY201801232,2018,Karnataka,South,Kharif,Rice,Black,Tube well,17.11,647.8,27.6,63.6,7.57,181.4,4.38,3.03,4.77,81.59,98.0,High
+CY201901233,2019,Kerala,South,Rabi,Groundnut,Black,Canal,24.83,1203.7,31.2,86.5,6.99,171.8,4.07,1.48,1.64,40.75,67.6,Medium
+CY202401234,2024,West Bengal,East,Kharif,Pulses,Laterite,Rainfed,4.61,1259.7,27.8,83.2,7.02,159.5,3.21,1.15,0.45,2.07,25.4,Low
+CY202001235,2020,Gujarat,West,Zaid,Cotton,Alluvial,Rainfed,1.9,234.7,26.8,55.8,6.42,94.9,3.36,2.23,1.35,2.57,64.2,Medium
+CY202401236,2024,Kerala,South,Kharif,Sugarcane,Black,Rainfed,5.24,3039.9,28.0,92.0,6.56,139.6,3.5,71.76,56.62,296.82,61.7,Medium
+CY201801237,2018,Haryana,North,Kharif,Rice,Black,Tube well,6.47,278.8,27.9,60.1,6.48,157.6,0.35,2.74,4.31,27.87,84.0,High
+CY202401238,2024,Bihar,East,Kharif,Pulses,Red,Tube well,6.31,1505.0,26.7,89.0,6.17,93.3,3.45,1.08,0.45,2.84,15.0,Low
+CY202401239,2024,Andhra Pradesh,South,Kharif,Cotton,Clayey,Tube well,15.06,1216.9,32.6,85.7,5.91,66.7,4.05,1.45,1.3,19.58,49.9,Low
+CY201701240,2017,Gujarat,West,Rabi,Maize,Alluvial,Drip,10.81,575.4,28.0,66.3,6.11,99.5,3.9,2.79,3.89,42.01,97.6,High
+CY201501241,2015,Odisha,East,Rabi,Groundnut,Clayey,Rainfed,7.44,915.1,31.9,68.5,6.59,164.8,3.35,1.37,1.15,8.53,63.9,Medium
+CY201901242,2019,Bihar,East,Kharif,Cotton,Red,Rainfed,7.32,752.5,26.8,62.7,7.06,121.8,3.48,1.6,1.35,9.87,81.0,High
+CY202401243,2024,Kerala,South,Rabi,Sugarcane,Laterite,Sprinkler,31.14,1553.6,29.7,92.0,5.94,142.5,3.19,64.99,78.25,2436.72,97.6,High
+CY201801244,2018,Madhya Pradesh,Central,Kharif,Pulses,Sandy,Rainfed,9.77,996.6,28.8,85.5,5.77,196.6,3.54,1.37,0.45,4.4,37.6,Low
+CY201601245,2016,Punjab,North,Zaid,Pulses,Alluvial,Canal,7.05,222.3,28.4,45.6,6.4,121.0,4.53,1.04,1.05,7.43,67.9,Medium
+CY202101246,2021,Madhya Pradesh,Central,Kharif,Rice,Red,Canal,7.75,480.5,23.5,61.4,7.52,275.3,3.82,3.81,3.36,26.0,70.7,High
+CY202201247,2022,Andhra Pradesh,South,Rabi,Millets,Laterite,Tube well,18.5,425.8,28.2,49.3,5.94,142.6,3.34,1.15,1.53,28.36,98.0,High
+CY202001248,2020,Andhra Pradesh,South,Rabi,Maize,Sandy,Canal,6.04,549.0,28.6,53.4,6.5,192.6,2.31,3.78,3.42,20.65,94.9,High
+CY202101249,2021,Maharashtra,West,Rabi,Rice,Loamy,Rainfed,11.04,616.1,21.3,67.4,5.57,102.7,0.2,2.81,3.66,40.35,71.4,High
+CY202101250,2021,Haryana,North,Rabi,Rice,Loamy,Tube well,18.95,366.8,28.7,60.0,7.43,134.2,2.25,3.39,3.97,75.23,78.6,High
+CY201501251,2015,Assam,North-East,Rabi,Pulses,Loamy,Drip,6.89,617.3,25.3,72.9,8.25,114.6,2.41,1.12,1.44,9.94,94.6,High
+CY202401252,2024,Maharashtra,West,Kharif,Millets,Clayey,Rainfed,3.74,1041.6,27.6,81.4,6.85,65.5,4.51,1.08,0.55,2.07,21.2,Low
+CY201901253,2019,Karnataka,South,Rabi,Pulses,Clayey,Rainfed,10.25,470.1,26.5,63.4,5.3,165.5,3.25,1.37,0.96,9.8,83.2,High
+CY202201254,2022,Odisha,East,Rabi,Maize,Black,Canal,9.63,936.2,28.8,65.4,5.46,120.9,1.2,3.72,3.39,32.62,82.7,High
+CY201801255,2018,Punjab,North,Rabi,Wheat,Black,Rainfed,11.75,515.8,22.1,65.1,5.59,86.2,4.13,3.38,2.71,31.9,79.2,High
+CY201601256,2016,Gujarat,West,Kharif,Groundnut,Loamy,Tube well,6.03,968.4,26.8,78.5,6.77,162.6,2.57,1.9,2.1,12.68,94.6,High
+CY201801257,2018,Andhra Pradesh,South,Kharif,Cotton,Sandy,Sprinkler,43.99,980.6,27.5,73.9,6.48,131.6,3.34,1.58,1.55,67.98,77.6,High
+CY202301258,2023,West Bengal,East,Rabi,Sugarcane,Loamy,Rainfed,14.13,501.7,26.5,66.1,6.91,120.9,3.52,52.05,65.92,931.09,72.6,High
+CY202101259,2021,Andhra Pradesh,South,Rabi,Millets,Loamy,Canal,5.68,516.9,27.1,59.9,5.53,148.9,3.41,1.29,1.74,9.89,98.0,High
+CY201801260,2018,Kerala,South,Kharif,Wheat,Red,Canal,6.61,1375.7,30.1,74.4,6.76,224.8,3.21,3.8,1.21,8.01,15.0,Low
+CY201501261,2015,Uttar Pradesh,North,Rabi,Rice,Red,Tube well,2.29,486.1,26.4,58.9,7.52,128.4,3.08,3.25,3.29,7.55,74.3,High
+CY201601262,2016,Punjab,North,Kharif,Rice,Loamy,Canal,10.47,661.4,24.0,69.3,6.71,155.3,2.64,3.97,5.09,53.27,97.9,High
+CY202201263,2022,Uttar Pradesh,North,Kharif,Cotton,Black,Tube well,5.45,804.6,27.0,81.5,6.28,204.6,2.59,1.59,2.31,12.61,98.0,High
+CY202301264,2023,Odisha,East,Kharif,Rice,Laterite,Tube well,10.41,2040.4,25.6,92.0,6.25,172.1,0.34,4.26,3.16,32.92,72.7,High
+CY202101265,2021,West Bengal,East,Kharif,Pulses,Sandy,Rainfed,21.91,928.5,26.5,74.7,7.11,174.1,2.72,1.16,0.46,10.16,45.6,Low
+CY202001266,2020,Gujarat,West,Zaid,Rice,Loamy,Sprinkler,9.14,236.1,28.2,46.8,7.25,159.9,4.21,2.96,3.7,33.82,75.6,High
+CY202101267,2021,Tamil Nadu,South,Rabi,Maize,Alluvial,Tube well,13.99,493.3,29.1,55.7,7.04,64.5,5.5,3.12,3.26,45.66,80.8,High
+CY202001268,2020,Madhya Pradesh,Central,Kharif,Pulses,Alluvial,Canal,6.59,713.8,30.0,79.9,5.94,188.1,3.85,0.95,1.14,7.54,76.5,High
+CY202201269,2022,West Bengal,East,Rabi,Rice,Loamy,Rainfed,17.93,389.7,28.7,55.1,6.42,174.6,2.56,2.88,3.72,66.62,79.6,High
+CY202201270,2022,Punjab,North,Kharif,Groundnut,Sandy,Rainfed,5.39,685.3,25.5,70.9,5.75,151.1,2.15,1.68,1.59,8.55,92.9,High
+CY202201271,2022,Haryana,North,Kharif,Sugarcane,Sandy,Canal,41.36,727.1,26.6,58.8,6.03,161.3,1.42,62.46,69.84,2888.88,82.5,High
+CY201901272,2019,Gujarat,West,Kharif,Rice,Loamy,Rainfed,28.07,710.6,29.6,67.5,7.57,102.5,3.56,4.61,3.07,86.27,71.1,High
+CY202001273,2020,Uttar Pradesh,North,Rabi,Maize,Laterite,Canal,8.97,626.5,25.2,59.5,4.7,152.8,2.68,3.03,3.3,29.59,98.0,High
+CY202301274,2023,Karnataka,South,Kharif,Cotton,Laterite,Tube well,12.5,566.1,29.6,65.6,6.2,148.3,1.14,1.72,2.07,25.84,94.3,High
+CY201601275,2016,Andhra Pradesh,South,Rabi,Groundnut,Alluvial,Rainfed,8.38,354.7,28.6,58.4,6.86,179.9,3.18,1.85,1.6,13.43,80.6,High
+CY202401276,2024,Rajasthan,West,Kharif,Pulses,Clayey,Rainfed,9.03,420.5,30.8,55.6,6.03,67.1,5.66,1.37,0.72,6.51,57.1,Medium
+CY202101277,2021,Kerala,South,Rabi,Groundnut,Clayey,Rainfed,5.11,1257.5,26.2,61.7,7.66,108.0,0.91,1.56,1.14,5.81,54.2,Medium
+CY201601278,2016,Kerala,South,Rabi,Rice,Red,Sprinkler,48.57,938.5,29.5,67.0,6.0,142.8,3.32,3.35,3.48,168.8,84.2,High
+CY201701279,2017,West Bengal,East,Rabi,Pulses,Black,Drip,45.01,321.0,27.8,50.9,7.1,159.8,4.02,1.44,1.39,62.47,89.6,High
+CY202001280,2020,Haryana,North,Kharif,Maize,Laterite,Drip,3.84,579.5,24.5,55.7,6.66,49.9,3.48,3.65,3.45,13.25,90.9,High
+CY201901281,2019,Andhra Pradesh,South,Kharif,Cotton,Red,Tube well,13.92,807.1,29.9,82.6,6.54,98.4,2.76,2.14,1.79,24.95,83.6,High
+CY202401282,2024,Rajasthan,West,Rabi,Wheat,Red,Tube well,22.35,197.8,30.4,53.5,6.17,120.4,1.59,2.7,2.4,53.68,54.9,Medium
+CY201701283,2017,Kerala,South,Rabi,Wheat,Red,Canal,26.71,1674.1,27.8,92.0,6.51,140.1,3.03,3.88,0.81,21.6,15.0,Low
+CY202401284,2024,Rajasthan,West,Rabi,Sugarcane,Black,Rainfed,15.32,163.3,29.2,43.3,6.91,125.6,3.12,88.11,68.81,1053.93,69.7,Medium
+CY202301285,2023,Karnataka,South,Kharif,Groundnut,Laterite,Rainfed,13.72,811.4,26.1,65.8,6.28,95.1,1.68,1.92,1.22,16.68,72.6,High
+CY202101286,2021,Madhya Pradesh,Central,Kharif,Sugarcane,Laterite,Tube well,20.69,1088.4,24.7,69.7,6.99,195.7,1.54,58.43,76.57,1584.3,90.4,High
+CY202401287,2024,Bihar,East,Zaid,Rice,Sandy,Tube well,2.96,484.7,25.2,53.5,7.29,119.1,3.3,3.65,3.18,9.4,70.2,High
+CY201501288,2015,Assam,North-East,Kharif,Wheat,Black,Rainfed,9.16,2490.8,28.3,92.0,7.4,114.3,2.81,2.75,0.45,4.12,15.0,Low
+CY201601289,2016,Maharashtra,West,Rabi,Rice,Red,Canal,4.42,526.8,28.5,61.0,7.05,133.3,1.61,3.87,3.52,15.57,76.8,High
+CY202001290,2020,Punjab,North,Kharif,Rice,Alluvial,Rainfed,17.16,533.4,23.2,56.1,6.37,124.1,2.27,4.62,3.08,52.78,67.4,Medium
+CY202301291,2023,Karnataka,South,Zaid,Maize,Sandy,Drip,13.11,446.5,29.3,63.0,7.12,122.7,2.37,3.16,3.23,42.26,83.1,High
+CY201901292,2019,Kerala,South,Zaid,Pulses,Red,Sprinkler,19.76,1001.6,28.7,66.2,7.49,165.9,3.81,1.34,0.97,19.17,57.0,Medium
+CY201501293,2015,Odisha,East,Zaid,Wheat,Sandy,Canal,7.86,392.3,28.4,51.8,6.64,153.1,0.59,2.82,3.01,23.7,79.9,High
+CY202401294,2024,West Bengal,East,Kharif,Wheat,Alluvial,Rainfed,38.54,1670.7,27.9,80.5,7.56,166.1,4.08,2.78,0.45,17.34,15.0,Low
+CY202201295,2022,Uttar Pradesh,North,Kharif,Groundnut,Sandy,Sprinkler,6.67,776.8,25.0,73.0,6.83,161.4,1.52,1.28,2.07,13.8,98.0,High
+CY202401296,2024,Uttar Pradesh,North,Kharif,Rice,Alluvial,Sprinkler,12.33,947.2,26.8,67.6,6.92,113.1,1.23,4.01,5.32,65.55,98.0,High
+CY201501297,2015,Karnataka,South,Rabi,Pulses,Laterite,Rainfed,12.01,381.3,28.7,54.7,6.54,210.0,3.76,1.2,0.83,9.98,70.5,High
+CY202301298,2023,Karnataka,South,Kharif,Sugarcane,Sandy,Drip,13.97,805.9,26.6,63.7,6.14,85.2,1.72,55.34,73.88,1031.68,79.7,High
+CY202101299,2021,Karnataka,South,Kharif,Sugarcane,Loamy,Rainfed,7.3,1289.6,29.7,67.9,6.1,150.6,1.62,52.5,79.19,577.8,96.4,High
+CY201601300,2016,Maharashtra,West,Kharif,Pulses,Red,Tube well,12.1,784.3,32.0,73.0,6.96,159.2,2.76,1.37,1.1,13.26,67.0,Medium
+CY202301301,2023,Karnataka,South,Rabi,Maize,Alluvial,Rainfed,13.73,412.6,25.2,55.7,6.84,114.2,3.06,3.25,3.52,48.35,91.5,High
+CY202301302,2023,Andhra Pradesh,South,Kharif,Cotton,Black,Sprinkler,15.06,1099.6,28.0,78.8,6.54,124.0,2.45,2.2,2.1,31.67,85.9,High
+CY202401303,2024,Assam,North-East,Rabi,Wheat,Sandy,Rainfed,5.46,1187.7,22.5,92.0,8.1,109.8,0.79,3.89,0.96,5.25,19.3,Low
+CY202201304,2022,Haryana,North,Rabi,Wheat,Clayey,Rainfed,5.85,287.1,25.3,56.5,6.32,75.8,5.47,3.52,2.24,13.09,61.5,Medium
+CY201801305,2018,Punjab,North,Kharif,Groundnut,Sandy,Rainfed,25.0,669.4,25.6,52.5,5.4,122.0,1.39,1.79,1.26,31.49,82.2,High
+CY202301306,2023,Punjab,North,Rabi,Millets,Laterite,Canal,19.19,250.7,23.3,44.6,6.75,89.8,1.98,1.36,1.4,26.84,74.8,High
+CY202201307,2022,Maharashtra,West,Kharif,Cotton,Alluvial,Drip,7.14,718.9,22.0,62.3,8.6,187.2,1.71,2.02,2.37,16.92,98.0,High
+CY202101308,2021,Maharashtra,West,Rabi,Maize,Laterite,Rainfed,14.33,515.6,30.0,47.5,6.95,205.6,4.92,2.87,2.13,30.46,72.2,High
+CY201901309,2019,Kerala,South,Rabi,Groundnut,Alluvial,Sprinkler,7.97,653.6,31.2,66.7,6.52,77.1,3.28,1.57,1.97,15.71,89.4,High
+CY202301310,2023,Punjab,North,Rabi,Wheat,Black,Sprinkler,8.05,423.0,23.1,71.4,6.71,116.2,2.82,2.69,4.42,35.56,98.0,High
+CY202001311,2020,Andhra Pradesh,South,Zaid,Wheat,Laterite,Rainfed,5.64,482.1,31.2,59.4,7.19,102.4,3.11,3.04,1.85,10.42,56.9,Medium
+CY201701312,2017,Assam,North-East,Kharif,Maize,Black,Tube well,4.47,2766.2,26.3,92.0,6.22,183.1,3.98,3.66,0.66,2.97,15.0,Low
+CY201701313,2017,Karnataka,South,Kharif,Pulses,Laterite,Rainfed,10.09,840.9,28.5,84.8,6.73,91.9,2.2,1.05,0.58,5.84,44.3,Low
+CY201701314,2017,Assam,North-East,Kharif,Millets,Laterite,Rainfed,5.12,1821.3,23.4,92.0,6.44,20.1,4.13,1.35,0.45,2.31,15.0,Low
+CY202201315,2022,Maharashtra,West,Kharif,Groundnut,Clayey,Rainfed,10.87,1048.0,27.3,70.0,6.55,167.3,1.31,1.38,1.53,16.68,76.1,High
+CY201901316,2019,Rajasthan,West,Rabi,Wheat,Alluvial,Sprinkler,13.14,211.7,29.8,42.9,7.09,75.0,2.46,2.54,3.62,47.56,69.3,Medium
+CY201901317,2019,Madhya Pradesh,Central,Kharif,Millets,Clayey,Rainfed,55.41,1325.5,27.4,88.3,6.57,79.3,4.24,1.64,0.45,24.93,15.0,Low
+CY201901318,2019,Uttar Pradesh,North,Rabi,Rice,Clayey,Drip,24.7,374.9,26.2,48.9,7.0,113.7,4.81,4.03,3.9,96.37,77.6,High
+CY201601319,2016,Gujarat,West,Kharif,Wheat,Alluvial,Sprinkler,4.1,767.5,24.9,57.9,6.86,101.9,4.11,4.02,3.24,13.28,69.5,Medium
+CY202101320,2021,Punjab,North,Rabi,Pulses,Black,Sprinkler,3.4,355.9,26.1,61.2,6.67,63.7,3.03,1.39,1.32,4.48,83.0,High
+CY202001321,2020,Odisha,East,Kharif,Rice,Loamy,Tube well,44.25,1675.7,29.4,92.0,7.06,176.5,2.99,3.07,5.05,223.31,98.0,High
+CY201601322,2016,Tamil Nadu,South,Rabi,Cotton,Alluvial,Tube well,13.28,462.6,28.1,60.6,7.04,167.5,1.72,1.33,2.24,29.81,98.0,High
+CY202101323,2021,Odisha,East,Zaid,Millets,Sandy,Rainfed,5.16,527.1,30.4,58.4,6.58,165.7,1.04,1.38,1.11,5.75,80.0,High
+CY201501324,2015,Karnataka,South,Kharif,Wheat,Alluvial,Sprinkler,13.16,923.4,24.1,64.9,6.61,147.7,1.49,3.18,3.57,47.01,70.4,High
+CY201701325,2017,Kerala,South,Kharif,Groundnut,Alluvial,Drip,8.22,4191.9,29.4,92.0,7.74,143.6,2.24,1.56,0.45,3.7,15.0,Low
+CY202401326,2024,Haryana,North,Kharif,Pulses,Clayey,Canal,14.56,731.5,23.6,79.4,6.94,51.4,1.39,1.39,1.33,19.31,81.6,High
+CY201801327,2018,Bihar,East,Kharif,Pulses,Alluvial,Sprinkler,12.46,1544.1,25.3,80.4,7.89,157.2,4.33,1.13,0.72,9.0,25.0,Low
+CY202301328,2023,Gujarat,West,Kharif,Rice,Red,Sprinkler,9.77,458.7,29.3,64.4,6.26,88.9,2.65,3.9,3.76,36.76,73.2,High
+CY202001329,2020,Gujarat,West,Kharif,Wheat,Laterite,Rainfed,10.44,825.6,28.2,70.3,7.02,139.9,3.54,3.99,0.94,9.82,33.2,Low
+CY201601330,2016,Odisha,East,Kharif,Wheat,Loamy,Drip,14.88,1437.9,27.9,83.5,6.66,95.6,2.28,3.78,1.53,22.77,15.0,Low
+CY201501331,2015,Kerala,South,Kharif,Maize,Black,Rainfed,10.47,2888.7,30.0,92.0,7.0,146.7,2.11,3.13,0.45,4.71,15.0,Low
+CY202101332,2021,Kerala,South,Kharif,Wheat,Alluvial,Canal,18.33,3742.2,29.6,92.0,6.84,168.9,3.07,3.38,0.45,8.25,15.0,Low
+CY202201333,2022,Kerala,South,Kharif,Maize,Clayey,Drip,10.41,2714.6,28.0,92.0,7.43,114.8,2.62,2.84,0.45,4.68,15.0,Low
+CY201701334,2017,Haryana,North,Kharif,Wheat,Black,Rainfed,7.31,749.3,24.4,59.1,7.77,162.6,2.92,2.85,2.2,16.11,62.3,Medium
+CY201801335,2018,West Bengal,East,Zaid,Cotton,Alluvial,Rainfed,15.63,636.2,25.3,75.9,6.83,81.5,1.23,2.17,1.93,30.12,91.9,High
+CY202401336,2024,Maharashtra,West,Rabi,Groundnut,Red,Rainfed,4.04,325.2,29.2,64.1,6.45,123.9,2.62,2.05,1.24,5.02,64.6,Medium
+CY202001337,2020,Andhra Pradesh,South,Rabi,Pulses,Alluvial,Canal,4.38,337.2,26.9,61.2,6.48,100.4,1.85,1.27,1.37,5.98,86.0,High
+CY201701338,2017,Karnataka,South,Rabi,Wheat,Loamy,Drip,9.41,435.2,23.2,39.8,6.83,157.7,1.88,3.71,5.04,47.42,98.0,High
+CY201801339,2018,Uttar Pradesh,North,Kharif,Maize,Alluvial,Rainfed,19.6,1025.3,23.1,84.4,7.18,147.0,3.26,2.42,2.11,41.41,66.0,Medium
+CY202201340,2022,Uttar Pradesh,North,Rabi,Rice,Sandy,Rainfed,18.85,563.5,24.9,65.0,6.22,167.0,3.04,4.29,2.5,47.22,67.6,Medium
+CY201801341,2018,Madhya Pradesh,Central,Rabi,Pulses,Alluvial,Sprinkler,11.91,524.6,26.0,70.3,7.02,112.2,3.11,0.96,1.61,19.15,98.0,High
+CY202401342,2024,Punjab,North,Rabi,Sugarcane,Alluvial,Canal,46.04,487.3,24.2,64.7,6.29,206.3,0.55,85.1,94.88,4368.27,90.7,High
+CY202401343,2024,Tamil Nadu,South,Rabi,Pulses,Loamy,Canal,15.77,481.2,29.5,63.2,6.29,182.7,3.88,0.98,1.75,27.57,98.0,High
+CY202201344,2022,Kerala,South,Rabi,Pulses,Loamy,Rainfed,4.63,1886.8,26.2,80.8,7.66,161.4,1.15,1.37,0.45,2.09,15.0,Low
+CY202101345,2021,Rajasthan,West,Kharif,Wheat,Alluvial,Rainfed,21.76,594.5,34.0,71.1,6.61,130.1,2.44,3.7,2.09,45.37,52.0,Medium
+CY202001346,2020,Maharashtra,West,Zaid,Millets,Alluvial,Tube well,10.25,292.1,29.4,40.6,7.68,98.5,2.43,1.62,1.7,17.38,95.7,High
+CY202301347,2023,Odisha,East,Zaid,Rice,Sandy,Tube well,10.01,258.3,30.8,55.8,6.68,139.7,2.37,3.93,3.66,36.61,70.0,Medium
+CY202101348,2021,Andhra Pradesh,South,Rabi,Groundnut,Alluvial,Rainfed,5.86,310.3,31.8,45.3,7.35,156.6,2.57,1.4,1.48,8.68,69.3,Medium
+CY201501349,2015,Uttar Pradesh,North,Kharif,Pulses,Alluvial,Canal,4.87,841.7,20.7,67.7,6.89,140.9,1.08,1.05,1.35,6.57,82.2,High
+CY201901350,2019,Uttar Pradesh,North,Rabi,Pulses,Black,Canal,12.46,651.4,27.8,79.1,6.42,130.6,2.99,0.92,1.42,17.66,89.6,High
+CY202301351,2023,Odisha,East,Rabi,Sugarcane,Loamy,Tube well,3.04,604.6,25.5,52.9,7.34,205.7,4.7,78.15,72.51,220.09,80.6,High
+CY201901352,2019,Assam,North-East,Rabi,Wheat,Red,Rainfed,15.7,1238.0,23.3,88.2,5.5,72.3,3.26,3.39,0.74,11.65,15.0,Low
+CY202201353,2022,Assam,North-East,Zaid,Cotton,Laterite,Rainfed,19.46,346.9,22.5,63.4,6.67,105.4,2.74,1.92,1.33,25.92,64.4,Medium
+CY201701354,2017,Uttar Pradesh,North,Kharif,Sugarcane,Loamy,Canal,23.88,1099.4,26.2,78.5,6.07,174.8,3.22,67.73,94.16,2248.54,98.0,High
+CY202101355,2021,Maharashtra,West,Zaid,Groundnut,Laterite,Rainfed,7.3,263.1,29.4,59.1,6.17,196.1,2.37,1.4,0.9,6.55,56.6,Medium
+CY202201356,2022,Rajasthan,West,Kharif,Groundnut,Red,Rainfed,9.41,560.8,29.4,56.7,7.66,104.0,3.03,1.86,1.23,11.54,71.4,High
+CY201901357,2019,Kerala,South,Kharif,Pulses,Black,Canal,12.95,2810.0,33.0,92.0,7.93,82.2,4.78,1.45,0.45,5.83,15.0,Low
+CY201501358,2015,Odisha,East,Zaid,Groundnut,Sandy,Drip,5.77,601.3,30.6,43.6,6.65,178.4,0.87,1.63,1.81,10.45,92.7,High
+CY202001359,2020,Madhya Pradesh,Central,Rabi,Groundnut,Sandy,Sprinkler,10.69,710.0,28.9,59.9,7.64,168.1,1.6,1.41,1.36,14.57,82.4,High
+CY201701360,2017,Haryana,North,Rabi,Millets,Red,Canal,27.79,229.6,25.7,63.3,5.91,183.8,1.23,1.72,1.35,37.51,82.6,High
+CY202401361,2024,Gujarat,West,Rabi,Millets,Clayey,Canal,18.37,332.5,28.6,42.5,6.56,108.2,2.65,1.02,1.5,27.63,92.8,High
+CY202201362,2022,Madhya Pradesh,Central,Rabi,Wheat,Black,Drip,11.03,435.5,24.6,64.4,7.04,122.3,2.44,2.49,4.49,49.48,98.0,High
+CY201701363,2017,West Bengal,East,Kharif,Cotton,Alluvial,Rainfed,10.89,2149.0,28.5,92.0,6.98,46.3,0.32,1.97,0.6,6.48,15.0,Low
+CY202401364,2024,Odisha,East,Kharif,Maize,Black,Sprinkler,6.65,1008.8,27.2,65.7,6.31,100.2,3.59,2.35,3.02,20.08,75.3,High
+CY201901365,2019,Madhya Pradesh,Central,Rabi,Pulses,Black,Sprinkler,8.07,520.8,25.6,67.3,5.39,190.6,0.36,1.04,1.47,11.87,98.0,High
+CY201501366,2015,Madhya Pradesh,Central,Kharif,Wheat,Sandy,Rainfed,19.63,1012.9,24.2,72.3,6.54,74.5,3.2,3.66,0.93,18.34,23.0,Low
+CY202101367,2021,Bihar,East,Kharif,Groundnut,Alluvial,Rainfed,29.62,841.9,28.1,54.3,7.89,206.8,1.67,1.42,1.64,48.48,85.2,High
+CY202001368,2020,Karnataka,South,Rabi,Cotton,Loamy,Rainfed,10.08,344.5,25.6,48.4,7.89,210.9,0.58,1.96,1.83,18.43,86.1,High
+CY201601369,2016,Tamil Nadu,South,Rabi,Wheat,Clayey,Rainfed,5.02,452.7,30.4,51.2,6.73,110.0,3.22,2.55,2.73,13.71,72.3,High
+CY201601370,2016,Punjab,North,Kharif,Sugarcane,Sandy,Canal,8.09,554.6,28.5,61.8,7.01,127.7,3.17,54.66,49.12,397.23,65.2,Medium
+CY201601371,2016,Punjab,North,Zaid,Pulses,Loamy,Tube well,3.42,234.4,27.1,51.7,7.59,82.6,2.72,1.02,1.3,4.45,76.4,High
+CY202401372,2024,Bihar,East,Kharif,Maize,Clayey,Rainfed,18.23,776.1,26.2,69.2,6.31,201.4,3.79,3.69,2.89,52.66,89.4,High
+CY201501373,2015,Maharashtra,West,Rabi,Rice,Loamy,Rainfed,9.31,726.3,31.8,75.4,6.4,133.0,1.73,3.11,3.16,29.39,71.7,High
+CY202201374,2022,Maharashtra,West,Rabi,Maize,Sandy,Tube well,10.79,415.3,27.2,42.4,6.75,130.7,2.94,3.09,2.73,29.43,78.5,High
+CY202301375,2023,Madhya Pradesh,Central,Kharif,Cotton,Sandy,Rainfed,4.46,1015.1,26.1,70.0,5.56,128.0,1.47,1.74,1.2,5.35,69.5,Medium
+CY202401376,2024,Andhra Pradesh,South,Kharif,Sugarcane,Laterite,Rainfed,18.51,628.3,31.5,57.9,5.81,161.3,3.2,68.71,37.12,687.01,57.3,Medium
+CY202001377,2020,Maharashtra,West,Kharif,Wheat,Black,Tube well,27.46,670.0,30.3,66.0,7.67,191.0,2.33,2.97,2.8,76.8,66.5,Medium
+CY202301378,2023,Punjab,North,Rabi,Wheat,Alluvial,Sprinkler,7.47,357.8,24.0,60.8,6.82,84.0,1.7,3.9,4.44,33.15,98.0,High
+CY202401379,2024,Kerala,South,Rabi,Wheat,Clayey,Rainfed,6.36,1632.4,29.4,86.9,7.19,117.7,0.91,3.72,0.45,2.86,15.0,Low
+CY201901380,2019,Tamil Nadu,South,Zaid,Sugarcane,Loamy,Rainfed,13.15,198.9,27.5,52.3,6.91,84.5,0.86,82.81,60.57,796.58,62.7,Medium
+CY202401381,2024,Bihar,East,Kharif,Cotton,Sandy,Canal,28.06,656.6,28.3,55.7,7.06,105.3,3.62,1.67,1.86,52.11,90.5,High
+CY201601382,2016,Andhra Pradesh,South,Rabi,Wheat,Loamy,Canal,8.79,598.8,26.4,72.4,6.7,46.2,2.03,2.48,3.4,29.93,74.1,High
+CY201701383,2017,Andhra Pradesh,South,Zaid,Wheat,Clayey,Rainfed,16.74,355.0,30.5,50.6,7.17,80.9,2.98,2.84,1.97,33.02,54.3,Medium
+CY202001384,2020,Maharashtra,West,Rabi,Millets,Sandy,Canal,13.26,355.4,25.9,53.6,6.92,124.4,2.63,1.48,1.34,17.79,86.3,High
+CY201501385,2015,Odisha,East,Zaid,Wheat,Red,Rainfed,9.05,255.4,26.4,58.7,5.82,134.5,2.95,3.64,1.52,13.8,53.4,Medium
+CY202001386,2020,Gujarat,West,Zaid,Maize,Sandy,Rainfed,15.05,150.5,30.3,43.8,6.87,71.9,2.24,2.62,1.0,15.06,33.6,Low
+CY202301387,2023,Andhra Pradesh,South,Zaid,Millets,Sandy,Rainfed,6.84,180.8,27.5,48.9,7.11,160.8,1.88,1.66,0.95,6.51,68.5,Medium
+CY201901388,2019,Assam,North-East,Rabi,Wheat,Clayey,Canal,9.4,672.2,26.4,62.9,6.15,166.1,4.68,2.62,3.45,32.44,80.9,High
+CY202401389,2024,West Bengal,East,Rabi,Groundnut,Laterite,Tube well,7.93,612.4,27.1,58.7,6.4,166.8,3.6,1.79,2.0,15.9,98.0,High
+CY202201390,2022,Tamil Nadu,South,Rabi,Pulses,Sandy,Rainfed,6.17,403.8,26.5,61.2,7.01,139.8,2.32,1.36,0.88,5.43,74.9,High
+CY201801391,2018,Madhya Pradesh,Central,Kharif,Rice,Black,Canal,5.68,941.3,23.8,73.9,7.83,119.7,2.09,4.1,4.37,24.82,91.8,High
+CY201901392,2019,West Bengal,East,Rabi,Rice,Laterite,Tube well,24.63,760.1,26.0,62.4,6.42,102.0,3.7,4.4,3.7,91.15,81.9,High
+CY202301393,2023,Kerala,South,Zaid,Cotton,Black,Tube well,14.2,769.8,27.4,70.7,6.77,20.0,1.22,1.67,2.37,33.69,96.3,High
+CY202001394,2020,Assam,North-East,Rabi,Sugarcane,Sandy,Rainfed,7.62,1353.0,24.8,92.0,6.51,156.2,2.38,86.61,55.3,421.54,80.7,High
+CY202001395,2020,Madhya Pradesh,Central,Kharif,Maize,Red,Rainfed,25.57,1189.2,28.9,71.9,7.08,152.0,4.04,2.72,1.5,38.39,48.3,Low
+CY201601396,2016,Gujarat,West,Kharif,Sugarcane,Red,Canal,11.0,761.3,30.1,75.1,5.02,38.1,1.97,80.35,58.33,641.68,64.2,Medium
+CY201601397,2016,Maharashtra,West,Zaid,Rice,Black,Canal,17.59,262.8,27.3,70.3,6.59,145.1,3.84,3.17,4.27,75.13,83.1,High
+CY202401398,2024,West Bengal,East,Rabi,Maize,Black,Tube well,8.78,501.1,28.5,54.2,7.07,119.6,2.24,3.14,3.73,32.75,93.4,High
+CY201901399,2019,West Bengal,East,Kharif,Pulses,Alluvial,Rainfed,4.86,1563.9,22.4,89.5,6.46,175.7,4.73,1.13,0.45,2.19,17.7,Low
+CY202201400,2022,Gujarat,West,Kharif,Cotton,Laterite,Rainfed,19.2,650.5,30.0,53.1,5.36,130.7,1.92,1.44,1.23,23.69,74.4,High
+CY202301401,2023,Bihar,East,Kharif,Rice,Red,Tube well,8.98,987.7,26.5,62.3,6.72,178.6,2.91,4.31,4.49,40.31,98.0,High
+CY201501402,2015,Punjab,North,Kharif,Rice,Alluvial,Rainfed,4.63,727.1,24.5,66.3,7.0,73.9,4.74,4.2,3.41,15.8,73.1,High
+CY202401403,2024,Karnataka,South,Rabi,Rice,Sandy,Drip,10.82,544.7,25.0,58.4,5.98,77.4,2.85,3.58,3.51,38.0,71.6,High
+CY201701404,2017,Gujarat,West,Kharif,Rice,Alluvial,Rainfed,36.66,674.6,30.4,57.7,6.26,134.8,2.0,2.76,3.33,122.2,75.0,High
+CY202301405,2023,Madhya Pradesh,Central,Rabi,Maize,Black,Tube well,9.42,585.3,29.4,73.4,5.52,65.7,4.01,3.05,3.73,35.13,90.7,High
+CY201801406,2018,Andhra Pradesh,South,Kharif,Millets,Black,Canal,14.59,438.6,32.9,43.8,7.28,163.3,1.56,1.3,1.82,26.53,98.0,High
+CY202001407,2020,Karnataka,South,Rabi,Millets,Sandy,Canal,7.82,492.8,26.6,69.7,6.64,118.9,3.44,1.12,1.26,9.86,81.3,High
+CY202301408,2023,Maharashtra,West,Rabi,Rice,Black,Canal,7.74,597.9,29.2,61.2,7.58,111.4,1.64,3.79,4.57,35.35,87.8,High
+CY201901409,2019,Kerala,South,Rabi,Groundnut,Loamy,Canal,20.4,970.5,29.4,84.1,6.8,166.4,2.92,1.88,2.04,41.53,89.2,High
+CY202201410,2022,Bihar,East,Rabi,Rice,Red,Drip,10.93,644.0,24.6,62.3,7.6,113.5,2.94,2.84,4.1,44.81,83.0,High
+CY201701411,2017,Bihar,East,Kharif,Rice,Black,Canal,34.62,896.6,25.2,64.0,6.82,105.8,3.06,3.76,4.9,169.6,98.0,High
+CY202301412,2023,Haryana,North,Kharif,Pulses,Black,Canal,8.17,352.3,23.7,45.5,7.2,143.5,4.49,0.95,1.44,11.73,97.8,High
+CY201801413,2018,Uttar Pradesh,North,Kharif,Rice,Sandy,Rainfed,6.69,1120.3,25.4,81.0,7.96,98.2,2.88,3.47,2.91,19.45,78.7,High
+CY201601414,2016,Maharashtra,West,Kharif,Rice,Loamy,Drip,20.72,773.5,28.5,71.3,7.5,171.4,1.92,3.97,4.9,101.53,98.0,High
+CY202001415,2020,Madhya Pradesh,Central,Kharif,Wheat,Alluvial,Rainfed,51.97,1497.1,29.3,91.6,7.35,165.0,4.62,3.22,0.45,23.39,15.0,Low
+CY202001416,2020,Rajasthan,West,Zaid,Groundnut,Clayey,Rainfed,11.27,103.8,31.0,36.2,6.66,172.1,5.57,1.6,0.91,10.28,48.9,Low
+CY202401417,2024,Punjab,North,Rabi,Groundnut,Laterite,Rainfed,6.68,351.0,24.8,61.6,6.86,124.6,2.63,1.73,1.45,9.66,77.1,High
+CY201601418,2016,Haryana,North,Kharif,Millets,Clayey,Tube well,23.48,631.7,23.6,56.0,6.28,87.4,2.49,1.28,1.14,26.66,61.4,Medium
+CY202001419,2020,Rajasthan,West,Rabi,Wheat,Black,Canal,3.63,179.9,29.7,52.4,8.04,105.4,2.28,2.86,3.12,11.36,63.6,Medium
+CY201501420,2015,West Bengal,East,Rabi,Rice,Clayey,Sprinkler,8.57,1044.4,27.0,67.8,6.96,37.1,1.66,2.86,4.61,39.54,94.5,High
+CY202001421,2020,Madhya Pradesh,Central,Kharif,Rice,Loamy,Rainfed,13.55,985.8,26.5,85.6,7.87,88.7,2.15,2.8,3.65,49.48,85.6,High
+CY202101422,2021,West Bengal,East,Kharif,Groundnut,Sandy,Rainfed,9.87,1522.0,26.7,92.0,6.51,160.3,3.02,1.74,0.45,4.44,29.5,Low
+CY201901423,2019,Uttar Pradesh,North,Rabi,Cotton,Clayey,Sprinkler,11.82,336.2,28.2,56.1,6.92,184.5,2.36,1.89,1.98,23.41,88.1,High
+CY202301424,2023,Kerala,South,Rabi,Rice,Black,Sprinkler,9.87,1046.3,30.6,75.3,6.31,70.6,2.95,3.53,4.99,49.18,96.5,High
+CY202301425,2023,Punjab,North,Kharif,Cotton,Red,Canal,10.35,960.4,25.4,80.5,6.7,144.0,0.94,1.74,2.06,21.27,93.5,High
+CY202201426,2022,Gujarat,West,Zaid,Rice,Sandy,Tube well,5.31,160.0,28.9,44.4,6.67,120.9,1.48,3.81,2.84,15.06,59.4,Medium
+CY201901427,2019,Punjab,North,Rabi,Cotton,Black,Tube well,9.9,414.1,24.7,55.6,6.94,121.6,2.48,2.23,1.89,18.75,85.6,High
+CY202001428,2020,Kerala,South,Rabi,Sugarcane,Clayey,Canal,8.71,1133.4,25.9,77.6,6.0,80.2,2.6,59.2,73.97,644.58,83.8,High
+CY201701429,2017,Karnataka,South,Rabi,Groundnut,Loamy,Drip,17.75,616.4,25.2,73.2,6.87,189.8,1.75,1.42,2.38,42.24,98.0,High
+CY202201430,2022,Uttar Pradesh,North,Kharif,Groundnut,Loamy,Sprinkler,23.29,904.9,24.5,70.9,6.57,93.8,2.71,1.28,2.1,48.98,93.1,High
+CY202401431,2024,Karnataka,South,Kharif,Millets,Loamy,Tube well,10.19,902.2,25.7,68.9,7.32,92.5,3.39,1.31,1.47,15.0,58.9,Medium
+CY202401432,2024,Rajasthan,West,Rabi,Maize,Sandy,Rainfed,15.39,206.7,27.6,49.6,5.79,135.6,0.69,3.39,1.29,19.88,49.4,Low
+CY201601433,2016,Maharashtra,West,Kharif,Pulses,Sandy,Drip,22.96,415.6,28.4,54.8,6.38,83.2,2.85,1.24,1.02,23.41,73.0,High
+CY202401434,2024,Kerala,South,Kharif,Pulses,Red,Drip,8.46,2685.2,26.0,92.0,7.07,99.9,2.84,1.25,0.45,3.81,15.0,Low
+CY201701435,2017,Madhya Pradesh,Central,Kharif,Wheat,Clayey,Drip,31.17,1181.2,25.4,71.7,7.17,82.6,1.61,3.59,1.7,53.12,23.1,Low
+CY201701436,2017,Uttar Pradesh,North,Kharif,Rice,Red,Rainfed,33.89,1151.8,25.2,76.4,5.9,112.2,2.91,4.07,2.71,91.95,78.1,High
+CY202401437,2024,Karnataka,South,Kharif,Rice,Clayey,Drip,7.98,1069.2,28.8,78.1,6.8,102.1,2.35,3.64,5.52,44.09,98.0,High
+CY202201438,2022,Gujarat,West,Kharif,Pulses,Red,Rainfed,8.33,506.3,29.9,49.3,6.34,127.2,1.35,1.29,0.91,7.57,74.4,High
+CY202201439,2022,Gujarat,West,Rabi,Wheat,Black,Tube well,8.37,501.8,28.4,63.7,6.88,149.5,3.02,3.53,4.06,34.03,94.2,High
+CY201701440,2017,Andhra Pradesh,South,Kharif,Maize,Laterite,Rainfed,39.43,1508.5,32.1,91.9,6.38,94.1,1.99,3.11,0.57,22.35,15.0,Low
+CY202001441,2020,Punjab,North,Rabi,Maize,Loamy,Rainfed,19.7,311.7,21.5,47.7,6.6,119.1,2.74,3.49,2.75,54.09,71.8,High
+CY202101442,2021,Haryana,North,Rabi,Wheat,Laterite,Rainfed,7.86,229.6,25.5,57.9,6.36,224.8,4.15,4.02,1.79,14.07,58.6,Medium
+CY202201443,2022,Haryana,North,Kharif,Wheat,Sandy,Tube well,15.55,420.7,29.4,50.7,6.35,61.2,3.2,3.21,2.67,41.47,67.4,Medium
+CY201901444,2019,Madhya Pradesh,Central,Rabi,Rice,Sandy,Sprinkler,3.38,611.4,28.6,57.9,7.31,145.1,2.57,4.19,3.08,10.4,74.2,High
+CY201501445,2015,Haryana,North,Rabi,Rice,Red,Canal,5.74,222.6,21.1,42.3,7.12,72.8,2.43,2.85,3.41,19.61,57.5,Medium
+CY202201446,2022,Bihar,East,Rabi,Maize,Sandy,Canal,10.44,539.5,26.1,58.2,6.42,146.7,3.41,2.64,3.11,32.45,91.8,High
+CY201801447,2018,Kerala,South,Kharif,Wheat,Black,Tube well,5.57,3538.7,25.2,92.0,6.05,203.7,4.06,2.42,0.45,2.51,15.0,Low
+CY202201448,2022,Uttar Pradesh,North,Zaid,Rice,Red,Canal,10.42,275.1,26.0,53.6,5.79,60.9,2.86,3.6,2.87,29.87,58.4,Medium
+CY202001449,2020,Maharashtra,West,Rabi,Pulses,Laterite,Rainfed,11.48,379.5,27.2,57.2,7.17,167.8,4.22,0.92,0.94,10.74,77.1,High
+CY202401450,2024,West Bengal,East,Kharif,Rice,Alluvial,Rainfed,12.6,1325.3,29.7,79.1,7.5,212.0,3.22,2.87,3.72,46.8,91.1,High
+CY202301451,2023,Rajasthan,West,Rabi,Millets,Sandy,Sprinkler,6.48,294.5,29.6,42.2,6.37,54.4,3.62,1.38,1.39,9.0,81.8,High
+CY201601452,2016,Gujarat,West,Kharif,Wheat,Loamy,Tube well,4.98,474.0,26.7,67.9,5.74,150.6,2.61,2.75,3.56,17.72,91.5,High
+CY202401453,2024,Andhra Pradesh,South,Rabi,Wheat,Red,Rainfed,7.08,421.2,29.3,61.4,7.34,67.1,4.25,2.65,2.78,19.71,69.7,Medium
+CY201901454,2019,Rajasthan,West,Rabi,Maize,Sandy,Sprinkler,13.23,155.9,28.9,52.1,6.94,55.8,4.34,3.22,2.13,28.17,50.8,Medium
+CY202301455,2023,Tamil Nadu,South,Rabi,Maize,Sandy,Rainfed,30.63,288.6,26.0,57.2,6.81,77.5,1.98,3.16,2.26,69.22,64.0,Medium
+CY201601456,2016,Haryana,North,Kharif,Millets,Alluvial,Drip,14.81,512.5,23.7,64.2,6.56,206.1,3.25,1.71,1.76,26.13,95.7,High
+CY201801457,2018,Assam,North-East,Rabi,Groundnut,Red,Tube well,6.48,1086.2,26.7,79.9,7.28,216.0,2.16,1.3,1.86,12.04,83.4,High
+CY202101458,2021,Maharashtra,West,Rabi,Maize,Red,Tube well,5.15,544.4,29.8,63.4,7.64,164.0,3.8,2.26,3.64,18.78,95.7,High
+CY201901459,2019,Bihar,East,Rabi,Groundnut,Clayey,Sprinkler,4.6,551.2,27.1,56.4,5.99,78.6,2.99,2.01,1.99,9.14,92.4,High
+CY202001460,2020,Madhya Pradesh,Central,Kharif,Rice,Alluvial,Rainfed,16.41,924.8,25.4,76.4,6.94,127.0,2.91,3.77,3.6,59.13,85.4,High
+CY201701461,2017,Madhya Pradesh,Central,Kharif,Wheat,Loamy,Canal,7.06,1343.1,28.2,92.0,6.78,149.4,4.34,2.52,2.21,15.62,22.6,Low
+CY201501462,2015,Haryana,North,Zaid,Rice,Clayey,Tube well,10.39,293.4,22.7,55.9,7.09,90.9,2.77,3.03,3.02,31.38,58.2,Medium
+CY202001463,2020,West Bengal,East,Kharif,Maize,Red,Drip,9.97,1453.9,24.5,65.0,6.19,176.2,4.36,2.83,2.14,21.3,54.3,Medium
+CY202201464,2022,Maharashtra,West,Rabi,Cotton,Laterite,Tube well,2.84,325.5,26.0,55.5,7.12,52.1,3.52,1.56,1.58,4.5,70.6,High
+CY202301465,2023,Bihar,East,Rabi,Sugarcane,Laterite,Rainfed,15.56,847.5,26.1,75.1,6.88,200.2,1.84,51.92,56.82,883.89,76.0,High
+CY202101466,2021,Bihar,East,Kharif,Millets,Laterite,Rainfed,5.77,953.5,27.3,81.9,7.63,177.5,2.44,1.47,0.45,2.59,32.3,Low
+CY201901467,2019,Rajasthan,West,Kharif,Pulses,Loamy,Canal,7.89,602.8,31.6,76.6,6.55,148.2,1.73,1.23,1.51,11.89,91.2,High
+CY202101468,2021,Gujarat,West,Rabi,Pulses,Alluvial,Tube well,23.5,344.3,29.4,57.6,5.9,149.1,3.38,1.16,1.3,30.63,84.3,High
+CY202301469,2023,Rajasthan,West,Rabi,Pulses,Black,Rainfed,16.44,235.9,34.1,40.3,7.26,129.7,2.4,1.13,0.7,11.47,47.5,Low
+CY202301470,2023,Bihar,East,Kharif,Pulses,Red,Canal,18.87,906.7,27.9,66.0,7.64,137.5,2.87,1.22,0.83,15.66,55.3,Medium
+CY201701471,2017,West Bengal,East,Zaid,Wheat,Alluvial,Tube well,15.1,488.1,27.6,56.9,6.28,161.2,1.73,2.65,4.52,68.26,98.0,High
+CY201701472,2017,Kerala,South,Kharif,Wheat,Red,Sprinkler,12.33,2682.4,27.6,92.0,7.18,142.0,4.12,3.58,0.45,5.55,15.0,Low
+CY202201473,2022,Bihar,East,Rabi,Maize,Laterite,Rainfed,24.48,210.0,23.3,64.0,7.16,194.4,3.23,2.86,1.44,35.17,55.9,Medium
+CY202001474,2020,West Bengal,East,Kharif,Sugarcane,Clayey,Rainfed,3.75,2113.0,25.5,92.0,6.56,179.4,3.44,72.16,74.35,278.9,87.6,High
+CY202401475,2024,Rajasthan,West,Zaid,Wheat,Black,Drip,8.46,210.9,31.1,45.7,7.62,175.0,3.13,3.52,3.43,29.04,73.3,High
+CY201601476,2016,Rajasthan,West,Kharif,Millets,Black,Tube well,13.36,388.8,30.8,56.9,5.79,182.8,1.89,1.47,1.84,24.64,98.0,High
+CY202201477,2022,Uttar Pradesh,North,Zaid,Sugarcane,Sandy,Sprinkler,5.6,204.4,28.3,49.9,7.94,109.8,5.0,58.26,43.21,242.11,54.4,Medium
+CY201601478,2016,Karnataka,South,Rabi,Wheat,Laterite,Tube well,9.16,563.7,29.4,54.8,6.14,108.8,2.41,2.68,3.03,27.74,71.7,High
+CY201501479,2015,Odisha,East,Zaid,Groundnut,Loamy,Canal,21.16,407.9,29.5,60.0,6.49,77.8,2.06,1.61,1.68,35.45,74.9,High
+CY201601480,2016,Kerala,South,Kharif,Groundnut,Black,Rainfed,14.94,2726.0,27.4,92.0,5.69,70.1,5.6,2.1,0.45,6.72,15.0,Low
+CY201801481,2018,Bihar,East,Kharif,Pulses,Laterite,Sprinkler,3.5,925.7,26.9,75.9,5.93,134.3,2.2,0.93,0.86,3.01,56.7,Medium
+CY202201482,2022,Punjab,North,Kharif,Maize,Black,Canal,65.42,953.7,24.3,75.7,6.86,50.3,4.4,3.18,3.93,257.15,88.6,High
+CY202401483,2024,Uttar Pradesh,North,Rabi,Wheat,Alluvial,Canal,10.83,293.1,27.5,52.2,6.34,119.9,2.78,2.69,3.33,36.0,77.2,High
+CY202401484,2024,Andhra Pradesh,South,Kharif,Rice,Clayey,Tube well,10.62,986.6,30.1,75.9,6.48,142.8,3.88,4.48,4.07,43.2,91.4,High
+CY201601485,2016,Bihar,East,Kharif,Pulses,Red,Rainfed,12.69,862.7,26.1,72.5,6.65,158.2,2.8,1.3,0.49,6.16,49.0,Low
+CY202001486,2020,Kerala,South,Zaid,Sugarcane,Clayey,Canal,4.13,995.7,31.9,72.1,7.18,168.5,2.29,59.14,85.69,353.95,93.7,High
+CY202301487,2023,Karnataka,South,Rabi,Maize,Sandy,Drip,16.69,243.1,26.7,46.4,6.87,90.3,4.02,2.46,3.01,50.24,73.3,High
+CY202001488,2020,Karnataka,South,Rabi,Millets,Loamy,Drip,53.5,408.8,29.3,59.2,6.89,196.2,1.26,1.19,2.19,117.16,98.0,High
+CY201501489,2015,Tamil Nadu,South,Rabi,Rice,Sandy,Rainfed,3.33,441.2,30.4,56.4,6.65,121.0,2.94,2.82,1.52,5.07,47.5,Low
+CY201601490,2016,Tamil Nadu,South,Rabi,Rice,Loamy,Rainfed,2.57,559.5,26.9,64.4,7.45,98.0,3.01,3.5,3.31,8.5,74.1,High
+CY201901491,2019,Maharashtra,West,Zaid,Cotton,Clayey,Tube well,24.7,307.0,27.7,51.5,6.92,117.4,2.19,1.81,1.76,43.38,77.4,High
+CY202101492,2021,Maharashtra,West,Rabi,Maize,Alluvial,Sprinkler,5.65,414.6,27.1,68.3,7.28,99.5,3.68,3.59,3.71,20.95,90.2,High
+CY202401493,2024,West Bengal,East,Kharif,Pulses,Clayey,Tube well,33.07,1764.5,25.7,88.7,5.53,39.5,2.13,0.97,0.45,14.88,15.0,Low
+CY201901494,2019,Kerala,South,Kharif,Pulses,Black,Rainfed,14.05,2199.1,29.8,92.0,6.42,249.2,1.57,1.28,0.45,6.32,15.0,Low
+CY202301495,2023,Andhra Pradesh,South,Kharif,Sugarcane,Red,Canal,19.81,894.5,29.6,79.1,6.58,50.8,0.88,55.69,70.64,1399.24,76.0,High
+CY201501496,2015,Kerala,South,Kharif,Cotton,Black,Canal,37.39,2573.5,30.1,92.0,5.87,72.8,3.58,1.37,0.45,16.83,15.0,Low
+CY201501497,2015,West Bengal,East,Zaid,Sugarcane,Clayey,Rainfed,12.61,133.7,24.3,58.5,7.51,103.7,3.46,65.29,38.88,490.42,44.9,Low
+CY201801498,2018,Kerala,South,Kharif,Wheat,Red,Rainfed,5.74,3781.6,27.3,92.0,6.6,110.0,3.83,3.28,0.45,2.58,15.0,Low
+CY201901499,2019,Andhra Pradesh,South,Kharif,Rice,Red,Tube well,7.91,869.9,27.9,60.7,6.58,121.5,3.46,3.6,3.96,31.36,89.2,High
+CY202301500,2023,Madhya Pradesh,Central,Rabi,Rice,Sandy,Rainfed,5.71,522.2,30.4,75.8,7.02,168.6,3.08,4.7,2.43,13.9,64.1,Medium
